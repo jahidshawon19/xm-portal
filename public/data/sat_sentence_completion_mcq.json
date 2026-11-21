@@ -1,0 +1,2076 @@
+{
+  "source_title": "SAT Sentence Completion",
+  "total_tests": 10,
+  "total_questions": 155,
+  "tests": [
+    {
+      "test_id": "sat_sc_01",
+      "test_title": "SAT sentence completion practice test 1",
+      "category": "Sentence Completion",
+      "questions_count": 15,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Architects define a physical structure as a set of materials arranged in such a way that these materials can _______ the downward pull of gravity.",
+          "options": {
+            "A": "mimic",
+            "B": "resist",
+            "C": "amplify",
+            "D": "dislodge",
+            "E": "none of these"
+          },
+          "correct_answer": "B",
+          "explanation": "resist - In this context, \"resist\" means to withstand or oppose, which is exactly what architects aim for in structures against gravity."
+        },
+        {
+          "id": 2,
+          "question": "Just when the senator's opponent had _______ the lead in popularity polls, public opinion _______; as a result, the incumbent senator regained her front-runner position.",
+          "options": {
+            "A": "taken - stabilized",
+            "B": "challenged - waned",
+            "C": "captured - shifted",
+            "D": "conceded - vacillated",
+            "E": "relinquished - changed"
+          },
+          "correct_answer": "C",
+          "explanation": "captured . . shifted - \"Captured\" implies taking control or gaining an advantage, fitting the context where the opponent gains a lead. \"Shifted\" indicates a change, aligning with how the public opinion changes to favor the incumbent senator again."
+        },
+        {
+          "id": 3,
+          "question": "Any biographer of this playwright, who assumed an elaborate public facade in order to conceal private concerns, must examine the impulse behind such _______.",
+          "options": {
+            "A": "artifice",
+            "B": "joviality",
+            "C": "conceit",
+            "D": "disbelief",
+            "E": "erudition"
+          },
+          "correct_answer": "A",
+          "explanation": "artifice - \"Artifice\" means cunning devices or tricks used to deceive, fitting the description of a playwright creating a facade."
+        },
+        {
+          "id": 4,
+          "question": "It is said that as a legal team Charles Houston and Thurgood Marshall complemented each other thoroughly: Houston's sedate manner was _______ Marshall's _______.",
+          "options": {
+            "A": "analagous to - trepidation",
+            "B": "commensurate with - formality",
+            "C": "tempered by - jocularity",
+            "D": "adverse to - gregariousness",
+            "E": "superseded by - inquisitiveness"
+          },
+          "correct_answer": "C",
+          "explanation": "tempered by . . jocularity - \"Tempered by\" suggests moderated or mitigated by, which complements \"jocularity\" (playfulness). This pairing indicates a balance between serious and light-hearted approaches."
+        },
+        {
+          "id": 5,
+          "question": "Conflicting standards for allowable radiation levels in foods made _______ appraisals of the damage to crops following the reactor meltdown extremely difficult.",
+          "options": {
+            "A": "reliable",
+            "B": "private",
+            "C": "intrusive",
+            "D": "conscious",
+            "E": "inflated"
+          },
+          "correct_answer": "A",
+          "explanation": "reliable - \"Reliable\" means dependable, crucial for assessing radiation damage accurately."
+        },
+        {
+          "id": 6,
+          "question": "The student's feelings about presenting the commencement address were _______; although visibly happy to have been chosen, he was nonetheless _______ about speaking in public.",
+          "options": {
+            "A": "positive - insecure",
+            "B": "euphoric - hopeful",
+            "C": "unknown - modest",
+            "D": "ambivalent - anxious",
+            "E": "restrained - confident"
+          },
+          "correct_answer": "D",
+          "explanation": "ambivalent . . anxious - \"Ambivalent\" describes having mixed feelings, while \"anxious\" means being nervous or worried, capturing the student's conflicted emotions about public speaking."
+        },
+        {
+          "id": 7,
+          "question": "Alice Walker's The Temple of My Familiar, far from being a tight, _______ narrative, is instead _______ novel that roams freely and imaginatively over a half-million years.",
+          "options": {
+            "A": "traditional - a chronological",
+            "B": "provocative - an insensitive",
+            "C": "forceful - a concise",
+            "D": "focused - an expansive",
+            "E": "circuitous - a discursive"
+          },
+          "correct_answer": "D",
+          "explanation": "focused . . an expansive - \"Focused\" means having a clear vision, while \"expansive\" suggests being wide-ranging or extensive. This contrast effectively describes a novel that is not tightly structured but broadly imaginative."
+        },
+        {
+          "id": 8,
+          "question": "In a society that abhors _______, the nonconformist is persistently _______.",
+          "options": {
+            "A": "creativity - glorified",
+            "B": "rebelliousness - suppressed",
+            "C": "insurgency - heeded",
+            "D": "smugness - persecuted",
+            "E": "stagnation - denigrated"
+          },
+          "correct_answer": "B",
+          "explanation": "rebelliousness . . suppressed - \"Rebelliousness\" (resistance to control) being \"suppressed\" (forcibly put down) illustrates a society's intolerance toward nonconformity."
+        },
+        {
+          "id": 9,
+          "question": "The board members, accustomed to the luxury of being chauffeured to corporate meetings in company limousines, were predictably _______ when they learned that this service had been _______.",
+          "options": {
+            "A": "satisfied - annulled",
+            "B": "stymied - extended",
+            "C": "displeased - upheld",
+            "D": "disgruntled - suspended",
+            "E": "concerned - provided"
+          },
+          "correct_answer": "D",
+          "explanation": "disgruntled . . suspended - \"Disgruntled\" (dissatisfied) paired with \"suspended\" (temporarily halted) aptly describes the board members' displeasure at losing a preferred service."
+        },
+        {
+          "id": 10,
+          "question": "Both by _______ and by gender, American painter Mary Cassatt was an _______, because her artistic peers were Frenchmen.",
+          "options": {
+            "A": "background - amateur",
+            "B": "citizenship - intellectual",
+            "C": "nationality - anomaly",
+            "D": "style - advocate",
+            "E": "skill - expert"
+          },
+          "correct_answer": "C",
+          "explanation": "nationality . . anomaly - \"Anomaly\" (something that deviates from the norm) perfectly describes Cassatt's unique position among French artists due to her \"nationality\" (American)."
+        },
+        {
+          "id": 11,
+          "question": "Only if business continues to expand can it _______ enough new jobs to make up for those that will be _______ by automation.",
+          "options": {
+            "A": "produce - required",
+            "B": "invent - introduced",
+            "C": "create - eliminated",
+            "D": "repeal - reduced",
+            "E": "formulate - engendered"
+          },
+          "correct_answer": "C",
+          "explanation": "create . . eliminated - \"Create\" means to produce or bring into existence, which is necessary for generating new jobs. \"Eliminated\" refers to completely removing or ending something, in this case, jobs due to automation."
+        },
+        {
+          "id": 12,
+          "question": "Trinkets intended to have only _______ appeal can exist virtually forever in landfills because of the _______ of some plastics.",
+          "options": {
+            "A": "arbitrary - scarcity",
+            "B": "theoretical - resilience",
+            "C": "ephemeral - durability",
+            "D": "obsessive - fragility",
+            "E": "impetuous - cheapness"
+          },
+          "correct_answer": "C",
+          "explanation": "ephemeral . . durability - \"Ephemeral\" describes something short-lived or fleeting, which contrasts with \"durability\" (the ability to withstand wear or damage). This contrast highlights the irony of disposable items lasting indefinitely in landfills."
+        },
+        {
+          "id": 13,
+          "question": "The editor expected her reporters to be _______, but the number of _______ in the articles submitted clearly showed that her expectations were often not met.",
+          "options": {
+            "A": "impartial - clichés",
+            "B": "frank - predictions",
+            "C": "decisive - facts",
+            "D": "creative - errors",
+            "E": "accurate - misquotations"
+          },
+          "correct_answer": "E",
+          "explanation": "accurate . . misquotations - \"Accurate\" means correct or precise, which is expected of reporters. \"Misquotations\" (incorrect quotes) are a clear indication of inaccuracies."
+        },
+        {
+          "id": 14,
+          "question": "Many people find Stanley Jordan's music not only entertaining but also _______; listening to it helps them to relax and to _______ the tensions they feel at the end of a trying day.",
+          "options": {
+            "A": "soothing - heighten",
+            "B": "therapeutic - alleviate",
+            "C": "sweet - underscore",
+            "D": "exhausting - relieve",
+            "E": "interesting - activate"
+          },
+          "correct_answer": "B",
+          "explanation": "therapeutic . . alleviate - \"Therapeutic\" pertains to healing or providing relief, while \"alleviate\" means to reduce pain or burden. This pairing fits the context of music helping to ease day-end tensions."
+        },
+        {
+          "id": 15,
+          "question": "Instead of presenting a balanced view of both sides of the issue, the speaker became increasingly _______, insisting on the correctness of his position.",
+          "options": {
+            "A": "inarticulate",
+            "B": "dogmatic",
+            "C": "elliptical",
+            "D": "tactful",
+            "E": "ambiguous"
+          },
+          "correct_answer": "B",
+          "explanation": "dogmatic - \"Dogmatic\" means stubbornly adhering to beliefs, fitting for a speaker insisting only on his correctness."
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_02",
+      "test_title": "SAT sentence completion practice test 2",
+      "category": "Sentence Completion",
+      "questions_count": 15,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Despite its apparent _______, much of early Greek philosophical thought was actually marked by a kind of unconscious dogmatism that led to _______ assertions.",
+          "options": {
+            "A": "liberality - doctrinaire",
+            "B": "independence - autonomous",
+            "C": "intransigence - authoritative",
+            "D": "fundamentalism - arrogant",
+            "E": "legitimacy - ambiguous"
+          },
+          "correct_answer": "A",
+          "explanation": "liberality . . doctrinaire - \"Liberality\" suggests openness and freedom of thought, which contrasts with \"doctrinaire\" (dogmatically adhering to theories)."
+        },
+        {
+          "id": 2,
+          "question": "The spacecraft has two _______ sets of electronic components; if one fails, its duplicate will still function.",
+          "options": {
+            "A": "divergent",
+            "B": "identical",
+            "C": "simulated",
+            "D": "mutual",
+            "E": "prohibitve"
+          },
+          "correct_answer": "B",
+          "explanation": "identical - \"Identical\" means exactly the same, which fits the context of having duplicate electronic components for redundancy."
+        },
+        {
+          "id": 3,
+          "question": "Frank was confident that he had presented the most _______ plan possible, but in reality his proposals were just the opposite, neither practical nor useful enough to produce any worthwhile results.",
+          "options": {
+            "A": "efficacious",
+            "B": "abstruse",
+            "C": "conservative",
+            "D": "protracted",
+            "E": "misconstrued"
+          },
+          "correct_answer": "A",
+          "explanation": "efficacious - \"Efficacious\" means effective, implying Frank believed his plan would work well."
+        },
+        {
+          "id": 4,
+          "question": "The theory of the _______ of cultures argues that all societies with highly developed technologies will evolve similar social institutions.",
+          "options": {
+            "A": "isolation",
+            "B": "aesthetics",
+            "C": "convergence",
+            "D": "fragmentation",
+            "E": "longevity"
+          },
+          "correct_answer": "C",
+          "explanation": "convergence - \"Convergence\" refers to the process of coming together or becoming more similar, fitting the theory that societies with similar technologies develop similar social institutions."
+        },
+        {
+          "id": 5,
+          "question": "Despite years of poverty and _______, the poet Ruth Pitter produced work that is now _______ by a range of literary critics.",
+          "options": {
+            "A": "security - hailed",
+            "B": "depression - criticized",
+            "C": "celebrity - publicized",
+            "D": "inactivity - undermined",
+            "E": "adversity - acclaimed"
+          },
+          "correct_answer": "E",
+          "explanation": "adversity . . acclaimed - \"Adversity\" (hardship) paired with \"acclaimed\" (praised) effectively contrasts the difficult conditions under which Pitter wrote with the positive reception of her work."
+        },
+        {
+          "id": 6,
+          "question": "The two travelers may have chosen _______ routes across the continent, but the starting point was the same for each.",
+          "options": {
+            "A": "coinciding",
+            "B": "direct",
+            "C": "charted",
+            "D": "divergent",
+            "E": "intersecting"
+          },
+          "correct_answer": "D",
+          "explanation": "divergent - \"Divergent\" means differing from each other, which perfectly describes the scenario where two travelers choose different paths but start from the same point."
+        },
+        {
+          "id": 7,
+          "question": "The former cult-film director _______ his original audience by making films that appealed instead to the general public.",
+          "options": {
+            "A": "enchanted",
+            "B": "moved",
+            "C": "glorified",
+            "D": "disappointed",
+            "E": "influenced"
+          },
+          "correct_answer": "D",
+          "explanation": "disappointed - The context implies that the director's shift to mainstream appeal \"disappointed\" (let down) his original cult film audience."
+        },
+        {
+          "id": 8,
+          "question": "Marine biologist Sylvia Earle makes a career of expanding the limits of deep-sea mobility, making hitherto impossible tasks _______ through the new technology designed by her company.",
+          "options": {
+            "A": "famous",
+            "B": "feasible",
+            "C": "fantastic",
+            "D": "controversial",
+            "E": "captivating"
+          },
+          "correct_answer": "B",
+          "explanation": "feasible - \"Feasible\" (possible and practical to do easily) describes the enabling of previously impossible deep-sea tasks through new technology."
+        },
+        {
+          "id": 9,
+          "question": "He _______ the practices of aggressive autograph seekers, arguing that anyone distinguished enough to merit such _______ also deserved to be treated courteously.",
+          "options": {
+            "A": "decried - adulation",
+            "B": "defended - adoration",
+            "C": "endorsed - brusqueness",
+            "D": "ignored - effrontery",
+            "E": "vilified - disdain"
+          },
+          "correct_answer": "A",
+          "explanation": "decried . . adulation - \"Decried\" (publicly denounced) fits with \"adulation\" (excessive admiration or praise), reflecting the speaker's criticism of aggressive behavior towards notable individuals."
+        },
+        {
+          "id": 10,
+          "question": "In many cases, the formerly _______ origins of diseases have now been identified through modern scientific techniques.",
+          "options": {
+            "A": "insightful",
+            "B": "mysterious",
+            "C": "cruel",
+            "D": "notable",
+            "E": "useful"
+          },
+          "correct_answer": "B",
+          "explanation": "mysterious - \"Mysterious\" (not easily understood or explainable) relates to diseases whose origins were previously unknown but have been revealed by modern science."
+        },
+        {
+          "id": 11,
+          "question": "The attorney was expert in identifying _______ in contracts, ambiguities that could cause difficulties and therefore needed to be revised.",
+          "options": {
+            "A": "clauses",
+            "B": "forgeries",
+            "C": "loopholes",
+            "D": "intervals",
+            "E": "thresholds"
+          },
+          "correct_answer": "C",
+          "explanation": "loopholes - \"Loopholes\" (ambiguities or omissions in the text that can be exploited) correctly describes contract issues that might lead to problems."
+        },
+        {
+          "id": 12,
+          "question": "Using detailed observations made by ancient astronomers in China, Korea, and Japan to _______ data collected by modern instruments, scientists can _______ precisely when a particular star exploded.",
+          "options": {
+            "A": "contradict - speculate",
+            "B": "replace - disregard",
+            "C": "simulate - investigate",
+            "D": "disseminate - measure",
+            "E": "complement - establish"
+          },
+          "correct_answer": "E",
+          "explanation": "complement . . establish - \"Complement\" (add to in a way that enhances or improves) and \"establish\" (set up on a firm or permanent basis) describe how historical observations can support and confirm findings from modern instruments."
+        },
+        {
+          "id": 13,
+          "question": "Records documenting the presence of Africans among the crews of explorers like Christopher Columbus _______ the antiquity of the African presence in the Americas.",
+          "options": {
+            "A": "create",
+            "B": "illustrate",
+            "C": "compromise",
+            "D": "overlook",
+            "E": "modify"
+          },
+          "correct_answer": "B",
+          "explanation": "illustrate - \"Illustrate\" (make clear by giving examples) effectively describes how historical records highlight the long-standing presence of Africans in the Americas."
+        },
+        {
+          "id": 14,
+          "question": "Anderson's callous habit of _______ the suggestions of his coworkers made him seem _______ to them.",
+          "options": {
+            "A": "reviling - amenable",
+            "B": "soliciting - accessible",
+            "C": "revisiting - cantankerous",
+            "D": "ignoring - approachable",
+            "E": "deriding - abhorrent"
+          },
+          "correct_answer": "E",
+          "explanation": "deriding . . abhorrent - \"Deriding\" (mocking or ridiculing) fits with \"abhorrent\" (causing repugnance), describing how Anderson's dismissive attitude towards coworker suggestions made him detestable."
+        },
+        {
+          "id": 15,
+          "question": "Rita Dove's poems are widely admired for their _______; as one critic has said, Dove has \"planed away unnecessary matter.\"",
+          "options": {
+            "A": "complexity",
+            "B": "lyricism",
+            "C": "leanness",
+            "D": "warmth",
+            "E": "zest"
+          },
+          "correct_answer": "C",
+          "explanation": "leanness - \"Leanness\" in writing refers to an economical use of words, stripping away unnecessary material, which matches the critic's remark about Dove's style."
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_03",
+      "test_title": "SAT sentence completion practice test 3",
+      "category": "Sentence Completion",
+      "questions_count": 15,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Male ostriches are extremely _______: they can be perceived by the human eye at a distance of 900 meters.",
+          "options": {
+            "A": "swift",
+            "B": "aggressive",
+            "C": "cumbersome",
+            "D": "conspicuous",
+            "E": "raucous"
+          },
+          "correct_answer": "D",
+          "explanation": "conspicuous - Male ostriches are described in terms of visibility at a great distance, making \"conspicuous\" (clearly visible) the most appropriate choice."
+        },
+        {
+          "id": 2,
+          "question": "Business letters are largely _______, conveying unadorned information in a clear and concise manner.",
+          "options": {
+            "A": "functional",
+            "B": "patronizing",
+            "C": "superfluous",
+            "D": "opaque",
+            "E": "individualistic"
+          },
+          "correct_answer": "A",
+          "explanation": "functional - Business letters are designed to be practical and efficient, fitting the description of \"functional\" (designed to be practical and useful)."
+        },
+        {
+          "id": 3,
+          "question": "The _______ between the mayor's idealistic speeches and his reprehensible conduct led his constituents to _______ his claim to be a true reformer.",
+          "options": {
+            "A": "tension - endorse",
+            "B": "discrepancy - disparage",
+            "C": "contradiction - vindicate",
+            "D": "resemblance - mimic",
+            "E": "parallelism - undermine"
+          },
+          "correct_answer": "B",
+          "explanation": "discrepancy . . disparage - The \"discrepancy\" (a lack of compatibility) between the mayor's speeches and actions leads constituents to \"disparage\" (regard as being of little worth) his claims."
+        },
+        {
+          "id": 4,
+          "question": "Ayn Rand can be considered a _______ novelist; her _______ ideas have provoked irate rebuttal from her philosophical opponents.",
+          "options": {
+            "A": "polemical - controversial",
+            "B": "charismatic - fulsome",
+            "C": "visionary - traditional",
+            "D": "soporific - hackneyed",
+            "E": "savvy - ingenuous"
+          },
+          "correct_answer": "A",
+          "explanation": "polemical . . controversial - Ayn Rand's style is argumentative or \"polemical\" (strongly critical), and her ideas are \"controversial\" (giving rise to public disagreement)."
+        },
+        {
+          "id": 5,
+          "question": "The exterminators _______ increased the fire ant population by using a pesticide that killed a natural predator of the species.",
+          "options": {
+            "A": "inadvertently",
+            "B": "auspiciously",
+            "C": "unsuccessfully",
+            "D": "tediously",
+            "E": "ideally"
+          },
+          "correct_answer": "A",
+          "explanation": "inadvertently - The exterminators accidentally increased the ant population by killing a natural predator, described by \"inadvertently\" (without intention)."
+        },
+        {
+          "id": 6,
+          "question": "During her interview with local students, the dignitary exchanged her _______ public manner for a friendlier, less pretentious one.",
+          "options": {
+            "A": "lofty",
+            "B": "modest",
+            "C": "gushing",
+            "D": "amicable",
+            "E": "precocious"
+          },
+          "correct_answer": "A",
+          "explanation": "lofty - The dignitary switched from a \"lofty\" (pompous or arrogant) public manner to a friendlier approach."
+        },
+        {
+          "id": 7,
+          "question": "Dine (Navajo) weavers have been _______ in their use of design, drawing on _______ motifs as well as on motifs from Spain, Asia, and other parts of the world.",
+          "options": {
+            "A": "artful - foreign",
+            "B": "antagonistic - stereotypical",
+            "C": "comprehensive - distant",
+            "D": "eclectic - indigenous",
+            "E": "pedestrian - exotic"
+          },
+          "correct_answer": "D",
+          "explanation": "eclectic . . indigenous - Dine weavers are described as using a variety of designs, making \"eclectic\" (deriving ideas from a broad range of sources) and \"indigenous\" (originating in a particular place) fitting."
+        },
+        {
+          "id": 8,
+          "question": "Through the years, financial misfortunes and personal tragedies turned his early cynicism into hardened _______.",
+          "options": {
+            "A": "sentimentality",
+            "B": "bitterness",
+            "C": "blitheness",
+            "D": "ambivalence",
+            "E": "optimism"
+          },
+          "correct_answer": "B",
+          "explanation": "bitterness - Over time, the person's cynicism deepened into \"bitterness\" (anger and disappointment at being treated unfairly), which aptly describes a more intense form of cynicism."
+        },
+        {
+          "id": 9,
+          "question": "Situated so close to the riverbank, the archaeological site is in danger of _______ when the new dam is built.",
+          "options": {
+            "A": "inundation",
+            "B": "implementation",
+            "C": "fortification",
+            "D": "revival",
+            "E": "expansion"
+          },
+          "correct_answer": "A",
+          "explanation": "inundation - The term \"inundation\" means flooding or submersion, which directly addresses the threat posed by the construction of a new dam near the archaeological site."
+        },
+        {
+          "id": 10,
+          "question": "The lemur is little studied because it is nocturnal and dwells in an extremely rainy region, factors that _______ most researchers.",
+          "options": {
+            "A": "interest",
+            "B": "perplex",
+            "C": "discourage",
+            "D": "unite",
+            "E": "overtake"
+          },
+          "correct_answer": "C",
+          "explanation": "discourage - The factors of the lemur being nocturnal and living in a rainy region are likely to \"discourage\" (deter or dissuade) researchers because these conditions complicate study efforts."
+        },
+        {
+          "id": 11,
+          "question": "According to the ancient Greek philosopher Plato, only philosophy can provide _______ understanding because it _______ assumptions that other areas of study merely take for granted.",
+          "options": {
+            "A": "faulty - probes",
+            "B": "reliable - concedes",
+            "C": "genuine - scrutinizes",
+            "D": "abstract - lauds",
+            "E": "veiled - divulges"
+          },
+          "correct_answer": "C",
+          "explanation": "genuine . . scrutinizes - \"Genuine\" means authentic or real, fitting Plato's view on philosophy as the only source of true understanding. \"Scrutinizes\" means to examine closely, aligning with questioning underlying assumptions."
+        },
+        {
+          "id": 12,
+          "question": "The child was stung by the adult's sharp reprimand; no one had ever _______ her that way before.",
+          "options": {
+            "A": "invoked",
+            "B": "rebuked",
+            "C": "galvanized",
+            "D": "evaded",
+            "E": "humored"
+          },
+          "correct_answer": "B",
+          "explanation": "rebuked - \"Rebuked\" means criticized or reprimanded sharply, which directly correlates with the child feeling stung by the adult's harsh words."
+        },
+        {
+          "id": 13,
+          "question": "Before the truth-in-advertising regulations were put into effect, some automobile companies went beyond making vaguely misleading claims and resorted to blatant _______.",
+          "options": {
+            "A": "disrespect",
+            "B": "shabbiness",
+            "C": "unconventionality",
+            "D": "deception",
+            "E": "selectivity"
+          },
+          "correct_answer": "D",
+          "explanation": "deception - \"Deception\" refers to the act of deceiving or misleading, fitting the context of automobile companies misleading consumers before regulations."
+        },
+        {
+          "id": 14,
+          "question": "Whereas Jean Rhys's work bristles with an electrifying, _______ rage against all humanity, Anita Brookner's fiction is _______ and more life-affirming.",
+          "options": {
+            "A": "silent - quieter",
+            "B": "savage - calmer",
+            "C": "passionate - fiercer",
+            "D": "controlled - angry",
+            "E": "angry - crushing"
+          },
+          "correct_answer": "B",
+          "explanation": "savage . . calmer - \"Savage\" conveys a sense of fierce or violent energy, suitable for describing Jean Rhys's intense rage. \"Calmer\" implies a more peaceful approach, contrasting with Anita Brookner's more life-affirming fiction."
+        },
+        {
+          "id": 15,
+          "question": "Sixteenth-century Spanish rulers saw themselves as champions of _______: trifling with tradition was not permitted in matters of faith or politics.",
+          "options": {
+            "A": "refinement",
+            "B": "philanthropy",
+            "C": "orthodoxy",
+            "D": "licentiousness",
+            "E": "versatility"
+          },
+          "correct_answer": "C",
+          "explanation": "orthodoxy - \"Orthodoxy\" refers to authorized or generally accepted theory, doctrine, or practice. This term aptly describes the Spanish rulers' strict adherence to traditional religious and political practices."
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_04",
+      "test_title": "SAT sentence completion practice test 4",
+      "category": "Sentence Completion",
+      "questions_count": 15,
+      "questions": [
+        {
+          "id": 1,
+          "question": "The view that human behavior is _______ by events in infancy or by impersonal social forces has been used to _______ individuals from moral responsibility for their acts.",
+          "options": {
+            "A": "adorned - distract",
+            "B": "manifested - guard",
+            "C": "influenced - elevate",
+            "D": "determined - exempt",
+            "E": "retained - relieve"
+          },
+          "correct_answer": "D",
+          "explanation": "determined . . exempt - \"Determined\" means definitively shaped or decided. \"Exempt\" means to free from an obligation, relevant in absolving individuals from moral responsibility."
+        },
+        {
+          "id": 2,
+          "question": "Ed's _______ was apparent in the fumbling and agitated way that he approached his supervisor's office.",
+          "options": {
+            "A": "discomposure",
+            "B": "alacrity",
+            "C": "impunity",
+            "D": "equanimity",
+            "E": "fortitude"
+          },
+          "correct_answer": "A",
+          "explanation": "discomposure - \"Discomposure\" means agitation or loss of composure, perfectly matching the description of Ed's nervous approach."
+        },
+        {
+          "id": 3,
+          "question": "Mavis described the recently published treatise as inane, insipid, and _______, just another affirmation of the obvious.",
+          "options": {
+            "A": "banal",
+            "B": "baleful",
+            "C": "inspired",
+            "D": "successful",
+            "E": "profound"
+          },
+          "correct_answer": "A",
+          "explanation": "banal - \"Banal\" means lacking in originality, making it a perfect match for describing something as an uninspired repeat of the obvious."
+        },
+        {
+          "id": 4,
+          "question": "Preservationists believe that wildlife must have designated places of _______, where animals will not be _______ by human intruders.",
+          "options": {
+            "A": "exhibition - controlled",
+            "B": "openness - nurtured",
+            "C": "refuge - disturbed",
+            "D": "vulnerability - perceived",
+            "E": "safety - abandoned"
+          },
+          "correct_answer": "C",
+          "explanation": "refuge . . disturbed - \"Refuge\" means a condition of being safe or sheltered from danger, and \"disturbed\" means interrupted or agitated. This pairing best describes a sanctuary for wildlife undisturbed by humans."
+        },
+        {
+          "id": 5,
+          "question": "Horror movies have _______ effect, purging our fears of the unknown by giving them artistic expression.",
+          "options": {
+            "A": "an indiscernible",
+            "B": "an analogous",
+            "C": "a malleable",
+            "D": "a transient",
+            "E": "a cathartic"
+          },
+          "correct_answer": "E",
+          "explanation": "a cathartic - \"Cathartic\" means providing psychological relief through the open expression of strong emotions. It suits the context of horror movies helping viewers purge fears."
+        },
+        {
+          "id": 6,
+          "question": "The _______ of Sandra Cisneros' works, which have sold many thousands of copies, is reflected in her _______ readership.",
+          "options": {
+            "A": "variety - narrow",
+            "B": "popularity - wide",
+            "C": "provincialism - liberal",
+            "D": "integrity - scattered",
+            "E": "control - concerned"
+          },
+          "correct_answer": "B",
+          "explanation": "popularity . . wide - \"Popularity\" reflects being liked or admired by many people, and \"wide\" indicates a broad scope, fitting the description of Sandra Cisneros' works having a large audience."
+        },
+        {
+          "id": 7,
+          "question": "Despite their technical _______, sixteenth-century maps of the Caribbean provide _______ information for geographers and historians.",
+          "options": {
+            "A": "inaccuracies - imaginative",
+            "B": "limitations - abundant",
+            "C": "interest - additional",
+            "D": "precision - great",
+            "E": "proficiency - considerable"
+          },
+          "correct_answer": "B",
+          "explanation": "limitations . . abundant - Despite \"limitations\" (restrictions or deficiencies), these maps provide \"abundant\" (plentiful) information, indicating a richness of data despite flaws."
+        },
+        {
+          "id": 8,
+          "question": "Much work was needed to determine the distances between the atoms, the angles between the chemical bonds, and other _______ features.",
+          "options": {
+            "A": "structural",
+            "B": "expressive",
+            "C": "indefinite",
+            "D": "rational",
+            "E": "nonexistant"
+          },
+          "correct_answer": "A",
+          "explanation": "structural - \"Structural\" pertains to the arrangement or organization of something, fitting the description of studying atoms' arrangements in chemistry."
+        },
+        {
+          "id": 9,
+          "question": "The company rewarded Smith for his _______ ability to think for himself; many of his rivals in the industry, in contrast, merely absorb and _______ the cliches of contemporary business.",
+          "options": {
+            "A": "instinctive - forget",
+            "B": "unrecognized - obey",
+            "C": "touchy - ignore",
+            "D": "mindless - enjoy",
+            "E": "uncommon - repeat"
+          },
+          "correct_answer": "E",
+          "explanation": "uncommon . . repeat - \"Uncommon\" means not ordinarily encountered, and \"repeat\" refers to doing something again. This highlights the distinctiveness of Smith's thought process compared to peers who often just reiterate business cliches."
+        },
+        {
+          "id": 10,
+          "question": "The establishment of a women's college by the Cherokee nation during the 1850's is one of many _______ of the considerable status traditionally _______ by Cherokee women.",
+          "options": {
+            "A": "illustrations - held",
+            "B": "refutations - sustained",
+            "C": "demonstrations - relinquished",
+            "D": "explications - enjoyed",
+            "E": "manifestations - studied"
+          },
+          "correct_answer": "A",
+          "explanation": "illustrations . . held - \"Illustrations\" refers to examples, and \"held\" means possessed or maintained, accurately describing the status of Cherokee women as reflected by the college's establishment."
+        },
+        {
+          "id": 11,
+          "question": "The collection of animals in the laboratory was a virtual _______ that included sea urchins, mice, dogs, monkeys, and chimpanzees.",
+          "options": {
+            "A": "milieu",
+            "B": "sanctuary",
+            "C": "arboretum",
+            "D": "cavalcade",
+            "E": "menagerie"
+          },
+          "correct_answer": "E",
+          "explanation": "menagerie - \"Menagerie\" means a collection of wild animals kept for exhibition, fitting the diverse collection in the laboratory."
+        },
+        {
+          "id": 12,
+          "question": "Although in most of Jorge Edwards' stories the references to politics are subtle, in one of his recent works his criticism of the government is _______.",
+          "options": {
+            "A": "astute",
+            "B": "discreet",
+            "C": "scathing",
+            "D": "impersonal",
+            "E": "uninspiring"
+          },
+          "correct_answer": "C",
+          "explanation": "scathing - \"Scathing\" means witheringly scornful, perfectly describing harsh criticism of the government."
+        },
+        {
+          "id": 13,
+          "question": "Some of the region's ranches belong to _______ landowners; they live elsewhere and visit their ranches only rarely.",
+          "options": {
+            "A": "domestic",
+            "B": "absentee",
+            "C": "joint",
+            "D": "bucolic",
+            "E": "rural"
+          },
+          "correct_answer": "B",
+          "explanation": "absentee - \"Absentee\" refers to someone absent from a place, especially an owner periodically absent from property they own, fitting the description of ranch owners who rarely visit."
+        },
+        {
+          "id": 14,
+          "question": "Because Ruth's parents often _______ their plans as soon as they were formed, she assumed all adults were as _______ as her parents.",
+          "options": {
+            "A": "cancelled - indulgent",
+            "B": "developed - vivacious",
+            "C": "solidified - capricious",
+            "D": "changed - mercurial",
+            "E": "altered - obstinate"
+          },
+          "correct_answer": "D",
+          "explanation": "changed . . mercurial - \"Changed\" means altered, and \"mercurial\" means volatile or subject to sudden or unpredictable changes, precisely describing the parents' behavior."
+        },
+        {
+          "id": 15,
+          "question": "Observing that young children are almost invariably _______ racial prejudice, the sociologist concluded that bigotry manifested by adults is therefore _______.",
+          "options": {
+            "A": "immune to - typical",
+            "B": "protected from - juvenile",
+            "C": "interested in - unforeseen",
+            "D": "cured of - condoned",
+            "E": "free of - learned"
+          },
+          "correct_answer": "E",
+          "explanation": "free of . . learned - Children being \"free of\" (without) racial prejudice suggests that such attitudes are not innate but \"learned\" (acquired behavior)."
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_05",
+      "test_title": "SAT sentence completion practice test 5",
+      "category": "Sentence Completion",
+      "questions_count": 15,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Gwen Guthrie's controversial compact disc was _______ by wary radio programmers until the city's listening audience _______ her work and requested its airplay.",
+          "options": {
+            "A": "ignored - initiated",
+            "B": "banned - overlooked",
+            "C": "dismissed - praised",
+            "D": "justified - boycotted",
+            "E": "appreciated - enjoyed"
+          },
+          "correct_answer": "C",
+          "explanation": "dismissed . . praised - Gwen Guthrie's CD being initially \"dismissed\" by radio programmers until it was \"praised\" by the audience and thus requested for airplay makes the most logical sequence."
+        },
+        {
+          "id": 2,
+          "question": "When autumn comes to the Southwest, the chamisa plant blooms, and this previously _______ shrub suddenly seems to be everywhere.",
+          "options": {
+            "A": "omnipresent",
+            "B": "precipitous",
+            "C": "flowering",
+            "D": "dazzling",
+            "E": "inconspicuous"
+          },
+          "correct_answer": "E",
+          "explanation": "inconspicuous - The chamisa plant being \"inconspicuous\" (not clearly visible) before blooming contrasts effectively with it suddenly seeming to be everywhere."
+        },
+        {
+          "id": 3,
+          "question": "In sharp contrast to the previous night's revelry, the wedding was _______ affair.",
+          "options": {
+            "A": "a fervent",
+            "B": "a dignified",
+            "C": "a chaotic",
+            "D": "an ingenious",
+            "E": "a jubilant"
+          },
+          "correct_answer": "B",
+          "explanation": "a dignified - Describing the wedding as \"a dignified\" (characterized by serious and respectful behavior) affair contrasts sharply with the previous night's revelry."
+        },
+        {
+          "id": 4,
+          "question": "Because Congress exempted the _______ of household products from its regulation of hazardous waste, consumers continue to contribute to toxic pollution by improperly _______ dangerous substances.",
+          "options": {
+            "A": "purchase - manufacturing",
+            "B": "enlargement - preserving",
+            "C": "distribution - eliminating",
+            "D": "abundance - economizing",
+            "E": "disposal - discarding"
+          },
+          "correct_answer": "E",
+          "explanation": "disposal . . discarding - \"Disposal\" (the process of throwing away) and \"discarding\" (getting rid of) hazardous waste by consumers highlight the regulatory exemption and its implications."
+        },
+        {
+          "id": 5,
+          "question": "As a boy and young man, Paul Cézanne was _______ but also _______: extremely passionate about painting yet unusually restrained socially.",
+          "options": {
+            "A": "auspicious - reticent",
+            "B": "zealous - compulsive",
+            "C": "ardent - inhibited",
+            "D": "prudent - fixated",
+            "E": "impetuous - officious"
+          },
+          "correct_answer": "C",
+          "explanation": "ardent . . inhibited - Paul Cézanne being \"ardent\" (very enthusiastic or passionate) about painting, yet \"inhibited\" (restrained in expression) socially, captures the contrast in his personality traits."
+        },
+        {
+          "id": 6,
+          "question": "The debate over adopting the constitution was by no means a _______ discourse: tempers flared and _______ resounded throughout the meeting hall.",
+          "options": {
+            "A": "peaceful - accommodations",
+            "B": "contentious - insults",
+            "C": "tense - opinions",
+            "D": "decorous - invectives",
+            "E": "genteel - anecdotes"
+          },
+          "correct_answer": "B",
+          "explanation": "contentious . . insults - The description of the debate as \"contentious\" (causing an argument) with \"insults\" (disrespectful remarks) resounding fits the intense and heated nature of the discourse."
+        },
+        {
+          "id": 7,
+          "question": "The medical community seemed so factional that medical progress was often accompanied by _______, with each step forward creating new enmities.",
+          "options": {
+            "A": "sacrifice",
+            "B": "astonishment",
+            "C": "coordination",
+            "D": "conflict",
+            "E": "error"
+          },
+          "correct_answer": "D",
+          "explanation": "conflict - \"Conflict\" (a serious disagreement or argument) best describes the nature of factional disputes within the medical community that could hinder progress."
+        },
+        {
+          "id": 8,
+          "question": "After years of speaking with smug superiority to colleagues, the manager finally admitted that such an attitude was _______.",
+          "options": {
+            "A": "arrogant",
+            "B": "cerebral",
+            "C": "plausible",
+            "D": "unassailable",
+            "E": "frugal"
+          },
+          "correct_answer": "A",
+          "explanation": "arrogant - Admitting that a smug superiority was \"arrogant\" (having an exaggerated sense of one's own importance) fits the context of recognizing one's overbearing attitude."
+        },
+        {
+          "id": 9,
+          "question": "Despite their attempts at _______, the _______ between Peter and Fred was barely suppressed.",
+          "options": {
+            "A": "camaraderie - admiration",
+            "B": "reconciliation - forgiveness",
+            "C": "geniality - antipathy",
+            "D": "estrangement - hostility",
+            "E": "earnestness - severity"
+          },
+          "correct_answer": "C",
+          "explanation": "geniality . . antipathy - Despite attempts at \"geniality\" (friendliness), the \"antipathy\" (deep-seated feeling of dislike) between Peter and Fred being barely suppressed fits the scenario."
+        },
+        {
+          "id": 10,
+          "question": "The economic position of the Victorian working poor was so _______ that even a brief spell of unemployment was likely to plunge them into _______.",
+          "options": {
+            "A": "comfortable - despair",
+            "B": "sanguine - helplessness",
+            "C": "perilous - excess",
+            "D": "dire - prosperity",
+            "E": "tenuous - destitution"
+          },
+          "correct_answer": "E",
+          "explanation": "tenuous . . destitution - Describing the economic position as \"tenuous\" (very weak or slight) leading to \"destitution\" (extreme poverty) captures the precarious financial situation of the Victorian working poor."
+        },
+        {
+          "id": 11,
+          "question": "Although some of the text's language is archaic and virtually indecipherable, most of it is surprisingly _______.",
+          "options": {
+            "A": "intelligible",
+            "B": "convoluted",
+            "C": "florid",
+            "D": "constrained",
+            "E": "elevated"
+          },
+          "correct_answer": "A",
+          "explanation": "intelligible - Most of the text being \"intelligible\" (able to be understood) contrasts well with parts that are archaic and hard to decipher."
+        },
+        {
+          "id": 12,
+          "question": "The sound advice given by the eleventh-century medical scholar Trotula in her writings on women's health _______ some of our assumptions about the inadequacy of medieval medicine.",
+          "options": {
+            "A": "belies",
+            "B": "bypasses",
+            "C": "elucidates",
+            "D": "compounds",
+            "E": "camouflages"
+          },
+          "correct_answer": "A",
+          "explanation": "belies - Trotula's sound advice \"belies\" (contradicts) our assumptions about medieval medicine's inadequacy, highlighting that her contributions were unexpectedly advanced."
+        },
+        {
+          "id": 13,
+          "question": "Although Ms. Harvey's disposition was generally _______, she could become enraged when sufficiently _______.",
+          "options": {
+            "A": "vicious - ignored",
+            "B": "serene - provoked",
+            "C": "energetic - disappointed",
+            "D": "meek - complimented",
+            "E": "perverse - betrayed"
+          },
+          "correct_answer": "B",
+          "explanation": "serene . . provoked - Ms. Harvey being \"serene\" (calm and peaceful) typically but becoming enraged when \"provoked\" (stimulated to react) aligns with a character who is generally calm but has triggers."
+        },
+        {
+          "id": 14,
+          "question": "The playwright provides us, the audience, with the _______ feeling of _______; we revel in the power to perceive connections that the characters cannot perceive.",
+          "options": {
+            "A": "delightful - diligence",
+            "B": "exhilarating - omniscience",
+            "C": "despondent - sensitivity",
+            "D": "restful - sarcasm",
+            "E": "frentic - despair"
+          },
+          "correct_answer": "B",
+          "explanation": "exhilarating . . omniscience - Providing the audience with an \"exhilarating\" (thrilling) feeling of \"omniscience\" (knowing everything) captures the empowerment felt by the audience in understanding more than the characters."
+        },
+        {
+          "id": 15,
+          "question": "The ambassador viewed his peacemaking mission to the warring border countries with _______, expecting that _______ was unlikely in the near future.",
+          "options": {
+            "A": "enthusiasm - mediation",
+            "B": "cynicism - conflict",
+            "C": "trepidation - reconciliation",
+            "D": "satisfaction - security",
+            "E": "elation - compromise"
+          },
+          "correct_answer": "C",
+          "explanation": "trepidation . . reconciliation - The ambassador viewing his mission with \"trepidation\" (a feeling of fear or agitation) because \"reconciliation\" (the restoration of friendly relations) was unlikely reflects his apprehension."
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_06",
+      "test_title": "SAT sentence completion practice test 6",
+      "category": "Sentence Completion",
+      "questions_count": 16,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Despite _______ on taking rare tamarins from their habitat, the illegal trade in the tiny monkeys remains _______.",
+          "options": {
+            "A": "commendations - obligatory",
+            "B": "consultations - predominant",
+            "C": "restrictions - local",
+            "D": "penalties - illicit",
+            "E": "prohibitions - active"
+          },
+          "correct_answer": "E",
+          "explanation": "prohibitions . . active - \"Prohibitions\" means official restrictions, and \"active\" means ongoing or continuing, indicating that despite these bans, the illegal activity persists."
+        },
+        {
+          "id": 2,
+          "question": "Representing a round world on a flat surface is impossible without some _______: the Mercator projection map shows Greenland as over ten times larger than Mexico, a country in fact only slightly smaller than Greenland.",
+          "options": {
+            "A": "oversight",
+            "B": "simplification",
+            "C": "distortion",
+            "D": "sophistication",
+            "E": "superficiality"
+          },
+          "correct_answer": "C",
+          "explanation": "distortion - \"Distortion\" means a change or exaggeration that distorts reality, perfectly fitting the context of a map projection that inaccurately represents actual sizes."
+        },
+        {
+          "id": 3,
+          "question": "The highly publicized redesign of the car is essentially _______: the exterior has been updated, but the engine remains unchanged.",
+          "options": {
+            "A": "intuitive",
+            "B": "cosmetic",
+            "C": "incoherent",
+            "D": "consequential",
+            "E": "retroactive"
+          },
+          "correct_answer": "B",
+          "explanation": "cosmetic - \"Cosmetic\" refers to superficial changes that affect only the appearance, ideal for describing an updated car exterior with an unchanged engine."
+        },
+        {
+          "id": 4,
+          "question": "Many of our memories are _______, escaping our consciousness just as we strain to recall a face or a name.",
+          "options": {
+            "A": "elusive",
+            "B": "pervasive",
+            "C": "unvaried",
+            "D": "insensitive",
+            "E": "impractical"
+          },
+          "correct_answer": "A",
+          "explanation": "elusive - \"Elusive\" means difficult to catch or recall, fitting the description of memories that are hard to grasp as we try to remember them."
+        },
+        {
+          "id": 5,
+          "question": "Although Caroline Gordon was rigorously objective in her journalistic writing, her lively and _______ private correspondence _______ a delightful capacity for biting commentary on the social scene.",
+          "options": {
+            "A": "incisive - disguised",
+            "B": "eloquent - derided",
+            "C": "dispassionate - demonstrated",
+            "D": "exuberant - minimized",
+            "E": "entertaining - exhibited"
+          },
+          "correct_answer": "E",
+          "explanation": "entertaining . . exhibited - \"Entertaining\" means enjoyable or amusing, and \"exhibited\" means displayed or demonstrated, fitting the description of her lively private letters showing her sharp commentary."
+        },
+        {
+          "id": 6,
+          "question": "An effective member of a debating team must focus clearly on the _______ issue and avoid _______ arguments.",
+          "options": {
+            "A": "equivocal - obstreperous",
+            "B": "designated - pertinent",
+            "C": "comprehensive - general",
+            "D": "principal - peripheral",
+            "E": "subtle - significant"
+          },
+          "correct_answer": "D",
+          "explanation": "principal . . peripheral - \"Principal\" means main or most important, and \"peripheral\" means of secondary or minor importance, capturing the need for a debater to concentrate on the main issue."
+        },
+        {
+          "id": 7,
+          "question": "The _______ with which merchants and landowners in early-nineteenth-century Maryland and Virginia _______ Joshua Johnston's professional services attests to his artistic skill as a portrait painter.",
+          "options": {
+            "A": "avidness - sought",
+            "B": "diffidence - purchased",
+            "C": "patience - replaced",
+            "D": "elegance - regarded",
+            "E": "zealousness - overlooked"
+          },
+          "correct_answer": "A",
+          "explanation": "avidness . . sought - \"Avidness\" means eagerness or enthusiasm, and \"sought\" means actively looked for or desired, describing the strong demand for Johnston's services."
+        },
+        {
+          "id": 8,
+          "question": "The man's colleagues characterized him as _______ because he had an irritable, quarrelsome disposition.",
+          "options": {
+            "A": "tyrannical",
+            "B": "disingenuous",
+            "C": "sanctimonious",
+            "D": "cantankerous",
+            "E": "morose"
+          },
+          "correct_answer": "D",
+          "explanation": "cantankerous - \"Cantankerous\" means bad-tempered or argumentative, fitting the description of someone known for being irritable and quarrelsome."
+        },
+        {
+          "id": 9,
+          "question": "In 1575 Venetians instituted an annual celebration to _______ the end of the _______ that had struck the city.",
+          "options": {
+            "A": "lament - turmoil",
+            "B": "commemorate - plague",
+            "C": "eulogize - pestilence",
+            "D": "hail - prosperity",
+            "E": "solemnize - fame"
+          },
+          "correct_answer": "B",
+          "explanation": "commemorate . . plague - \"Commemorate\" means to honor or remember, and \"plague\" refers to a contagious disease or calamitous event. This fits the historical context of remembering the end of a devastating event."
+        },
+        {
+          "id": 10,
+          "question": "Lena Horne's singing style is such that she can invest even the most _______ lyrics with dramatic meaning.",
+          "options": {
+            "A": "harmonious",
+            "B": "sensational",
+            "C": "impeccable",
+            "D": "vapid",
+            "E": "esteemed"
+          },
+          "correct_answer": "D",
+          "explanation": "vapid - \"Vapid\" means offering nothing stimulating or challenging, fitting the description of bland lyrics that Horne can enhance dramatically."
+        },
+        {
+          "id": 11,
+          "question": "A long-standing theory about the migration of green turtles was _______ by an innovative marine biologist who graciously defused potential _______ by dedicating her work to the original researcher.",
+          "options": {
+            "A": "instigated - rancor",
+            "B": "renounced - approval",
+            "C": "displaced - attribution",
+            "D": "enhanced - alteration",
+            "E": "repudiated - acrimony"
+          },
+          "correct_answer": "E",
+          "explanation": "repudiated . . acrimony - \"Repudiated\" means rejected, and \"acrimony\" means bitterness or ill feeling, fitting the context where a new theory overturns an old one and the researcher avoids bitterness by honoring the original theorist."
+        },
+        {
+          "id": 12,
+          "question": "Most pioneers _______ this valley on their journey to the West because its rugged terrain and frequent landslides made it a _______ place for travelers.",
+          "options": {
+            "A": "flanked - fascinating",
+            "B": "avoided - necessary",
+            "C": "encompassed - curious",
+            "D": "enjoyed - troublesome",
+            "E": "skirted - hazardous"
+          },
+          "correct_answer": "E",
+          "explanation": "skirted . . hazardous - \"Skirted\" means to go around or avoid, and \"hazardous\" means dangerous, capturing the avoidance of a dangerous area by travelers."
+        },
+        {
+          "id": 13,
+          "question": "Ballads often praise popular figures who have performed feats that many perceive as _______, such as defending the poor or resisting _______ authority.",
+          "options": {
+            "A": "modest - acceptable",
+            "B": "inescapable - legitimate",
+            "C": "insufficient - overpowering",
+            "D": "admirable - unjust",
+            "E": "unbelievable - tolerable"
+          },
+          "correct_answer": "D",
+          "explanation": "admirable . . unjust - \"Admirable\" means deserving respect or approval, and \"unjust\" means not based on fairness. This fits the context of ballads celebrating heroes who stand against unfair treatment."
+        },
+        {
+          "id": 14,
+          "question": "The serious purpose of the paper-airplane flying contest, which attracted many novel and sometimes truly _______ entries, was to determine whether any _______ aerodynamic designs could be discovered.",
+          "options": {
+            "A": "unorthodox - conventional",
+            "B": "bizarre - revolutionary",
+            "C": "derivative - imaginative",
+            "D": "mundane - predictable",
+            "E": "ungainly - aesthetic"
+          },
+          "correct_answer": "B",
+          "explanation": "bizarre . . revolutionary - \"Bizarre\" means very strange or unusual, and \"revolutionary\" means involving a complete or dramatic change, fitting the description of innovative entries in a contest designed to find new aerodynamic solutions."
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_07",
+      "test_title": "SAT sentence completion practice test 7",
+      "category": "Sentence Completion",
+      "questions_count": 16,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Carson presents her case so strongly and logically that only the prejudiced or the _______ will attempt to _______ her.",
+          "options": {
+            "A": "impartial - defy",
+            "B": "doubtful - champion",
+            "C": "gullible - believe",
+            "D": "obstinate - contradict",
+            "E": "irrational - follow"
+          },
+          "correct_answer": "D",
+          "explanation": "obstinate . . contradict - \"Obstinate\" means stubbornly refusing to change one's opinion, which fits the context of those unlikely to accept Carson's well-argued case, and \"contradict\" means to assert the opposite."
+        },
+        {
+          "id": 2,
+          "question": "Over the years the anthropologist's opinions had _______: he refused to tolerate new ideas and nothing could change his mind.",
+          "options": {
+            "A": "digressed",
+            "B": "proliferated",
+            "C": "ossified",
+            "D": "germinated",
+            "E": "incubated"
+          },
+          "correct_answer": "C",
+          "explanation": "ossified - \"Ossified\" means become fixed and rigid, typically referring to ideas that have hardened and cannot be changed."
+        },
+        {
+          "id": 3,
+          "question": "As the first _______ of the political campaign, the senator unleashed a spirited verbal attack on her leading opponent.",
+          "options": {
+            "A": "salvo",
+            "B": "encore",
+            "C": "palliative",
+            "D": "concession",
+            "E": "demurral"
+          },
+          "correct_answer": "A",
+          "explanation": "salvo - \"Salvo\" refers to a sudden, vigorous, or aggressive act or series of acts, making it suitable for describing an aggressive political campaign start."
+        },
+        {
+          "id": 4,
+          "question": "Although visitors initially may find touring the city by subway to be _______, they are pleased to discover that subways are an inexpensive and _______ way to get around.",
+          "options": {
+            "A": "wasteful - generous",
+            "B": "daunting - efficient",
+            "C": "extravagant - prohibitive",
+            "D": "convenient - solitary",
+            "E": "enjoyable - easy"
+          },
+          "correct_answer": "B",
+          "explanation": "daunting . . efficient - \"Daunting\" means intimidating, which can describe the initial experience of navigating a subway system, while \"efficient\" denotes being effective without wasting time or effort."
+        },
+        {
+          "id": 5,
+          "question": "One critic asserts that modern urban architecture causes sensory deprivation because it fails to provide visual and tactile _______.",
+          "options": {
+            "A": "latency",
+            "B": "stimulation",
+            "C": "complacence",
+            "D": "confusion",
+            "E": "extension"
+          },
+          "correct_answer": "B",
+          "explanation": "stimulation - \"Stimulation\" means encouragement of activity or excitement, fitting for describing what modern urban architecture lacks in providing visual and tactile experiences."
+        },
+        {
+          "id": 6,
+          "question": "Because little rain falls in the district during summer, municipalities are necessarily _______ to _______ water from winter storms.",
+          "options": {
+            "A": "ready - squander",
+            "B": "reluctant - retain",
+            "C": "free - absorb",
+            "D": "careful - store",
+            "E": "unwilling - conserve"
+          },
+          "correct_answer": "D",
+          "explanation": "careful . . store - \"Careful\" implies being cautious and \"store\" means to accumulate for future use, fitting the description of managing limited water resources."
+        },
+        {
+          "id": 7,
+          "question": "Toni Cade Bambara's novels are engrossing because the protagonists, in striving to achieve goals, are not simply _______ characters.",
+          "options": {
+            "A": "passive",
+            "B": "tangible",
+            "C": "abandoned",
+            "D": "autonomous",
+            "E": "redundant"
+          },
+          "correct_answer": "A",
+          "explanation": "passive - \"Passive\" means accepting or allowing what happens without active response, fitting the description of characters who do not actively pursue goals."
+        },
+        {
+          "id": 8,
+          "question": "Once his integrity had been _______, the mayoral candidate was quick both to _______ these attacks and to issue counterattacks.",
+          "options": {
+            "A": "debunked - buttress",
+            "B": "restored - recommence",
+            "C": "revoked - relinquish",
+            "D": "impugned - repudiate",
+            "E": "vitiated - avoid"
+          },
+          "correct_answer": "D",
+          "explanation": "impugned . . repudiate - \"Impugned\" means challenged or questioned, and \"repudiate\" means to deny the truth or validity of something."
+        },
+        {
+          "id": 9,
+          "question": "New data measuring the _______ of land beneath the oceans permit accurate generalizations about the topography of the seafloor.",
+          "options": {
+            "A": "models",
+            "B": "contours",
+            "C": "remnants",
+            "D": "populations",
+            "E": "pigments"
+          },
+          "correct_answer": "B",
+          "explanation": "contours - \"Contours\" means an outline representing the shape or form of something, fitting for describing measurements that help define the topography of the seafloor."
+        },
+        {
+          "id": 10,
+          "question": "Excessive secrecy tends to _______ excessive curiosity and thus serves to _______ the very impulses against which it guards.",
+          "options": {
+            "A": "inhibit - protect",
+            "B": "disguise - supplant",
+            "C": "satisfy - limit",
+            "D": "compel - deride",
+            "E": "invite - provoke"
+          },
+          "correct_answer": "E",
+          "explanation": "invite . . provoke - \"Invite\" means to encourage or make likely, and \"provoke\" means to stimulate or give rise to a reaction, appropriately describing how secrecy can lead to increased curiosity."
+        },
+        {
+          "id": 11,
+          "question": "In frigid regions a layer of permafrost under the soil surface prevents water from sinking deep into the soil, and so the water _______ the land, helping to create bog and _______ conditions.",
+          "options": {
+            "A": "freezes - tropical",
+            "B": "parches - marsh",
+            "C": "inundates - desert",
+            "D": "aerates - jungle",
+            "E": "floods - swamp"
+          },
+          "correct_answer": "E",
+          "explanation": "floods . . swamp - \"Floods\" refers to covering or submerging with water, and \"swamp\" describes a wet, boggy area, effectively describing the hydrological impact of permafrost."
+        },
+        {
+          "id": 12,
+          "question": "Although the bystander's account of the car accident at first seemed _______, the police officer was surprised, on further investigation, to find that it was _______.",
+          "options": {
+            "A": "dubious - erroneous",
+            "B": "incongruous - inconsistent",
+            "C": "implausible - correct",
+            "D": "logical - pertinent",
+            "E": "probable - coherent"
+          },
+          "correct_answer": "C",
+          "explanation": "implausible . . correct - \"Implausible\" means not seeming reasonable, fitting the initial skepticism about the bystander's account, while \"correct\" means true or accurate, fitting the outcome of the investigation."
+        },
+        {
+          "id": 13,
+          "question": "The legislation facing Congress was so _______ that it threatened to shatter the governing body's fragile bipartisanship.",
+          "options": {
+            "A": "divisive",
+            "B": "transparent",
+            "C": "concordant",
+            "D": "repetitive",
+            "E": "rhetorical"
+          },
+          "correct_answer": "A",
+          "explanation": "divisive - \"Divisive\" means tending to cause disagreement or hostility between people, perfectly describing legislation that could break the fragile unity in a bipartisan context."
+        },
+        {
+          "id": 14,
+          "question": "In All God's Children Need Traveling Shoes, author Maya Angelou uses _______, brief descriptive sketches, to provide _______ view of Ghana that clearly details the land and its people.",
+          "options": {
+            "A": "missives - an illusory",
+            "B": "themes - a thorough",
+            "C": "vignettes - a vivid",
+            "D": "treatises - an authentic",
+            "E": "abstracts - an ambiguous"
+          },
+          "correct_answer": "C",
+          "explanation": "vignettes . . a vivid - \"Vignettes\" means short descriptive literary sketches, and \"vivid\" means producing powerful feelings or strong, clear images in the mind."
+        },
+        {
+          "id": 15,
+          "question": "Because an older horse is more _______ than a younger one, it is safer for a novice rider.",
+          "options": {
+            "A": "frolicsome",
+            "B": "cantankerous",
+            "C": "gargantuan",
+            "D": "tractable",
+            "E": "precipitate"
+          },
+          "correct_answer": "D",
+          "explanation": "tractable - \"Tractable\" means easy to control or influence, fitting the description of why an older horse would be safer for a novice rider."
+        },
+        {
+          "id": 16,
+          "question": "The library's collection is a _______ of Asian American historical documents, including rare materials about race relations.",
+          "options": {
+            "A": "summary",
+            "B": "fabrication",
+            "C": "consensus",
+            "D": "trove",
+            "E": "replication"
+          },
+          "correct_answer": "D",
+          "explanation": "trove - \"Trove\" means a collection of valuable items, fitting the description of the library's collection of rare and valuable documents."
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_08",
+      "test_title": "SAT sentence completion practice test 8",
+      "category": "Sentence Completion",
+      "questions_count": 16,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Seeking to _______ what people view and read by determining what art and literature should be available, censorship laws directly _______ free expression.",
+          "options": {
+            "A": "govern - liberate",
+            "B": "juxtapose - prescribe",
+            "C": "defer - nullify",
+            "D": "control - prohibit",
+            "E": "balance - promote"
+          },
+          "correct_answer": "D",
+          "explanation": "control . . prohibit - \"Control\" means to exercise authority over something, and \"prohibit\" means to formally forbid, perfectly capturing the effect of censorship laws on free expression."
+        },
+        {
+          "id": 2,
+          "question": "Myra laughed exuberantly and embraced her friends repeatedly, so _______ was she about having been selected.",
+          "options": {
+            "A": "ambivalent",
+            "B": "quizzical",
+            "C": "euphoric",
+            "D": "jaded",
+            "E": "exacting"
+          },
+          "correct_answer": "C",
+          "explanation": "euphoric - \"Euphoric\" describes a feeling of intense excitement and happiness, aligning with Myra's actions of laughing and embracing her friends."
+        },
+        {
+          "id": 3,
+          "question": "It would be a waste of time for any reviewer to bother _______ a book whose utter worthlessness is _______ to even the least discerning reader.",
+          "options": {
+            "A": "enjoying - doubtful",
+            "B": "mocking - figurative",
+            "C": "assessing - welcome",
+            "D": "condemning - obvious",
+            "E": "ignoring - obnoxious"
+          },
+          "correct_answer": "D",
+          "explanation": "condemning . . obvious - \"Condemning\" means expressing complete disapproval, suitable for a reviewer's reaction to a worthless book. \"Obvious\" means easily perceived, indicating that the book's flaws are clear to even casual readers."
+        },
+        {
+          "id": 4,
+          "question": "The new policy has been called a quiet revolution because, though introduced without _______, it is already producing _______ changes.",
+          "options": {
+            "A": "warning - specious",
+            "B": "fanfare - momentous",
+            "C": "concealment - transient",
+            "D": "hesitation - ostensible",
+            "E": "debate - negligible"
+          },
+          "correct_answer": "B",
+          "explanation": "fanfare . . momentous - \"Fanfare\" refers to a display of publicity or spectacle, and \"momentous\" means of great importance or significance, effectively describing a policy introduced quietly but having significant effects."
+        },
+        {
+          "id": 5,
+          "question": "When two chemical compounds are combined, a _______ effect can be achieved: the resulting combination can be more potent than either of the individual compounds alone.",
+          "options": {
+            "A": "synergistic",
+            "B": "naturalistic",
+            "C": "competitive",
+            "D": "retroactive",
+            "E": "neutralizing"
+          },
+          "correct_answer": "A",
+          "explanation": "synergistic - \"Synergistic\" refers to the interaction or cooperation of two or more substances to produce a combined effect greater than the sum of their separate effects."
+        },
+        {
+          "id": 6,
+          "question": "Artists who are described as _______ are the first to experiment with new forms or concepts.",
+          "options": {
+            "A": "aesthetic",
+            "B": "partisan",
+            "C": "decorous",
+            "D": "cerebral",
+            "E": "avant-garde"
+          },
+          "correct_answer": "E",
+          "explanation": "avant-garde - \"Avant-garde\" refers to new and experimental ideas and methods, especially in the arts, fitting the description of artists who first experiment with new forms or concepts."
+        },
+        {
+          "id": 7,
+          "question": "Responding to criticism that the script was rambling and _______, the new screenwriter revised the dialogue for greater succinctness and _______.",
+          "options": {
+            "A": "engaging - simplicity",
+            "B": "subjective - ambiguity",
+            "C": "muddled - clarity",
+            "D": "terse - emptiness",
+            "E": "difficult - abstraction"
+          },
+          "correct_answer": "C",
+          "explanation": "muddled . . clarity - \"Muddled\" means confused or disorganized, and \"clarity\" refers to the quality of being clear, accurately describing the revision process from a rambling script to a succinct one."
+        },
+        {
+          "id": 8,
+          "question": "During the 1990's, Shanghai benefited from an architectural _______, the result of a dramatic increase in innovative and artistic building.",
+          "options": {
+            "A": "intransigence",
+            "B": "plenitude",
+            "C": "desecration",
+            "D": "stagnation",
+            "E": "renaissance"
+          },
+          "correct_answer": "E",
+          "explanation": "renaissance - \"Renaissance\" refers to a revival of art and culture, appropriately describing the architectural boom in Shanghai characterized by innovative and artistic building."
+        },
+        {
+          "id": 9,
+          "question": "Many subatomic nuclear particles are _______ and nearly _______: they are hard to track as well as to detect.",
+          "options": {
+            "A": "unstable - explosive",
+            "B": "elusive - imperceptible",
+            "C": "minute - immobile",
+            "D": "charged - reactive",
+            "E": "tenuous - indivisible"
+          },
+          "correct_answer": "B",
+          "explanation": "elusive . . imperceptible - \"Elusive\" means difficult to catch or describe, and \"imperceptible\" means impossible to perceive, accurately describing subatomic particles that are hard to track and detect."
+        },
+        {
+          "id": 10,
+          "question": "The crafty child tricked his innocent brother, a particularly _______ and trusting boy, into committing a mischievous prank.",
+          "options": {
+            "A": "guileless",
+            "B": "intrusive",
+            "C": "astute",
+            "D": "opportunistic",
+            "E": "circumspect"
+          },
+          "correct_answer": "A",
+          "explanation": "guileless - \"Guileless\" means devoid of guile; innocent and without deception, fitting the description of an innocent and trusting boy."
+        },
+        {
+          "id": 11,
+          "question": "Ellen Ochoa's _______ with the apparatus in the space shuttle Discovery was apparent when she adroitly manipulated the shuttle's robot arm.",
+          "options": {
+            "A": "compromise",
+            "B": "humility",
+            "C": "machinations",
+            "D": "synergy",
+            "E": "deftness"
+          },
+          "correct_answer": "E",
+          "explanation": "deftness - \"Deftness\" means skillful performance or ability without difficulty, capturing how Ellen Ochoa adeptly manipulated the shuttle's robot arm."
+        },
+        {
+          "id": 12,
+          "question": "Much of our knowledge of dinosaurs comes from excavated bones, which, in _______ other clues such as fossilized tracks and eggs, help us to _______ the evolution of these creatures.",
+          "options": {
+            "A": "convergence with - supplant",
+            "B": "divergence from - decode",
+            "C": "dependence on - belie",
+            "D": "opposition to - amplify",
+            "E": "conjunction with - trace"
+          },
+          "correct_answer": "E",
+          "explanation": "conjunction with . . trace - \"Conjunction with\" means together with, and \"trace\" means to find or discover by investigation, fitting the description of using various clues to outline the evolution of dinosaurs."
+        },
+        {
+          "id": 13,
+          "question": "Vernal pools are among the most _______ of ponds: they form as a result of snowmelt and a high water table in winter, and then they _______ by late summer.",
+          "options": {
+            "A": "transitory - expand",
+            "B": "anachronistic - overflow",
+            "C": "immutable - drain",
+            "D": "itinerant - teem",
+            "E": "ephemeral - evaporate"
+          },
+          "correct_answer": "E",
+          "explanation": "ephemeral . . evaporate - \"Ephemeral\" means lasting for a very short time, and \"evaporate\" means to turn from liquid into vapor, perfectly describing the temporary nature of vernal pools that disappear by late summer."
+        },
+        {
+          "id": 14,
+          "question": "The _______ experiences of Madonna Swan, the 1983 North American Indian Woman of the Year, cannot be fully appreciated if they are _______ in a tidy summary.",
+          "options": {
+            "A": "varied - interposed",
+            "B": "diverse - condensed",
+            "C": "profound - magnified",
+            "D": "transformative - embellished",
+            "E": "impressive - immersed"
+          },
+          "correct_answer": "B",
+          "explanation": "diverse . . condensed - \"Diverse\" means showing a great deal of variety, and \"condensed\" means reduced in volume or size, effectively describing how her varied experiences cannot be fully appreciated if summarized briefly."
+        },
+        {
+          "id": 15,
+          "question": "The representative was a traditionalist, reluctant to support any legislation inconsistent with the nation's most _______ principles.",
+          "options": {
+            "A": "orthodox",
+            "B": "impassioned",
+            "C": "precarious",
+            "D": "impressionable",
+            "E": "indeterminate"
+          },
+          "correct_answer": "A",
+          "explanation": "orthodox - \"Orthodox\" means following or conforming to traditional beliefs and practices, fitting the description of a traditionalist representative reluctant to support inconsistent legislation."
+        },
+        {
+          "id": 16,
+          "question": "The author constructed a scenario in which playful, creative children are rewarded for their _______ and strict, dour adults are punished for their _______.",
+          "options": {
+            "A": "spontaneity - rigidity",
+            "B": "digressions - mirth",
+            "C": "solemnity - malice",
+            "D": "inflexibility - rigor",
+            "E": "improvisations - buoyancy"
+          },
+          "correct_answer": "A",
+          "explanation": "spontaneity . . rigidity - \"Spontaneity\" means the condition of being spontaneous, and \"rigidity\" means the inability to be forced out of shape, fitting the scenario where creative children are rewarded and strict adults are punished."
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_09",
+      "test_title": "SAT sentence completion practice test 9",
+      "category": "Sentence Completion",
+      "questions_count": 16,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Although usually warm and _______ in greeting friends, Lauren was too reserved ever to be truly _______.",
+          "options": {
+            "A": "joyous - conventional",
+            "B": "cordial - effusive",
+            "C": "restrained - gracious",
+            "D": "dismissive - ebullient",
+            "E": "genial - antisocial"
+          },
+          "correct_answer": "B",
+          "explanation": "cordial . . effusive - Lauren's warm and \"cordial\" (friendly and polite) greeting style contrasts with being \"effusive\" (expressing feelings in an unrestrained manner), which she could never be due to her reserved nature."
+        },
+        {
+          "id": 2,
+          "question": "Legal scholars argue that when \"justice\" is interpreted too broadly, the concept becomes _______, easily changed and controlled by outside forces.",
+          "options": {
+            "A": "malleable",
+            "B": "influential",
+            "C": "coherent",
+            "D": "felicitous",
+            "E": "prosaic"
+          },
+          "correct_answer": "A",
+          "explanation": "malleable - \"Malleable\" (able to be easily changed or influenced) fits the description of a concept that becomes overly flexible when defined too broadly."
+        },
+        {
+          "id": 3,
+          "question": "The instructor's voice was so _______ that most students preferred taking a test to listening to its grating sound.",
+          "options": {
+            "A": "receptive",
+            "B": "cajoling",
+            "C": "melodious",
+            "D": "muted",
+            "E": "strident"
+          },
+          "correct_answer": "E",
+          "explanation": "strident - \"Strident\" (loud and harsh; grating) describes the instructor's voice that students found unpleasant."
+        },
+        {
+          "id": 4,
+          "question": "Originally _______ mainly by young, urban audiences, rap music was ultimately _______ by its appreciative listeners of all ages across the country.",
+          "options": {
+            "A": "admired - embraced",
+            "B": "performed - condemned",
+            "C": "derided - ignored",
+            "D": "appropriated - relinquished",
+            "E": "applauded - instigated"
+          },
+          "correct_answer": "A",
+          "explanation": "admired . . embraced - Initially \"admired\" by a specific group, rap music was later \"embraced\" (accepted enthusiastically) by a wider audience."
+        },
+        {
+          "id": 5,
+          "question": "It was out of _______ that Professor Green, the author of several highly respected books in his field, described himself to his colleagues as _______.",
+          "options": {
+            "A": "embarrassment - a paragon",
+            "B": "magnanimity - an avenger",
+            "C": "insolence - a pedant",
+            "D": "egotism - an apprentice",
+            "E": "modesty - a dilettante"
+          },
+          "correct_answer": "E",
+          "explanation": "modesty . . a dilettante - Out of \"modesty\" (freedom from vanity), Professor Green humbly described himself as \"a dilettante\" (a person who cultivates an area of interest without real commitment)."
+        },
+        {
+          "id": 6,
+          "question": "Historian Carlo Botta often contradicted himself, as when he first championed and then _______ the ideals of the French Revolution.",
+          "options": {
+            "A": "invoked",
+            "B": "investigated",
+            "C": "conceived",
+            "D": "coveted",
+            "E": "denounced"
+          },
+          "correct_answer": "E",
+          "explanation": "denounced - Botta first supported and then \"denounced\" (publicly declared to be wrong or evil) the ideals of the French Revolution, indicating a complete reversal in his stance."
+        },
+        {
+          "id": 7,
+          "question": "Luisa worked with extreme precision, _______ that served her well in her law career.",
+          "options": {
+            "A": "a meticulousness",
+            "B": "an effrontery",
+            "C": "an inhibition",
+            "D": "a litigiousness",
+            "E": "an impetuousness"
+          },
+          "correct_answer": "A",
+          "explanation": "a meticulousness - \"A meticulousness\" (the quality of being very careful and precise) is a trait that would notably benefit a legal career."
+        },
+        {
+          "id": 8,
+          "question": "In 1916 Yellowstone National Park had only 25 bison, but the population has since _______ to more than 2,000.",
+          "options": {
+            "A": "dispersed",
+            "B": "mediated",
+            "C": "attenuated",
+            "D": "burgeoned",
+            "E": "reconciled"
+          },
+          "correct_answer": "D",
+          "explanation": "burgeoned - The bison population \"burgeoned\" (began to grow or increase rapidly; flourished), reflecting a significant recovery from a small base."
+        },
+        {
+          "id": 9,
+          "question": "Though surgeon and researcher Charles Drew never enjoyed celebrity, he truly deserves to be _______ for his life's achievements.",
+          "options": {
+            "A": "mollified",
+            "B": "lionized",
+            "C": "accosted",
+            "D": "galvanized",
+            "E": "vilified"
+          },
+          "correct_answer": "B",
+          "explanation": "lionized - Charles Drew deserves to be \"lionized\" (give a lot of public attention and approval to someone; treat as a celebrity), recognizing his significant contributions."
+        },
+        {
+          "id": 10,
+          "question": "The architect advised tearing down the old structure, since he did not consider it sufficiently _______ to _______ the heavy winds of the tropical storm the peninsula was expecting.",
+          "options": {
+            "A": "flimsy - forestall",
+            "B": "hardy - forecast",
+            "C": "robust - withstand",
+            "D": "noteworthy - justify",
+            "E": "ramshackle - repel"
+          },
+          "correct_answer": "C",
+          "explanation": "robust . . withstand - The architect deemed the structure not \"robust\" (strong and healthy) enough to \"withstand\" (remain undamaged by; resist) the severe weather conditions expected."
+        },
+        {
+          "id": 11,
+          "question": "When x-rays were discovered around the turn of the twentieth century, doctors quickly began to _______ their newfound ability to diagnose maladies by peering beneath the surface of the human body.",
+          "options": {
+            "A": "bequeath",
+            "B": "deny",
+            "C": "exploit",
+            "D": "finesse",
+            "E": "divulge"
+          },
+          "correct_answer": "C",
+          "explanation": "exploit - Doctors quickly began to \"exploit\" (make full use and derive benefit from) their new ability to diagnose internal ailments with x-rays."
+        },
+        {
+          "id": 12,
+          "question": "Though he was fascinated by the _______ behavior of others, Darek was, by contrast, the model of _______ in his own comportment.",
+          "options": {
+            "A": "hedonistic - recklessness",
+            "B": "unorthodox - conformity",
+            "C": "restless - agitation",
+            "D": "egotistical - extremity",
+            "E": "unwieldy - rigidity"
+          },
+          "correct_answer": "B",
+          "explanation": "unorthodox . . conformity - Darek's interest in \"unorthodox\" (contrary to what is usual) behavior contrasts with his own \"conformity\" (compliance with standards, rules, or laws)."
+        },
+        {
+          "id": 13,
+          "question": "Teachers who consider cartoons and comic books harmful to students' literacy skills often use class time to _______ these media.",
+          "options": {
+            "A": "deride",
+            "B": "rationalize",
+            "C": "vindicate",
+            "D": "foster",
+            "E": "annotate"
+          },
+          "correct_answer": "A",
+          "explanation": "deride - Teachers often \"deride\" (express contempt for; ridicule) cartoons and comic books, criticizing them as harmful to literacy."
+        },
+        {
+          "id": 14,
+          "question": "Because he had decided not to _______ himself through the sales of his new product, the inventor anonymously donated all profits to charity.",
+          "options": {
+            "A": "compromise",
+            "B": "invigorate",
+            "C": "impoverish",
+            "D": "aggrandize",
+            "E": "debilitate"
+          },
+          "correct_answer": "D",
+          "explanation": "aggrandize - The inventor chose not to \"aggrandize\" (increase the power, status, or wealth of) himself with the profits, opting instead for anonymous donation."
+        },
+        {
+          "id": 15,
+          "question": "Once he had _______ sufficient _______ information, Randall felt confident in publishing his daring article incriminating the local politician.",
+          "options": {
+            "A": "written - substantial",
+            "B": "believed - sensational",
+            "C": "obtained - corroborating",
+            "D": "reported - hackneyed",
+            "E": "discovered - contradicting"
+          },
+          "correct_answer": "C",
+          "explanation": "obtained . . corroborating - Randall \"obtained\" (got possession of) \"corroborating\" (confirming or giving support to) information, which gave him the confidence to publish his article."
+        },
+        {
+          "id": 16,
+          "question": "Since her personal pleas had failed to make her noisy neighbors change their ways, the homeowner felt that her only _______ was to notify the police.",
+          "options": {
+            "A": "backlash",
+            "B": "recourse",
+            "C": "bromide",
+            "D": "reckoning",
+            "E": "forbearance"
+          },
+          "correct_answer": "B",
+          "explanation": "recourse - The homeowner felt her only \"recourse\" (a source of help in a difficult situation) was to notify the police, indicating it was her last available option."
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_10",
+      "test_title": "SAT sentence completion practice test 10",
+      "category": "Sentence Completion",
+      "questions_count": 16,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Despite pressure from reporters to discuss the scandal in which Senator Scottsdale was currently _______, the press secretary would not _______ the details of the senator's upcoming public address.",
+          "options": {
+            "A": "imbued - rescind",
+            "B": "connected - consort",
+            "C": "entangled - repeal",
+            "D": "embroiled - divulge",
+            "E": "compliant - quash"
+          },
+          "correct_answer": "D",
+          "explanation": "embroiled . . divulge - \"Embroiled\" means involved in conflict or difficulties, fitting the context of a scandal, while \"divulge\" means to reveal or make known, which the press secretary would not do."
+        },
+        {
+          "id": 2,
+          "question": "The critics found the play _______, in that its social message was unfortunately lost in the awkward twists and turns of the plot.",
+          "options": {
+            "A": "convoluted",
+            "B": "susceptible",
+            "C": "suspect",
+            "D": "condemnatory",
+            "E": "preachy"
+          },
+          "correct_answer": "A",
+          "explanation": "convoluted - \"Convoluted\" means extremely complex and difficult to follow, appropriately describing a play where the social message is lost in complex plot twists."
+        },
+        {
+          "id": 3,
+          "question": "Muriel was so fond of her dog that their brief separation left her not just saddened, but in a state of _______.",
+          "options": {
+            "A": "vagary",
+            "B": "abhorrence",
+            "C": "bereavement",
+            "D": "degeneration",
+            "E": "elation"
+          },
+          "correct_answer": "C",
+          "explanation": "bereavement - \"Bereavement\" refers to a state of intense grief, especially after the loss of a loved one, which fits the extreme reaction described for Muriel."
+        },
+        {
+          "id": 4,
+          "question": "Deliberately designed to be devoid of elaborate carving or other _______, Biedermeier furniture was known for its _______.",
+          "options": {
+            "A": "customization - uniqueness",
+            "B": "spareness - starkness",
+            "C": "embellishment - garnishes",
+            "D": "ornamentation - simplicity",
+            "E": "flamboyance - flourishes"
+          },
+          "correct_answer": "D",
+          "explanation": "ornamentation . . simplicity - Biedermeier furniture is known for its \"simplicity\" (lack of complexity), which aligns with the absence of \"ornamentation\" (decorative elements)."
+        },
+        {
+          "id": 5,
+          "question": "Because she had mistakenly assumed that the disputes between the parties could be successfully _______, the attorney had not prepared herself for the _______ of a long, drawn-out public trial.",
+          "options": {
+            "A": "mediated - eventuality",
+            "B": "eased - probability",
+            "C": "exacerbated - contingency",
+            "D": "manipulated - particularity",
+            "E": "foreseen - inevitability"
+          },
+          "correct_answer": "A",
+          "explanation": "mediated . . eventuality - \"Mediated\" means intervened to resolve, which is what the attorney assumed she could do, and \"eventuality\" refers to something that might occur in the future, in this case, a long trial."
+        },
+        {
+          "id": 6,
+          "question": "Anthropology was much more than _______ for the novelist Zora Neale Hurston: she studied at Barnard College with Franz Boas, who is often called the \"Father of American Anthropology.\"",
+          "options": {
+            "A": "an obsession",
+            "B": "a career",
+            "C": "an avocation",
+            "D": "an encumbrance",
+            "E": "a commitment"
+          },
+          "correct_answer": "C",
+          "explanation": "an avocation - \"Avocation\" refers to a hobby or minor occupation, which suggests that anthropology was more than just a passing interest for Hurston."
+        },
+        {
+          "id": 7,
+          "question": "Angered that the book arrived in the mail in such a shabby condition, Elliot insisted that the bookseller replace it with _______ copy.",
+          "options": {
+            "A": "an imitation",
+            "B": "an authentic",
+            "C": "a pristine",
+            "D": "a generic",
+            "E": "a shopworn"
+          },
+          "correct_answer": "C",
+          "explanation": "a pristine - \"Pristine\" means in its original condition or unspoiled, fitting the description of a new, undamaged book replacement."
+        },
+        {
+          "id": 8,
+          "question": "Staring at the abstract painting, Edna could not understand how so many of her fellow museumgoers could pretend to _______ its meaning, when to her its message was so opaque.",
+          "options": {
+            "A": "obscure",
+            "B": "advertise",
+            "C": "comprehend",
+            "D": "disparage",
+            "E": "ignore"
+          },
+          "correct_answer": "C",
+          "explanation": "comprehend - \"Comprehend\" means to understand or grasp, which Edna doubted her fellow museumgoers could genuinely do, given the painting's opaque (unclear) message."
+        },
+        {
+          "id": 9,
+          "question": "Mrs. Rodriguez was under the impression that discipline would _______ her wayward student's academic progress rather than advance it.",
+          "options": {
+            "A": "condone",
+            "B": "foster",
+            "C": "quicken",
+            "D": "exalt",
+            "E": "hamper"
+          },
+          "correct_answer": "E",
+          "explanation": "hamper - \"Hamper\" means to hinder or impede, fitting the context where discipline is viewed as an obstacle to the student's academic progress."
+        },
+        {
+          "id": 10,
+          "question": "Despite the director's lifelong reputation for humility, the retirement celebration found him unable to _______ the urge to _______ his successes.",
+          "options": {
+            "A": "quell - downplay",
+            "B": "resist - catalog",
+            "C": "embrace - embellish",
+            "D": "forego - diminish",
+            "E": "modify - belittle"
+          },
+          "correct_answer": "B",
+          "explanation": "resist . . catalog - \"Resist\" means to withstand temptation, and \"catalog\" means to make a detailed list, fitting the scenario where the director struggles not to list his achievements despite his humble reputation."
+        },
+        {
+          "id": 11,
+          "question": "Despite his _______ rich food, the chef was able to practice _______ when his diet became threatening to his health.",
+          "options": {
+            "A": "penchant for - austerity",
+            "B": "fondness for - indulgence",
+            "C": "avoidance of - luxury",
+            "D": "indifference to - asceticism",
+            "E": "talent for - virtuosity"
+          },
+          "correct_answer": "A",
+          "explanation": "penchant for . . austerity - \"Penchant for\" (a strong or habitual liking for) rich food and \"austerity\" (sternness or severity) as the practice when his health was at risk captures the chef's discipline."
+        },
+        {
+          "id": 12,
+          "question": "Raul's game-winning goal in the closing minutes of the game _______ his well-known ability to excel under stressful conditions.",
+          "options": {
+            "A": "clarified",
+            "B": "solidified",
+            "C": "identified",
+            "D": "epitomized",
+            "E": "decried"
+          },
+          "correct_answer": "D",
+          "explanation": "epitomized - \"Epitomized\" means to be a perfect example of, which fits the description of Raul's performance under pressure exemplifying his ability."
+        },
+        {
+          "id": 13,
+          "question": "The garden that had remained _______ for months was now pleasantly enlivened by the budding shoots of its perennial flowers.",
+          "options": {
+            "A": "redolent",
+            "B": "dormant",
+            "C": "exuberant",
+            "D": "compliant",
+            "E": "trenchant"
+          },
+          "correct_answer": "B",
+          "explanation": "dormant - \"Dormant\" means inactive or asleep, fitting the description of a garden that becomes lively after a period of inactivity."
+        },
+        {
+          "id": 14,
+          "question": "After several months of training, the _______ young spaniel was finally _______ enough to be walked safely without a leash.",
+          "options": {
+            "A": "eager - unruly",
+            "B": "placid - defiant",
+            "C": "clever - helpful",
+            "D": "boisterous - docile",
+            "E": "vigilant - convinced"
+          },
+          "correct_answer": "D",
+          "explanation": "boisterous . . docile - \"Boisterous\" (noisy, energetic) and \"docile\" (ready to accept control or instruction) describe the transformation of the young spaniel from energetic to manageable."
+        },
+        {
+          "id": 15,
+          "question": "_______ as Mario's misdeed was, his grandmother, always blind to his faults, pretended to be unaware of it.",
+          "options": {
+            "A": "Accidental",
+            "B": "Apt",
+            "C": "Random",
+            "D": "Flagrant",
+            "E": "Covert"
+          },
+          "correct_answer": "D",
+          "explanation": "Flagrant - \"Flagrant\" means conspicuously or obviously offensive, fitting the description of Mario's misdeed, which his grandmother chooses to ignore."
+        },
+        {
+          "id": 16,
+          "question": "Despite his _______ desire to show off, he remained at heart a very _______ person.",
+          "options": {
+            "A": "uncharacteristic - demonstrative",
+            "B": "inexplicable - hedonistic",
+            "C": "occasional - reticent",
+            "D": "continual - transparent",
+            "E": "blatant - exhibitionistic"
+          },
+          "correct_answer": "C",
+          "explanation": "occasional . . reticent - \"Occasional\" (occurring infrequently) and \"reticent\" (not revealing one's thoughts or feelings readily) describe the contradiction between rare show-off moments and his generally reserved nature."
+        }
+      ]
+    }
+  ]
+}

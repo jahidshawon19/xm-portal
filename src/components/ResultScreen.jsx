@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import { cleanText, renderExplanation } from '../utils/math.js'
+import { generatePdf } from '../utils/generatePdf.js'
 import './ResultScreen.css'
 
 /* ── Animated SVG score ring ── */
@@ -92,6 +93,10 @@ export default function ResultScreen({ results, topic, onRestart, onRetake }) {
   const { total, correct, wrong, skipped, score, answers, allQuestions } = results
   const percentage = total > 0 ? (correct / total) * 100 : 0
 
+  const handleDownloadPdf = () => {
+    generatePdf({ topic, results, reviewItems })
+  }
+
   const getMessage = () => {
     if (percentage >= 80) return '🏆 অসাধারণ! আপনি দুর্দান্ত করেছেন!'
     if (percentage >= 60) return '👍 ভালো করেছেন! আরো অনুশীলন করুন।'
@@ -142,11 +147,39 @@ export default function ResultScreen({ results, topic, onRestart, onRetake }) {
           <div className="score-line">
             মোট স্কোর: <strong>{score % 1 === 0 ? score : score.toFixed(1)} / {total}</strong>
           </div>
+
+          {(wrong > 0 || skipped > 0) && (
+            <div className="result-summary-alert">
+              {wrong > 0 && (
+                <div className="rsa-item rsa-wrong">
+                  <span className="rsa-icon">✗</span>
+                  <div className="rsa-text">
+                    <span className="rsa-num">{wrong}</span>
+                    <span className="rsa-label">টি ভুল উত্তর</span>
+                  </div>
+                </div>
+              )}
+              {skipped > 0 && (
+                <div className="rsa-item rsa-skipped">
+                  <span className="rsa-icon">—</span>
+                  <div className="rsa-text">
+                    <span className="rsa-num">{skipped}</span>
+                    <span className="rsa-label">টি প্রশ্ন এড়ানো হয়েছে</span>
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
         </div>
 
         <div className="result-actions">
           <button className="btn-home" onClick={onRestart}>🏠 হোম</button>
           <button className="btn-retake" onClick={onRetake}>🔄 আবার দিন</button>
+          {(wrong > 0 || skipped > 0) && (
+            <button className="btn-pdf" onClick={handleDownloadPdf}>
+              📥 PDF রিপোর্ট
+            </button>
+          )}
         </div>
       </div>
 

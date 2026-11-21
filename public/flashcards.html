@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Barron's 333 GRE Visual Flashcards</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* 3D Flip Effects */
+    .perspective-1000 {
+      perspective: 1000px;
+      -webkit-perspective: 1000px;
+    }
+    .transform-style-3d {
+      transform-style: preserve-3d;
+      -webkit-transform-style: preserve-3d;
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+      -webkit-transform: rotateY(180deg);
+    }
+
+    /* Skeleton shimmer */
+    @keyframes shimmer {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+    .skeleton-shimmer {
+      background: linear-gradient(90deg, #1e293b 25%, #334155 50%, #1e293b 75%);
+      background-size: 200% 100%;
+      animation: shimmer 1.8s infinite;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col font-sans selection:bg-indigo-500 selection:text-white antialiased overflow-x-hidden">
+
+  <!-- Header -->
+  <header class="w-full border-b border-slate-800/80 bg-slate-900/90 backdrop-blur-md sticky top-0 z-40">
+    <div class="max-w-2xl mx-auto px-4 py-2.5 flex items-center justify-between">
+      <div class="flex items-center space-x-2.5">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+          <i class="fa-solid fa-brain text-white text-sm"></i>
+        </div>
+        <div>
+          <h1 class="font-bold text-sm tracking-tight text-white flex items-center gap-1.5">
+            Barron's 333 Visual GRE
+            <span class="text-[10px] bg-indigo-500/20 text-indigo-300 font-semibold px-1.5 py-0.5 rounded border border-indigo-500/30">Complete</span>
+          </h1>
+          <p class="text-[11px] text-slate-400">All 333 High-Frequency Words + Visual Mnemonics</p>
+        </div>
+      </div>
+
+      <!-- Action Utilities -->
+      <div class="flex items-center space-x-1.5">
+        <button id="searchModalBtn" aria-label="Search Words" class="p-2 text-slate-400 hover:text-white hover:bg-slate-800 rounded-lg transition-colors text-xs border border-slate-800 flex items-center gap-1.5" title="Search Words (/)">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span class="hidden sm:inline">Search (/)</span>
+        </button>
+        <button id="shortcutsModalBtn" aria-label="Shortcuts" class="p-2 text-slate-400 hover:text-white hover:bg-slate-800 rounded-lg transition-colors text-xs border border-slate-800" title="Shortcuts">
+          <i class="fa-solid fa-keyboard"></i>
+        </button>
+        <button id="shuffleBtn" aria-label="Shuffle" class="p-2 text-slate-400 hover:text-indigo-400 hover:bg-slate-800 rounded-lg transition-colors text-xs border border-slate-800" title="Shuffle Deck">
+          <i class="fa-solid fa-shuffle"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Alphabet Quick Bar -->
+  <div class="w-full bg-slate-900/60 border-b border-slate-800/60 py-1.5 overflow-x-auto">
+    <div id="alphaBar" class="max-w-2xl mx-auto px-4 flex items-center gap-1 min-w-max text-[11px] font-mono">
+      <button data-letter="ALL" class="alpha-pill px-2 py-0.5 rounded bg-indigo-600 text-white font-semibold">ALL</button>
+      <!-- Generated dynamically A to Z -->
+    </div>
+  </div>
+
+  <!-- Main Container -->
+  <main class="flex-1 max-w-2xl w-full mx-auto px-4 py-3 flex flex-col justify-between">
+    
+    <!-- Filter Tabs & Stats -->
+    <div class="space-y-2">
+      <div class="flex items-center justify-between gap-2">
+        <div class="inline-flex p-1 bg-slate-900 border border-slate-800 rounded-xl text-xs font-semibold w-full sm:w-auto">
+          <button id="filterAll" class="filter-tab flex-1 sm:flex-initial px-3 py-1.5 rounded-lg bg-indigo-600 text-white transition-all shadow-sm">
+            All (<span id="countAll">333</span>)
+          </button>
+          <button id="filterReview" class="filter-tab flex-1 sm:flex-initial px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition-all">
+            Review (<span id="countReview">0</span>)
+          </button>
+          <button id="filterMastered" class="filter-tab flex-1 sm:flex-initial px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition-all">
+            Mastered (<span id="countMastered">0</span>)
+          </button>
+        </div>
+
+        <div class="shrink-0 text-xs font-mono px-2.5 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-indigo-400 font-semibold">
+          <span id="currentIndexDisplay">1</span>/<span id="totalFilterDisplay">333</span>
+        </div>
+      </div>
+
+      <!-- Spaced Repetition Progress -->
+      <div>
+        <div class="flex justify-between text-[11px] text-slate-400 mb-1">
+          <span>Mastery Progress</span>
+          <span id="masteryPercent" class="text-emerald-400 font-semibold font-mono">0% (0/333)</span>
+        </div>
+        <div class="w-full bg-slate-900 border border-slate-800 h-1.5 rounded-full overflow-hidden">
+          <div id="masteryProgressBar" class="bg-gradient-to-r from-indigo-500 via-purple-500 to-emerald-400 h-full rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3D FLASHCARD -->
+    <div class="my-2 relative flex flex-col items-center">
+      <div id="cardScene" class="w-full h-[470px] sm:h-[490px] perspective-1000 select-none cursor-pointer">
+        <div id="flashcard" class="relative w-full h-full duration-500 transform-style-3d transition-transform rounded-3xl shadow-2xl">
+          
+          <!-- FRONT FACE -->
+          <div class="absolute inset-0 w-full h-full backface-hidden rounded-3xl flex flex-col bg-slate-900 border border-slate-800 overflow-hidden shadow-xl">
+            <!-- Visual Semantic Image Banner -->
+            <div class="relative w-full h-48 sm:h-56 bg-slate-800 overflow-hidden shrink-0">
+              <div id="imgSkeleton" class="absolute inset-0 skeleton-shimmer"></div>
+              <img id="cardImage" src="" alt="Visual Mnemonic Illustration" 
+                   class="w-full h-full object-cover relative z-10 transition-opacity duration-300 opacity-0"
+                   onload="document.getElementById('imgSkeleton').style.display='none'; this.classList.remove('opacity-0');"
+                   onerror="this.src='https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=800&q=80';">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent z-20"></div>
+              
+              <!-- Badges floating over image -->
+              <div class="absolute top-3 left-3 right-3 flex justify-between items-center z-30">
+                <div class="flex items-center gap-1.5">
+                  <span id="cardPosBadge" class="px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-md bg-slate-900/80 backdrop-blur-md text-indigo-300 border border-indigo-500/40">
+                    verb
+                  </span>
+                  <span id="cardStatusBadge" class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-md bg-emerald-950/80 backdrop-blur-md text-emerald-300 border border-emerald-500/40 hidden">
+                    Mastered
+                  </span>
+                </div>
+                <button id="audioBtn" aria-label="Pronounce Word" class="w-8 h-8 rounded-full bg-slate-900/80 backdrop-blur-md hover:bg-indigo-600 text-indigo-300 hover:text-white border border-slate-700/80 flex items-center justify-center transition-all shadow-md">
+                  <i class="fa-solid fa-volume-high text-xs"></i>
+                </button>
+              </div>
+
+              <!-- Visual Hook Overlay -->
+              <div class="absolute bottom-2 left-3 right-3 z-30 flex items-center gap-2">
+                <span class="px-2 py-0.5 bg-indigo-950/90 text-indigo-300 border border-indigo-700/60 rounded-md text-[10px] font-bold tracking-wide flex items-center gap-1">
+                  <i class="fa-regular fa-image"></i> Visual Hook
+                </span>
+                <span id="cardVisualDesc" class="text-xs text-slate-200 font-medium truncate drop-shadow-md">
+                  Calming winds subsiding
+                </span>
+              </div>
+            </div>
+
+            <!-- Card Front Lower Body -->
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div class="text-center my-auto space-y-1.5">
+                <h2 id="cardWord" class="text-3xl sm:text-4xl font-extrabold font-serif text-white tracking-tight">
+                  Abate
+                </h2>
+                <p id="cardPhonetic" class="text-xs text-indigo-400 font-mono italic">
+                  /əˈbeɪt/
+                </p>
+                <!-- Memory Clue Button -->
+                <div class="pt-2">
+                  <button id="hintBtn" class="text-xs text-slate-400 hover:text-slate-200 px-3 py-1 rounded-full bg-slate-950/70 border border-slate-800 hover:border-slate-700 transition-all inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-lightbulb text-amber-400 text-[11px]"></i>
+                    <span id="hintBtnText">Memory Clue</span>
+                  </button>
+                  <p id="hintBox" class="text-xs text-amber-200/95 mt-2 italic hidden px-3.5 py-1.5 rounded-lg bg-amber-950/30 border border-amber-900/50">
+                    Think: At late rebate — price drops/decreases.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Flip Prompt -->
+              <div class="border-t border-slate-800/80 pt-2.5 flex items-center justify-between text-[11px] text-slate-500">
+                <span class="flex items-center gap-1.5"><i class="fa-solid fa-arrow-pointer text-indigo-400"></i> Tap card to flip definition</span>
+                <span class="hidden sm:inline font-mono text-[10px]">[Space] to Flip</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- BACK FACE -->
+          <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-3xl p-5 flex flex-col justify-between bg-gradient-to-b from-slate-900 via-indigo-950/25 to-slate-950 border border-indigo-500/40 shadow-xl overflow-y-auto">
+            <!-- Back Header -->
+            <div class="flex items-center justify-between pb-2 border-b border-slate-800 shrink-0">
+              <div class="flex items-baseline gap-2">
+                <span id="backCardWord" class="font-bold text-xl font-serif text-indigo-300">Abate</span>
+                <span id="backCardPos" class="text-xs text-slate-400 italic">verb</span>
+              </div>
+              <span class="text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-400">Barron's Exact</span>
+            </div>
+
+            <!-- Body Details -->
+            <div class="space-y-3 my-auto py-2">
+              <div>
+                <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5">Barron's Definition</p>
+                <p id="cardMeaning" class="text-sm sm:text-base font-medium text-slate-100 leading-snug">
+                  subside, or moderate
+                </p>
+              </div>
+
+              <!-- Mnemonic Breakdown -->
+              <div class="p-2.5 rounded-xl bg-amber-950/20 border border-amber-900/40 text-xs">
+                <p class="text-[10px] font-bold uppercase tracking-wider text-amber-400 flex items-center gap-1 mb-1">
+                  <i class="fa-solid fa-key text-[10px]"></i> Memory Hook & Association
+                </p>
+                <p id="cardMnemonic" class="text-slate-300 leading-relaxed italic">
+                  Think: rebate brings the price down; storm winds subside and abate.
+                </p>
+              </div>
+
+              <!-- Context Sentence -->
+              <div class="p-2.5 rounded-xl bg-slate-950/70 border border-slate-800/80 text-xs">
+                <p class="text-[10px] font-bold uppercase tracking-wider text-indigo-400 flex items-center gap-1 mb-1">
+                  <i class="fa-solid fa-quote-left text-[9px]"></i> GRE Context Sentence
+                </p>
+                <p id="cardSentence" class="text-slate-300 leading-relaxed">
+                  Rather than embarking into the gale, the crew waited for the severe wind to <strong class="text-indigo-300 underline underline-offset-2">abate</strong>.
+                </p>
+              </div>
+
+              <!-- Synonyms & Antonyms -->
+              <div class="grid grid-cols-2 gap-2 text-xs">
+                <div class="p-2 rounded-lg bg-slate-950/50 border border-slate-800">
+                  <span class="text-[10px] font-bold text-emerald-400 uppercase tracking-wider block mb-0.5">Synonyms</span>
+                  <p id="cardSynonyms" class="text-slate-300 truncate">subside, moderate, slacken</p>
+                </div>
+                <div class="p-2 rounded-lg bg-slate-950/50 border border-slate-800">
+                  <span class="text-[10px] font-bold text-rose-400 uppercase tracking-wider block mb-0.5">Antonyms</span>
+                  <p id="cardAntonyms" class="text-slate-300 truncate">escalate, intensify, amplify</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Back Footer -->
+            <div class="border-t border-slate-800/80 pt-2 flex items-center justify-between text-[11px] text-slate-500 shrink-0">
+              <span class="flex items-center gap-1"><i class="fa-solid fa-rotate-left text-indigo-400"></i> Tap to flip back</span>
+              <span class="text-[10px] font-mono">[M] Master | [R] Review</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Quick Status Toggles Under Card -->
+      <div class="w-full flex items-center justify-center gap-3 mt-3">
+        <button id="markReviewBtn" class="flex-1 py-2 px-3 rounded-xl bg-slate-900 hover:bg-amber-950/40 text-amber-300 border border-amber-900/50 hover:border-amber-700 text-xs font-semibold flex items-center justify-center gap-1.5 transition-all active:scale-95">
+          <i class="fa-solid fa-clock-rotate-left text-xs"></i>
+          <span>Needs Review</span>
+        </button>
+
+        <button id="flipBtn" aria-label="Flip Card" class="w-10 h-10 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 flex items-center justify-center shadow-lg transition-transform active:rotate-180">
+          <i class="fa-solid fa-repeat text-sm"></i>
+        </button>
+
+        <button id="markMasteredBtn" class="flex-1 py-2 px-3 rounded-xl bg-slate-900 hover:bg-emerald-950/40 text-emerald-300 border border-emerald-900/50 hover:border-emerald-700 text-xs font-semibold flex items-center justify-center gap-1.5 transition-all active:scale-95">
+          <i class="fa-solid fa-circle-check text-xs"></i>
+          <span>Mastered</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <div class="flex items-center justify-between gap-3 pt-2">
+      <button id="prevBtn" class="flex-1 py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-800 text-xs font-semibold flex items-center justify-center gap-2 transition-all active:scale-95">
+        <i class="fa-solid fa-chevron-left text-[11px]"></i>
+        <span>Previous</span>
+      </button>
+
+      <button id="randomBtn" aria-label="Random Word" class="p-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-400 hover:text-indigo-400 border border-slate-800 transition-colors" title="Random Card">
+        <i class="fa-solid fa-dice text-sm"></i>
+      </button>
+
+      <button id="nextBtn" class="flex-1 py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs flex items-center justify-center gap-2 transition-all active:scale-95 shadow-lg shadow-indigo-600/30">
+        <span>Next</span>
+        <i class="fa-solid fa-chevron-right text-[11px]"></i>
+      </button>
+    </div>
+
+  </main>
+
+  <!-- SEARCH MODAL -->
+  <div id="searchModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-800 w-full max-w-lg rounded-2xl p-5 shadow-2xl flex flex-col max-h-[85vh]">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-800">
+        <div class="flex items-center gap-2 text-indigo-400">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span class="font-bold text-sm text-white">Barron's 333 Vocabulary Directory</span>
+        </div>
+        <button id="closeSearchModal" class="w-8 h-8 rounded-lg hover:bg-slate-800 text-slate-400 hover:text-white flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="relative mt-3">
+        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-xs text-slate-500"></i>
+        <input type="text" id="searchInput" placeholder="Search across all 333 words or definitions..." 
+               class="w-full bg-slate-950 border border-slate-800 rounded-xl py-2 pl-9 pr-3 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition-all">
+      </div>
+
+      <div id="wordListContainer" class="mt-3 flex-1 overflow-y-auto space-y-1.5 pr-1 divide-y divide-slate-800/40 text-xs">
+        <!-- Dynamically rendered 333 items -->
+      </div>
+    </div>
+  </div>
+
+  <!-- SHORTCUTS MODAL -->
+  <div id="shortcutsModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-800 w-full max-w-sm rounded-2xl p-5 shadow-2xl space-y-3 text-xs">
+      <div class="flex items-center justify-between pb-2 border-b border-slate-800">
+        <h3 class="font-bold text-sm text-white flex items-center gap-2">
+          <i class="fa-solid fa-keyboard text-indigo-400"></i> Shortcuts
+        </h3>
+        <button id="closeShortcutsModal" class="w-6 h-6 rounded-lg hover:bg-slate-800 text-slate-400 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="space-y-2 text-slate-300">
+        <div class="flex justify-between items-center"><span>Flip Card</span><kbd class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-indigo-300 font-mono">Space</kbd></div>
+        <div class="flex justify-between items-center"><span>Next Word</span><kbd class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-indigo-300 font-mono">→</kbd></div>
+        <div class="flex justify-between items-center"><span>Previous Word</span><kbd class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-indigo-300 font-mono">←</kbd></div>
+        <div class="flex justify-between items-center"><span>Mark Mastered</span><kbd class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-emerald-400 font-mono">M</kbd></div>
+        <div class="flex justify-between items-center"><span>Mark Review</span><kbd class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-amber-400 font-mono">R</kbd></div>
+        <div class="flex justify-between items-center"><span>Pronounce Word</span><kbd class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono">P</kbd></div>
+        <div class="flex justify-between items-center"><span>Search All 333</span><kbd class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 font-mono">/</kbd></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs font-semibold text-slate-200 shadow-xl opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2">
+    <i id="toastIcon" class="fa-solid fa-circle-check text-emerald-400"></i>
+    <span id="toastMsg">Notification</span>
+  </div>
+
+  <!-- SCRIPT WITH COMPLETE 333 WORDS AND VISUAL IMAGE MAPPING -->
+  <script>
+    // COMPLETE 333 BARRON'S VOCABULARY EXTRACTED VERBATIM FROM THE PDF
+    // Format: [word, meaning, part_of_speech, phonetic, visual_keyword, visual_prompt, mnemonic_hint]
+    const rawBarrons333 = [
+      ["Abate", "subside, or moderate", "verb", "/əˈbeɪt/", "storm-calm", "Calm sea after a ferocious hurricane", "Think: rebate decreases price; winds abate and lessen."],
+      ["Aberrant", "abnormal, or deviant", "adjective", "/æˈber.ənt/", "anomaly", "A lone blue fluorescent light bulb amid red lights", "Ab- (away) + err (wander/error) = deviating from standard."],
+      ["Abeyance", "suspended action", "noun", "/əˈbeɪ.əns/", "hourglass", "An hourglass frozen with sand grains suspended in air", "Think: hold at bay = in temporary abeyance."],
+      ["Abscond", "depart secretly and hide", "verb", "/əbˈskɑːnd/", "shadowy-figure", "A dark figure escaping through a nocturnal alleyway", "Ab- (away) + scond (hide) = depart secretly in the dark."],
+      ["Abstemious", "sparing in eating and drinking; temperate", "adjective", "/æbˈstiː.mi.əs/", "healthy-food", "A monk eating a simple plate of greens and fresh water", "Abstain from stems and luxury dining."],
+      ["Admonish", "warn; reprove", "verb", "/ədˈmɑː.nɪʃ/", "mentor-warning", "A judge issuing a stern caution from the judicial bench", "Ad- + monish (monitor/remind) = to caution or scold."],
+      ["Adulterate", "make impure by adding inferior or tainted substances", "verb", "/əˈdʌl.tə.reɪt/", "water-drop-ink", "A dark chemical contaminating a beaker of crystal water", "Adults dilute pure juice with impure water."],
+      ["Aesthetic", "artistic; dealing with or capable of appreciating the beautiful", "adjective", "/esˈθet̬.ɪk/", "art-museum", "An art gallery showcasing classical renaissance statues", "Aesthetic = keen appreciation for artistic elegance."],
+      ["Aggregate", "gather; accumulate", "verb / noun", "/ˈæɡ.rə.ɡət/", "galaxy-stars", "Billions of stellar lights congregating into a galaxy", "Root greg- (flock) = flocking together into a total sum."],
+      ["Alacrity", "cheerful promptness; eagerness", "noun", "/əˈlæk.rə.t̬i/", "sprinter-start", "An athlete leaping from starting blocks with joyful speed", "Speeding briskly with cheerful promptness."],
+      ["Alleviate", "relieve", "verb", "/əˈliː.vi.eɪt/", "massage-relief", "A soothing cool balm applied to a severe fever", "Root lev- (lift) = lift a heavy burden of pain."],
+      ["Amalgamate", "combine; unite in one body", "verb", "/əˈmæl.ɡə.meɪt/", "metal-alloy", "Molten silver and gold blending together in a crucible", "Amalgam filling uniting metals into a single structure."],
+      ["Ambiguous", "unclear or doubtful in meaning", "adjective", "/æmˈbɪɡ.ju.əs/", "foggy-crossroad", "A traveler standing at a foggy fork in the woods", "Ambi- (both) = pointing in two directions, unclear."],
+      ["Ambivalence", "the state of having contradictory or conflicting emotional attitudes", "noun", "/æmˈbɪv.ə.ləns/", "drama-masks", "Two theater masks: one laughing and one crying", "Ambi- + valence = pulled between opposing desires."],
+      ["Ameliorate", "improve", "verb", "/əˈmiːl.jə.reɪt/", "renovation", "Craftsmen transforming a ruined cottage into a home", "Make conditions more amiable and improved."],
+      ["Anachronism", "something or someone misplaced in time", "noun", "/əˈnæk.rə.nɪz.əm/", "knight-smartphone", "A medieval armored knight holding a digital smartphone", "Ana- (against) + chron (time) = out of chronological place."],
+      ["Analogous", "comparable", "adjective", "/əˈnæl.ə.ɡəs/", "brain-computer", "A microchip circuit placed beside neural brain networks", "Shares the root of analogy; comparable parallels."],
+      ["Anarchy", "absence of governing body; state of disorder", "noun", "/ˈæn.ɚ.ki/", "chaos", "A deserted metropolis street with overturned barricades", "An- (without) + archy (ruler) = state of zero law."],
+      ["Anomalous", "abnormal; irregular", "adjective", "/əˈnɑː.mə.ləs/", "odd-one-out", "A single green sprout growing atop an iceberg", "Anomaly = abnormal deviation from standard rules."],
+      ["Antipathy", "aversion; dislike", "noun", "/ænˈtɪp.ə.θi/", "hostile-predators", "Two wolves baring teeth across a frozen boundary", "Anti- (against) + pathos (feeling) = strong dislike."],
+      ["Apathy", "lack of caring; indifference", "noun", "/ˈæp.ə.θi/", "indifference", "A person sitting disinterested in a lively festival", "A- (without) + pathos (feeling) = zero care or concern."],
+      ["Appease", "pacify or soothe; relieve", "verb", "/əˈpiːz/", "olive-branch", "An envoy extending a golden olive branch in peace", "Give peace (appease) by satisfying demands."],
+      ["Apprise", "inform", "verb", "/əˈpraɪz/", "courier-letter", "A messenger delivering a royal wax-sealed dispatch", "Apprise = give a prize of knowledge / notify."],
+      ["Approbation", "approval", "noun", "/ˌæp.rəˈbeɪ.ʃən/", "standing-ovation", "An audience rising in a thunderous standing ovation", "Approval = approbation."],
+      ["Appropriate", "acquire; take possession of for one's own use", "verb", "/əˈproʊ.pri.eɪt/", "gavel-seizure", "An official seal seizing contraband storage vaults", "Appropriating someone's property without authorization."],
+      ["Arduous", "hard; strenuous", "adjective", "/ˈɑːr.dʒu.əs/", "mountain-climb", "A lone hiker climbing a frozen sheer mountain summit", "Hard for all of 'us' = grueling and arduous."],
+      ["Artless", "without guile; open and honest", "adjective", "/ˈɑːrt.ləs/", "child-smile", "A smiling child looking with innocent, honest eyes", "Artless = free from artificial deceit or cunning."],
+      ["Ascetic", "practicing self-denial; austere", "adjective", "/əˈset̬.ɪk/", "monk-meditation", "A hermit meditating inside an unadorned stone cave", "Ascetic monk practicing extreme self-denial."],
+      ["Assiduous", "diligent", "adjective", "/əˈsɪdʒ.u.əs/", "scholar-archive", "A researcher meticulously examining stacks of manuscripts", "Assiduous = sits down at the desk until work is done."],
+      ["Assuage", "ease or lessen (pain); satisfy (hunger); soothe (anger)", "verb", "/əˈsweɪdʒ/", "gentle-rain", "Soft warm rain quenching parched desert earth", "Sweet sugar assuaging and soothing a stinging burn."],
+      ["Attenuate", "make thinner", "verb", "/əˈten.ju.eɪt/", "thread-thin", "A cable fraying down into a single slender wire", "Tenuous = thin; attenuate = make thinner or weaker."],
+      ["Audacious", "daring; bold", "adjective", "/ɑːˈdeɪ.ʃəs/", "tightrope-walker", "A daredevil balancing on a tightrope across a chasm", "Audacity to attempt bold and perilous adventures."],
+      ["Austere", "forbiddingly stern; severely simple and unornamented", "adjective", "/ɑːˈstɪr/", "minimalist-concrete", "A bare concrete chapel with no paintings or ornaments", "Austere lifestyle: plain, stark, and uncompromising."],
+      ["Autonomous", "self-governing; independent", "adjective", "/ɑːˈtɑː.nə.məs/", "drone-flight", "An unmanned drone navigating independently over mountains", "Auto (self) + nomos (law) = self-governing."],
+      ["Aver", "assert confidently or declare; as used in law, state formally as a fact", "verb", "/əˈvɝː/", "witness-oath", "A witness swearing truth with right hand held upright", "Root ver- = truth (veracity); aver = declare as true."],
+      ["Banal", "hackneyed; commonplace; trite; lacking originality", "adjective", "/bəˈnæl/", "photocopier", "Endless stacks of identical photocopied office sheets", "Banal = ordinary and boring like every daily routine."],
+      ["Belie", "contradict; give a false impression", "verb", "/bɪˈlaɪ/", "mask-expression", "A smiling mask concealing deep underlying sorrow", "Be- + lie = to convey an impression that lies about truth."],
+      ["Beneficent", "kindly; doing good", "adjective", "/bəˈnef.ɪ.sənt/", "charity-donation", "A humanitarian distributing food baskets to families", "Bene- (good) + fic (make) = actively doing good deeds."],
+      ["Bolster", "support; reinforce", "verb", "/ˈboʊl.stɚ/", "bridge-support", "Steel pillars bracing an aging stone railway bridge", "A bolster cushion props you up; bolster props up ideas."],
+      ["Bombastic", "pompous; using inflated language", "adjective", "/bɑːmˈbæs.tɪk/", "loudspeaker", "A boastful orator speaking into three megaphones", "Inflated like a pompous speech balloon of hot air."],
+      ["Boorish", "rude; insensitive", "adjective", "/ˈbʊr.ɪʃ/", "bad-manners", "An uncouth diner putting muddy work boots on white linen", "Behaving like a wild boar at a formal banquet."],
+      ["Burgeon", "grow forth; send out buds", "verb", "/ˈbɝː.dʒən/", "plant-sprout", "Vibrant green shoots bursting forth in springtime soil", "Burger franchises burgeoning into thousands of cities."],
+      ["Burnish", "make shiny by rubbing; polish", "verb", "/ˈbɝː.nɪʃ/", "polishing-copper", "A craftsman rubbing a copper bowl until it gleams", "Burnish = burn/rub until metal glistens bright."],
+      ["Buttress", "support; prop up", "verb / noun", "/ˈbʌt.rəs/", "flying-buttress", "Stone Gothic arches supporting a soaring cathedral wall", "Buttress gives rock-solid structural support."],
+      ["Capricious", "unpredictable; fickle", "adjective", "/kəˈprɪʃ.əs/", "stormy-sky", "A sunny afternoon abruptly turning into a hailstorm", "Caprice: changing whims without rhyme or reason."],
+      ["Castigation", "punishment; severe criticism", "noun", "/ˌkæs.tɪˈɡeɪ.ʃən/", "judge-bench", "A tribunal chairman slamming down a stern condemnation", "Castigate = cast harsh punishment upon wrongdoing."],
+      ["Catalyst", "agent that increases the pace of a chemical action", "noun", "/ˈkæt̬.əl.ɪst/", "chemical-reaction", "A droplet triggering an instant vibrant reaction in liquid", "Catalyst sparks reaction without being consumed."],
+      ["Caustic", "burning; sarcastically biting", "adjective", "/ˈkɑː.stɪk/", "acid-smoke", "Corrosive chemical fumes burning through iron metal", "Caustic acid burns metal; caustic sarcasm burns pride."],
+      ["Chicanery", "trickery; deception", "noun", "/ʃɪˈkeɪ.nɚ.i/", "hidden-cards", "A card shark slipping an illicit card under the sleeve", "Chicanery = sly trickery and deceptive legal loopholes."],
+      ["Coagulate", "thicken; congeal; clot", "verb", "/koʊˈæɡ.jə.leɪt/", "milk-curd", "Warm milk congealing into thick rich curd", "Co- + agglomerate = particles clotting together."],
+      ["Coda", "concluding section of a musical or literary composition; summarizes or concludes", "noun", "/ˈkoʊ.də/", "conductor-finale", "An orchestra conductor raising hands for the final crescendo", "Coda = concluding movement bringing the piece to rest."],
+      ["Cogent", "convincing", "adjective", "/ˈkoʊ.dʒənt/", "geometric-proof", "A clear chalkboard mathematical proof with zero flaws", "Cogent argument is persuasive and logically airtight."],
+      ["Commensurate", "corresponding in extent, degree, etc.; proportionate", "adjective", "/kəˈmen.sjɚ.ət/", "balance-scale", "A golden scale with perfectly balanced equal weights", "Common measure = equal in extent and proportionate."],
+      ["Compendium", "brief, comprehensive summary", "noun", "/kəmˈpen.di.əm/", "encyclopedia-book", "A compact leatherbound handbook containing all facts", "Compendium packs wide knowledge into a brief summary."],
+      ["Complaisant", "trying to please; overly polite; obliging", "adjective", "/kəmˈpleɪ.zənt/", "bowing-butler", "An excessively agreeable courtier nodding to every command", "Desiring to please and comply with others' whims."],
+      ["Compliant", "yielding; conforming to requirements", "adjective", "/kəmˈplaɪ.ənt/", "safety-check", "An engineer signing off on strict safety regulations", "Complying fully with established rules."],
+      ["Conciliatory", "reconciling; soothing", "adjective", "/kənˈsɪl.i.ə.tɔːr.i/", "handshake-peace", "Two opposing delegates shaking hands in quiet reconciliation", "Conciliate = soothe hostility and restore goodwill."],
+      ["Condone", "overlook; forgive; give tacit approval; excuse", "verb", "/kənˈdoʊn/", "turned-blind-eye", "A supervisor looking away from an open infraction", "To condone is to overlook or tacitly excuse."],
+      ["Confound", "confuse; puzzle", "verb", "/kənˈfaʊnd/", "labyrinth-maze", "A wanderer staring at complex crisscrossing labyrinth paths", "Confounded = completely bewildered and confused."],
+      ["Connoisseur", "person competent to act as a judge of art; a lover of art", "noun", "/ˌkɑː.nəˈsɝː/", "wine-tasting", "A sommelier examining vintage wine against candlelight", "Connoisseur knows and judges fine arts with expertise."],
+      ["Contention", "claim; thesis", "noun", "/kənˈten.ʃən/", "debate-podium", "An academic arguing a provocative thesis at a podium", "My contention is my core argument or asserted claim."],
+      ["Contentious", "quarrelsome", "adjective", "/kənˈten.ʃəs/", "heated-argument", "Two committee members shouting in an argumentative deadlock", "Full of contention and prone to endless arguments."],
+      ["Contrite", "penitent", "adjective", "/kənˈtraɪt/", "kneeling-repent", "A remorseful traveler bowing head with sincere apologies", "Contrite heart feels genuine regret and penitence."],
+      ["Conundrum", "riddle; difficult problem", "noun", "/kəˈnʌn.drəm/", "puzzle-cube", "A complex multi-dimensional wooden puzzle cube", "Conundrum = perplexing riddle without an easy solution."],
+      ["Converge", "approach; tend to meet; come together", "verb", "/kənˈvɝːdʒ/", "train-tracks-merge", "Multiple railway lines converging into a central depot", "Converge = move toward the same meeting point."],
+      ["Convoluted", "coiled around; involved; intricate", "adjective", "/ˈkɑːn.və.luː.t̬ɪd/", "tangled-wires", "A hopelessly tangled knot of wires and coiled circuits", "Convoluted story has too many twists and coils."],
+      ["Craven", "cowardly", "adjective", "/ˈkreɪ.vən/", "retreating-soldier", "A guard fleeing into the woods upon hearing distant drums", "Craven coward caving under pressure."],
+      ["Daunt", "intimidate; frighten", "verb", "/dɑːnt/", "towering-cliff", "A towering sheer granite cliff rising into dark storm clouds", "Dauntless is fearless; to daunt is to intimidate."],
+      ["Decorum", "propriety; orderliness and good taste in manners", "noun", "/dɪˈkɔːr.əm/", "formal-tea", "A royal banquet with refined table etiquette and manners", "Decorum = proper decor and civilized behaviour."],
+      ["Default", "failure to act", "noun / verb", "/dɪˈfɑːlt/", "empty-court", "An empty courthouse bench after defendant fails to appear", "Default = failing to show up or fulfill obligation."],
+      ["Deference", "courteous regard for another's wishes", "noun", "/ˈdef.ɚ.əns/", "respectful-bow", "A junior scholar bowing deferentially to a wise master", "Deference = deferring respectfully to someone's wishes."],
+      ["Delineate", "portray; depict; sketch", "verb", "/dɪˈlɪn.i.eɪt/", "architect-blueprint", "An architect drawing sharp white lines of a city blueprint", "De- + line = draw clear sharp lines around something."],
+      ["Denigrate", "blacken", "verb", "/ˈden.ə.ɡreɪt/", "defaced-portrait", "Mud thrown across the pristine stone statue of a hero", "Root niger (black) = blacken someone's reputation."],
+      ["Deride", "ridicule; make fun of", "verb", "/dɪˈraɪd/", "mocking-laughter", "A jeering crowd scoffing at an eccentric inventor", "Deride = ride down with biting mockery and scorn."],
+      ["Derivative", "unoriginal; obtained from another source", "adjective", "/dɪˈrɪv.ə.t̬ɪv/", "replica-statue", "A cheap plaster copy beside an original classical sculpture", "Derived straight from someone else's original work."],
+      ["Desiccate", "dry up", "verb", "/ˈdes.ə.keɪt/", "desert-cracked-earth", "Bone-dry parched soil cracked into brittle geometric tiles", "Desiccant packets in shoeboxes dry up all moisture."],
+      ["Desultory", "aimless; haphazard; digressing at random", "adjective", "/ˈdes.əl.tɔːr.i/", "wandering-path", "Footprints meandering aimlessly in all directions in snow", "Jumping around without purpose or methodical focus."],
+      ["Deterrent", "Something that discourages; hindrance", "noun", "/dɪˈtɝː.ənt/", "fortress-wall", "A massive spiked gate guarding a fortress entrance", "Deterrent deters and discourages potential intruders."],
+      ["Diatribe", "bitter scolding; invective", "noun", "/ˈdaɪ.ə.traɪb/", "angry-speech", "A politician delivering an aggressive tirade into microphones", "A diatribe rubs you raw with biting invective."],
+      ["Dichotomy", "split; branching into two parts (especially contradictory ones)", "noun", "/daɪˈkɑː.t̬ə.mi/", "forked-tree", "A trunk splitting clean down the middle into two branches", "Dicho- (two) + tomy (cut) = clean division into two."],
+      ["Diffidence", "Shyness", "noun", "/ˈdɪf.ə.dəns/", "shy-speaker", "A quiet student hesitating before approaching a podium", "Diffident = lacking self-confidence; shy and reserved."],
+      ["Diffuse", "wordy, rambling, spread out (like a gas)", "adjective", "/dɪˈfjuːs/", "fog-spreading", "Smoke diffusing loosely across an entire morning valley", "Diffuse light or diffuse, rambling, wordy essays."],
+      ["Digression", "Wandering away from the subject", "noun", "/daɪˈɡreʃ.ən/", "winding-detour", "A hiker turning off the main trail down a scenic side loop", "Di- (away) + grad (step) = stepping off topic."],
+      ["Dirge", "Lament with music", "noun", "/dɝːdʒ/", "somber-violin", "A lone violinist playing a somber mournful melody at dusk", "Dirge = slow, mournful funeral song of sorrow."],
+      ["Disabuse", "correct a false impression; undeceive", "verb", "/ˌdɪs.əˈbjuːz/", "optical-illusion", "Revealing the secret mirrors behind a stage magician's trick", "Dis-abuse of an erroneous myth or false impression."],
+      ["Discerning", "mentally quick and observant; having insight", "adjective", "/dɪˈsɝː.nɪŋ/", "magnifying-eye", "An antique appraiser spotting a subtle hidden maker's mark", "Discerning eye notices subtle nuances others miss."],
+      ["Discordant", "not harmonious; conflicting", "adjective", "/dɪsˈkɔːr.dənt/", "shattered-notes", "Clashing metallic sounds jarring against a violin solo", "Dis- (apart) + cord (heart/harmony) = clashing sounds."],
+      ["Discredit", "defame; destroy confidence in; disbelieve", "verb", "/dɪsˈkred.ɪt/", "shattered-badge", "A cracked badge lying stripped of honor on the table", "Discredit destroys credibility and confidence."],
+      ["Discrepancy", "lack of consistency; difference", "noun", "/dɪˈskrep.ən.si/", "mismatched-ledgers", "Two financial ledgers showing two conflicting final totals", "A discrepancy is a glaring mismatch between records."],
+      ["Discrete", "separate; unconnected; consisting of distinct parts", "adjective", "/dɪˈskriːt/", "individual-blocks", "Individual clean Lego blocks standing apart on a table", "Discrete has two separated 'e's = distinct and separate."],
+      ["Disingenuous", "lacking genuine candor; insincere", "adjective", "/ˌdɪs.ɪnˈdʒen.ju.əs/", "sly-smile", "A smirking lobbyist reciting hollow talking points", "Dis- + ingenuous (honest) = insincere and manipulative."],
+      ["Disinterested", "unprejudiced", "adjective", "/dɪsˈɪn.trə.stɪd/", "impartial-referee", "A calm referee watching play without favoring either team", "Disinterested = unbiased and impartial (not uninterested!)."],
+      ["Disjointed", "lacking coherence; separated at the joints", "adjective", "/dɪsˈdʒɔɪn.t̬ɪd/", "broken-skeleton", "Scattered wooden puppet parts unstrung on the workbench", "Separated at the joints; disconnected and incoherent."],
+      ["Dismiss", "eliminate from consideration; reject", "verb", "/dɪsˈmɪs/", "dismissive-hand", "A CEO waving away a baseless rumor with a simple hand gesture", "Dismiss = cast out of consideration."],
+      ["Disparage", "belittle", "verb", "/dɪˈspær.ɪdʒ/", "sneering-critic", "A harsh critic mocking an author's debut manuscript", "Disparage = speak of someone in a slighting manner."],
+      ["Disparate", "basically different; unrelated", "adjective", "/ˈdɪs.pɚ.ət/", "feather-circuit", "A bird feather resting across an electronic circuit board", "Disparate elements share no common ground."],
+      ["Dissemble", "disguise; pretend", "verb", "/dɪˈsem.bəl/", "masquerade-mask", "An assassin wearing a smiling carnival festival mask", "Dissemble = disguise true intentions under a facade."],
+      ["Disseminate", "distribute; spread; scatter (like seeds)", "verb", "/dɪˈsem.ə.neɪt/", "dandelion-seeds", "Dandelion seeds scattering on the breeze across a field", "Root semen (seed) = scatter information far and wide."],
+      ["Dissolution", "disintegration; looseness in morals", "noun", "/ˌdɪs.əˈluː.ʃən/", "melting-ice", "An ancient stone pillar crumbling away into dust", "Dissolve into dust; moral or structural dissolution."],
+      ["Dissonance", "discord; opposite of harmony", "noun", "/ˈdɪs.ə.nəns/", "clashing-chords", "Jangling off-key piano keys ringing in harsh discord", "Dissonance = harsh, inharmonious clash of elements."],
+      ["Distend", "expand; swell out", "verb", "/dɪˈstend/", "swollen-balloon", "A weather balloon inflating until its surface stretches taut", "Distend = stretch outwards and swell."],
+      ["Distill", "purify; refine; concentrate", "verb", "/dɪˈstɪl/", "copper-distillery", "Drops of pure essential oil condensing in copper tubing", "Distill = boil down to pure essence."],
+      ["Diverge", "vary; go in different directions from the same point", "verb", "/daɪˈvɝːdʒ/", "forking-rivers", "A swift river splitting around an island into two courses", "Two paths diverging in a yellow wood."],
+      ["Divest", "strip; deprive", "verb", "/daɪˈvest/", "stripped-coat", "A military officer having rank insignia removed from uniform", "Di- + vest (clothing) = strip away rank or assets."],
+      ["Document", "provide written evidence", "verb", "/ˈdɑː.kjə.ment/", "archival-records", "An investigator stamping archival evidence in a dossier", "Documenting with verified written records."],
+      ["Dogmatic", "opinionated; arbitrary; doctrinal", "adjective", "/dɑːɡˈmæt̬.ɪk/", "pounding-fist", "An obstinate speaker refusing to consider any evidence", "Dogmatic = rigid insistence on doctrine without debate."],
+      ["Dormant", "sleeping; lethargic; latent", "adjective", "/ˈdɔːr.mənt/", "sleeping-volcano", "A snow-covered volcanic peak silent for hundreds of years", "Dormir (sleep) = dormant volcano or dormant talent."],
+      ["Dupe", "someone easily fooled", "noun / verb", "/duːp/", "wooden-puppet", "A gullible spectator handing money to an obvious street hustler", "Dupe = one who is easily duped and deceived."],
+      ["Ebullient", "showing excitement; overflowing with enthusiasm", "adjective", "/ɪbˈʊl.i.ənt/", "champagne-cheer", "Fans erupting in joy as the winning goal is scored", "Bubbling over like sparkling water with joy."],
+      ["Eclectic", "selective; composed of elements drawn from disparate sources", "adjective", "/ekˈlek.tɪk/", "curated-library", "A study decorated with artifacts from Egypt, Kyoto, and Rome", "Selecting the finest elements from varied sources."],
+      ["Efficacy", "power to produce desired effect", "noun", "/ˈef.ə.kə.si/", "accurate-cure", "A medicine that completely clears symptoms in trials", "Efficacy = effectiveness in producing results."],
+      ["Effrontery", "impudence; shameless boldness; sheer nerve; presumptuousness", "noun", "/ɪˈfrʌn.tɚ.i/", "brazen-trespass", "An uninvited gatecrasher demanding the host's head seat", "Confronting someone with shameless brazen front."],
+      ["Elegy", "poem or song expressing lamentation", "noun", "/ˈel.ə.dʒi/", "cemetery-sunset", "A solitary stone cross standing quietly in the evening mist", "Elegy = poem of mourning and lament for the dead."],
+      ["Elicit", "draw out by discussion", "verb", "/iˈlɪs.ɪt/", "detective-question", "A patient detective gently questioning a shy witness", "E-licit = draw out facts into the open."],
+      ["Embellish", "adorn; ornament; enhance, as a story", "verb", "/ɪmˈbel.ɪʃ/", "illuminated-letter", "A medieval scribe painting gold leaf around title letters", "Make beautiful (belle); exaggerate a story with embellishments."],
+      ["Empirical", "based on experience", "adjective", "/emˈpɪr.ɪ.kəl/", "laboratory-test", "A scientist noting exact digital scale readings in a lab", "Empirical evidence is tested by observation and experiment."],
+      ["Emulate", "imitate; rival", "verb", "/ˈem.jə.leɪt/", "young-painter", "An apprentice copying brushstrokes of a Renaissance master", "Emulate to equal or surpass a role model."],
+      ["Endemic", "prevailing among a specific group of people or in a specific area or country", "adjective", "/enˈdem.ɪk/", "native-flora", "A rare orchid species found only in one volcanic valley", "En- (in) + demos (people) = restricted to native region."],
+      ["Enervate", "weaken", "verb", "/ˈen.ɚ.veɪt/", "exhausted-runner", "A marathon runner collapsing under the burning desert sun", "Take the nerve and energy right out of someone."],
+      ["Engender", "cause; produce", "verb", "/ɪnˈdʒen.dɚ/", "spark-kindle", "A small campfire spark quickly growing into bright flames", "Generate = engender; bring into existence."],
+      ["Enhance", "increase; improve", "verb", "/ɪnˈhæns/", "prism-light", "A polished lens sharpening a blurred image into clarity", "Enhance quality, clarity, or value."],
+      ["Ephemeral", "short-lived; fleeting", "adjective", "/ɪˈfem.ər.əl/", "morning-dewdrop", "A fragile dewdrop sparkling on grass before evaporating", "Ephemera = insects living for only a single day."],
+      ["Equanimity", "calmness of temperament; composure", "noun", "/ˌek.wəˈnɪm.ə.t̬i/", "zen-monk", "A meditating yogi sitting motionless amid thunderstorm winds", "Equal animus = balanced mind and unwavering poise."],
+      ["Equivocate", "lie; mislead; attempt to conceal the truth", "verb", "/ɪˈkwɪv.ə.keɪt/", "double-faced-mask", "A politician offering vague, two-sided answers to avoid truth", "Equi-vocal = speaking with two voices to evade commitment."],
+      ["Erudite", "learned; scholarly", "adjective", "/ˈer.jə.daɪt/", "grand-library", "A professor surrounded by stacks of ancient Greek tomes", "E- (out) + rudis (rude/rough) = polished into scholarship."],
+      ["Esoteric", "hard to understand; known only to the chosen few", "adjective", "/ˌes.əˈter.ɪk/", "alchemist-symbol", "An ancient leather manuscript inscribed with secret symbols", "Esoteric circles = knowledge hidden from the general public."],
+      ["Eulogy", "expression of praise, often on the occasion of someone's death", "noun", "/ˈjuː.lə.dʒi/", "podium-speech", "A speaker honoring a beloved mentor at a memorial hall", "Eu- (good) + logos (word) = high praise for the departed."],
+      ["Euphemism", "mild expression in place of an unpleasant one", "noun", "/ˈjuː.fə.mɪz.əm/", "velvet-glove", "Replacing harsh terms with polite and softened words", "Using 'passed away' instead of 'died' is a euphemism."],
+      ["Exacerbate", "worsen; embitter", "verb", "/ɪɡˈzæs.ɚ.beɪt/", "pouring-fuel-fire", "Pouring gasoline onto a burning kitchen stovetop fire", "Making a bitter situation far worse and acrid."],
+      ["Exculpate", "clear from blame", "verb", "/ˈek.skʌl.peɪt/", "broken-shackles", "A judge striking down charges as handcuffs are removed", "Ex- (out of) + culpa (guilt) = clear from guilt."],
+      ["Exigency", "urgent situation; pressing needs or demands; state of requiring immediate attention", "noun", "/ˈek.sə.dʒən.si/", "emergency-flares", "First responders racing ambulances through flooded roads", "Exigencies of the crisis demand immediate response."],
+      ["Extrapolation", "projection; conjecture", "noun", "/ɪkˌstræp.əˈleɪ.ʃən/", "trendline-graph", "A mathematician drawing a dotted projection line into the future", "Extra-polate = project known facts into unknown realm."],
+      ["Facetious", "joking (often inappropriately); humorous", "adjective", "/fəˈsiː.ʃəs/", "winking-clown", "Someone cracking inappropriate jokes during a grave meeting", "Facetious remarks are witty but often ill-timed."],
+      ["Facilitate", "help bring about; make less difficult", "verb", "/fəˈsɪl.ə.teɪt/", "gears-lubricated", "Smooth ball bearings making a heavy wheel turn effortlessly", "Facile = easy; facilitate = make easier."],
+      ["Fallacious", "false; misleading", "adjective", "/fəˈleɪ.ʃəs/", "crooked-scale", "An optical illusion making unequal lines appear identical", "Fallacious logic based on a deceitful fallacy."],
+      ["Fatuous", "brainless; inane; foolish, yet smug", "adjective", "/ˈfætʃ.u.əs/", "smug-fool", "A pompous amateur smiling smugly after a terrible blunder", "Fatuous remarks combine foolishness with arrogance."],
+      ["Fawning", "trying to please by behaving obsequiously, flattering, or cringing", "adjective", "/ˈfɑː.nɪŋ/", "cringing-spaniel", "A spaniel rolling on its back licking boots to seek favor", "Fawning courtier showering exaggerated praise on a ruler."],
+      ["Felicitous", "apt; suitably expressed; well chosen", "adjective", "/fəˈlɪs.ə.t̬əs/", "poet-quill", "A diplomat choosing the perfect graceful phrase to unite rival sides", "Felicity = happiness; felicitous phrase is delightfully apt."],
+      ["Fervor", "glowing ardor; intensity of feeling", "noun", "/ˈfɝː.vɚ/", "olympic-torch", "An Olympic runner holding aloft the roaring torch", "Fervor = glowing fever of passionate enthusiasm."],
+      ["Flag", "droop; grow feeble", "verb", "/flæɡ/", "wilting-sunflower", "A drooping sunflower bowing its head in scorching heat", "Energy flags and fades after twenty miles of running."],
+      ["Fledgling", "inexperienced", "noun / adjective", "/ˈfledʒ.lɪŋ/", "baby-bird", "A young chick taking its very first clumsy flight from a nest", "Fledgling company or fledgling pilot in training."],
+      ["Flout", "reject; mock; show contempt for", "verb", "/flaʊt/", "tearing-fine", "A driver laughing while tossing a parking summons to the ground", "Flout = openly defy and scorn established rules."],
+      ["Foment", "stir up; instigate", "verb", "/foʊˈment/", "bellows-spark", "Pumping leather bellows to stir up glowing red coals", "Foment rebellion or unrest by stirring up anger."],
+      ["Forestall", "prevent by taking action in advance", "verb", "/fɔːrˈstɑːl/", "sandbag-barrier", "Stacking sandbags days before the swollen river crests", "Fore- (before) + stall = head off before it happens."],
+      ["Frugality", "thrift; economy", "noun", "/fruːˈɡæl.ə.t̬i/", "piggy-bank", "A grandmother carefully stitching patched quilts to save cloth", "Frugal habits ensure zero wasteful spending."],
+      ["Futile", "useless; hopeless; ineffectual", "adjective", "/ˈfjuː.t̬əl/", "leaking-bucket", "Attempting to carry water in a bucket riddled with holes", "Futile effort achieves no lasting result."],
+      ["Gainsay", "deny", "verb", "/ɡeɪnˈseɪ/", "crossed-arms-no", "A witness shaking his head firmly in total contradiction", "Gain- (against) + say = speak against or deny."],
+      ["Garrulous", "loquacious; talkative; wordy", "adjective", "/ˈɡer.əl.əs/", "parrot-chatter", "A noisy parrot chattering incessantly on a brass perch", "Garrulous chatter that never seems to end."],
+      ["Goad", "urge on", "verb / noun", "/ɡoʊd/", "cattle-prod", "A sharp wooden staff urging oxen forward along a furrow", "Goading someone into taking rash action."],
+      ["Gouge", "overcharge", "verb", "/ɡaʊdʒ/", "inflated-receipt", "A price tag charging exorbitant prices during an emergency", "Price-gouging during a water shortage."],
+      ["Grandiloquent", "pompous; bombastic; using high-sounding language", "adjective", "/ɡrænˈdɪl.ə.kwənt/", "court-herald", "A royal herald using grandiose words to announce dinner", "Grand + loqui (speak) = speaking with pompous flourish."],
+      ["Gregarious", "sociable", "adjective", "/ɡrɪˈɡer.i.əs/", "flock-birds", "A lively flock of flamingos socializing along a sunlit shoreline", "Root greg- (flock) = loving to mingle with the crowd."],
+      ["Guileless", "without deceit", "adjective", "/ˈɡaɪl.ləs/", "pure-crystal", "A clear crystal reflecting unblemished, honest sunlight", "Without guile; open, candid, and incapable of trickery."],
+      ["Gullible", "easily deceived", "adjective", "/ˈɡʌl.ə.bəl/", "hook-line-sinker", "A fish biting a shiny metallic hook with naive trust", "Gullible = easily tricked by scams and illusions."],
+      ["Harangue", "long, passionate, and vehement speech", "noun / verb", "/həˈræŋ/", "drill-sergeant", "A drill instructor shouting an intense reprimand at recruits", "Harangue hangs over your head with ferocious scolding."],
+      ["Homogeneous", "of the same kind", "adjective", "/ˌhoʊ.məˈdʒiː.ni.əs/", "identical-marbles", "A jar containing perfectly identical polished white marbles", "Homo- (same) + gen (kind) = completely uniform throughout."],
+      ["Hyperbole", "exaggeration; overstatement", "noun", "/haɪˈpɝː.bəl.i/", "giant-fish-story", "A fisherman holding his arms ten feet wide for a tiny fish", "Hyper- (over) + bole (throw) = throwing truth into exaggeration."],
+      ["Iconoclastic", "attacking cherished traditions", "adjective", "/aɪˌkɑː.nəˈklæs.tɪk/", "smashing-statue", "An avant-garde artist shattering a conventional marble bust", "Icono- + clast (breaker) = smasher of sacred dogma."],
+      ["Idolatry", "worship of idols; excessive admiration", "noun", "/aɪˈdɑː.lə.tri/", "golden-calf", "A crowd bowing down before a gleaming golden totem", "Idol worship carried to an irrational extreme."],
+      ["Immutable", "unchangeable", "adjective", "/ɪˈmjuː.t̬ə.bəl/", "granite-mountain", "Ancient mountain bedrock standing unmoved for eons", "Im- (not) + mutable (changeable) = carved in stone forever."],
+      ["Impair", "injure; hurt", "verb", "/ɪmˈper/", "cracked-lens", "A deep crack impairing vision through a camera eyepiece", "Impair health, vision, or mechanical function."],
+      ["Impassive", "without feeling; imperturbable; stoical", "adjective", "/ɪmˈpæs.ɪv/", "marble-sphinx", "The Egyptian Sphinx gazing blankly into desert winds", "Im- + passive = showing zero emotion or distress."],
+      ["Impede", "hinder; block", "verb", "/ɪmˈpiːd/", "fallen-timber", "Fallen logs blocking a forest road, halting progress", "Root ped- (foot) = shackle the feet; impede progress."],
+      ["Impermeable", "impervious; not permitting passage through its substance", "adjective", "/ɪmˈpɝː.mi.ə.bəl/", "rubber-raincoat", "Water droplets beading and rolling off a heavy rubber suit", "Cannot be penetrated by liquids or gas."],
+      ["Imperturbable", "calm; placid", "adjective", "/ˌɪm.pɚˈtɝː.bə.bəl/", "deep-ocean", "Serene deep ocean depths undisturbed by surface storms", "Cannot be perturbed; eternally calm."],
+      ["Impervious", "impenetrable; incapable of being damaged or distressed", "adjective", "/ɪmˈpɝː.vi.əs/", "steel-shield", "A knight's tempered shield deflecting hail of arrows", "Impervious to damage or verbal assaults."],
+      ["Implacable", "incapable of being pacified", "adjective", "/ɪmˈplæk.ə.bəl/", "raging-glacier", "An advancing glacier grinding through valleys without stopping", "Cannot be placated or appeased."],
+      ["Implicit", "understood but not stated", "adjective", "/ɪmˈplɪs.ɪt/", "knowing-nod", "Two partners exchanging a knowing nod without speaking a word", "Implicitly understood between trusted friends."],
+      ["Implode", "burst inward", "verb", "/ɪmˈploʊd/", "vacuum-crush", "A metal tank collapsing inward under extreme vacuum pressure", "Explode bursts out; implode violently collapses inward."],
+      ["Inadvertently", "unintentionally; by oversight; carelessly", "adjective", "/ˌɪn.ədˈvɝː.tənt.li/", "spilled-coffee", "A dropped elbow accidentally tipping over a cup of tea", "Done without advertent focus; an inadvertent slip."],
+      ["Inchoate", "recently begun; rudimentary; elementary", "adjective", "/ɪnˈkoʊ.eɪt/", "clay-sculpture", "A lump of clay just beginning to take vague humanoid form", "Inchoate ideas are not yet fully formed."],
+      ["Incongruity", "lack of harmony; absurdity", "noun", "/ˌɪn.kɑːŋˈɡruː.ə.t̬i/", "penguin-desert", "A tuxedo penguin standing bewildered on desert sand dunes", "Completely out of place; lacking harmony."],
+      ["Inconsequential", "insignificant; unimportant", "adjective", "/ɪnˌkɑːn.səˈkwen.ʃəl/", "speck-dust", "A tiny speck of dust settling on a steel bank vault", "Lacking consequence; minor and trivial."],
+      ["Incorporate", "introduce something into a larger whole; combine; unite", "verb", "/ɪnˈkɔːr.pɚ.eɪt/", "baking-flour", "Kneading yeast and seeds into a master ball of bread dough", "In- + corpus (body) = bring into the body."],
+      ["Indeterminate", "uncertain; not clearly fixed; indefinite", "adjective", "/ˌɪn.dɪˈtɝː.mə.nət/", "foggy-distance", "A blurry ship silhouette sailing at an indeterminate distance", "Not determined or clearly defined."],
+      ["Indigence", "poverty", "noun", "/ˈɪn.dɪ.dʒəns/", "beggar-cup", "An empty wooden bowl sitting on cold cobblestones", "Indigent person living in severe poverty."],
+      ["Indolent", "Lazy", "adjective", "/ˈɪn.dəl.ənt/", "sleeping-sloth", "A three-toed sloth hanging motionless from a jungle branch", "Indolent afternoon spent resting on the porch."],
+      ["Inert", "inactive; lacking power to move", "adjective", "/ˌɪnˈɝːt/", "boulder", "A massive granite boulder resting unmoved in a meadow", "Inert gases do not react; inert bodies do not move."],
+      ["Ingenuous", "naive and trusting; young; unsophisticated", "adjective", "/ɪnˈdʒen.ju.əs/", "innocent-lamb", "A young child handing a blossom to a complete stranger", "Ingenuous heart knows no cynicism or deceit."],
+      ["Inherent", "firmly established by nature or habit", "adjective", "/ɪnˈhɪr.ənt/", "tiger-stripes", "Natural black stripes etched into a tiger's fur", "Inherent trait built into someone's very nature."],
+      ["Innocuous", "Harmless", "adjective", "/ɪˈnɑː.kju.əs/", "garter-snake", "A harmless tiny green caterpillar nibbling on a broad leaf", "Innocuous question posing zero danger."],
+      ["Insensible", "unconscious; unresponsive", "adjective", "/ɪnˈsen.sə.bəl/", "knocked-out", "A fallen boxer lying unresponsive to the referee's count", "Devoid of sensation or responsiveness."],
+      ["Insinuate", "hint; imply; creep in", "verb", "/ɪnˈsɪn.ju.eɪt/", "winding-snake", "A vine snaking its subtle tendrils through a crevice", "Insinuate a nasty rumor without stating it outright."],
+      ["Insipid", "lacking in flavor; dull", "adjective", "/ɪnˈsɪp.ɪd/", "plain-broth", "A bowl of lukewarm water lacking salt, spice, or taste", "Insipid soup or insipid, boring conversation."],
+      ["Insularity", "narrow-mindedness; isolation", "noun", "/ˌɪn.səˈler.ə.t̬i/", "walled-island", "A tiny remote island surrounded by high stone fortifications", "Insula (island) = isolated and provincial outlook."],
+      ["Intractable", "unruly; stubborn; unyielding", "adjective", "/ɪnˈtræk.tə.bəl/", "stubborn-mule", "A mule digging in its heels, refusing to budge an inch", "Cannot be tracked or pulled along; intractable problem."],
+      ["Intransigence", "refusal of any compromise; stubbornness", "noun", "/ɪnˈtræn.sə.dʒəns/", "locked-horns", "Two rams with horns locked in unyielding combat", "Refusing all transactions or compromises."],
+      ["Inundate", "overwhelm; flood; submerge", "verb", "/ˈɪn.ʌn.deɪt/", "tsunami-wave", "Rushing river waters overflowing banks and submerging docks", "Inundated with floodwaters or 500 urgent emails."],
+      ["Inured", "accustomed; hardened", "adjective", "/ɪˈnjʊrd/", "arctic-ice-swim", "A polar swimmer smiling while wading into icy waters", "Inured to hardship through years of exposure."],
+      ["Invective", "abuse", "noun", "/ɪnˈvek.tɪv/", "angry-shout", "A speaker hurling biting insults and verbal abuse", "Invective laced with harsh venomous words."],
+      ["Irascible", "irritable; easily angered", "adjective", "/ɪˈræs.ə.bəl/", "hissing-cat", "An alley cat arching its back and spitting at every footstep", "Irate temper ready to explode at any moment."],
+      ["Irresolute", "uncertain how to act; weak", "adjective", "/ɪˈrez.ə.luːt/", "wavering-steps", "A traveler pausing repeatedly at a crossroads, unsure where to turn", "Lacking resolve; hesitating and wavering."],
+      ["Itinerary", "plan of a trip", "noun", "/aɪˈtɪn.ə.rer.i/", "travel-map", "A pocket notebook marked with dates, flights, and cities", "Itinerary lays out every stop on the journey."],
+      ["Laconic", "brief and to the point", "adjective", "/ləˈkɑː.nɪk/", "single-word-note", "A parchment note with only the word 'YES' inscribed", "Laconic Spartans known for terse, one-word replies."],
+      ["Lassitude", "languor; weariness", "noun", "/ˈlæs.ə.tuːd/", "hammock-rest", "Someone collapsing into a shaded hammock in summer heat", "Lassitude = deep state of physical weariness."],
+      ["Latent", "potential but undeveloped; dormant; hidden", "adjective", "/ˈleɪ.tənt/", "seed-in-soil", "A dormant acorn buried in autumn soil waiting for spring", "Latent talent waiting to be awakened."],
+      ["Laud", "praise", "verb", "/lɑːd/", "crowning-laurel", "Placing a golden laurel wreath upon a champion's brow", "Applaud = praise and laud accomplishments."],
+      ["Lethargic", "drowsy; dull", "adjective", "/ləˈθɑːr.dʒɪk/", "yawning-lion", "A big lion dozing lazily in the shade of an acacia tree", "Lethargic pace lacking all energy."],
+      ["Levee", "stone embankment to prevent flooding", "noun", "/ˈlev.i/", "river-levee", "A tall reinforced stone berm holding back high river water", "A levee holds back the Mississippi from the town."],
+      ["Levity", "lack of seriousness or steadiness; frivolity", "noun", "/ˈlev.ə.t̬i/", "floating-balloon", "A colorful balloon bobbing lightly above a serious board meeting", "Lev- (light) = treating grave matters with light humor."],
+      ["Log", "record of a voyage or flight; record of day-to-day activities", "noun / verb", "/lɑːɡ/", "ship-journal", "A leather captain's logbook with coordinates and wind records", "Keep a daily log of ship voyages and events."],
+      ["Loquacious", "talkative", "adjective", "/loʊˈkweɪ.ʃəs/", "chattering-crowd", "A talkative guest chatting without pause at the salon", "Root loqui (speak) = fond of talking endlessly."],
+      ["Lucid", "easily understood; clear; intelligible", "adjective", "/ˈluː.sɪd/", "crystal-stream", "A crystal-clear mountain stream revealing every pebble beneath", "Lucid explanation or lucid interval of clarity."],
+      ["Luminous", "shining; issuing light", "adjective", "/ˈluː.mə.nəs/", "full-moon", "A radiant full moon casting silver beams across dark ocean water", "Lumin- (light) = glowing brightly in darkness."],
+      ["Magnanimity", "Generosity", "noun", "/ˌmæɡ.nəˈnɪm.ə.t̬i/", "king-mercy", "A victorious king granting full pardon to defeated rivals", "Magnus (great) + animus (soul) = great-hearted generosity."],
+      ["Malingerer", "one who feigns illness to escape duty", "noun", "/məˈlɪŋ.ɡɚ.ɚ/", "fake-cough", "A worker pulling a blanket over his head, pretending fever", "Malingering to dodge the morning shift."],
+      ["Malleable", "capable of being shaped by pounding; impressionable", "adjective", "/ˈmæl.i.ə.bəl/", "blacksmith-anvil", "A blacksmith hammering glowing red copper into a delicate plate", "Malleus (hammer) = can be shaped and molded."],
+      ["Maverick", "rebel; nonconformist", "noun", "/ˈmæv.ɚ.ɪk/", "lone-wolf", "A lone wolf tracking a path far away from the main pack", "A maverick refuses to carry the party label."],
+      ["Mendacious", "lying; habitually dishonest", "adjective", "/menˈdeɪ.ʃəs/", "forked-tongue", "A charlatan selling snake oil with practiced deceitful words", "Mendacious claims that twist the truth."],
+      ["Metamorphosis", "change of form", "noun", "/ˌmet̬.əˈmɔːr.fə.sɪs/", "butterfly-emerging", "A colorful butterfly emerging from its silk chrysalis", "Complete transformation of physical or mental form."],
+      ["Meticulous", "excessively careful; painstaking; scrupulous", "adjective", "/məˈtɪk.jə.ləs/", "watchmaker-tweezers", "A master watchmaker placing microscopic ruby gears", "Meticulous care regarding every single detail."],
+      ["Misanthrope", "one who hates mankind", "noun", "/ˈmɪs.ən.θroʊp/", "recluse-cabin", "A hermit living behind locked gates, shunning all humans", "Mis- (hate) + anthropos (human) = hater of humans."],
+      ["Mitigate", "appease; moderate", "verb", "/ˈmɪt̬.ə.ɡeɪt/", "cooling-compress", "A cool compress placed on a burning forehead to ease pain", "Mitigate disaster by preparing emergency relief."],
+      ["Mollify", "soothe", "verb", "/ˈmɑː.lə.faɪ/", "petting-dog", "Speaking gently to calm a growling, frightened guard dog", "Mollify an angry customer with refunds and care."],
+      ["Morose", "ill-humored; sullen; melancholy", "adjective", "/məˈroʊs/", "rainy-window", "Someone gazing out into rainy gray skies with dark sullen gloom", "Morose mood heavy with silent dejection."],
+      ["Mundane", "worldly as opposed to spiritual; everyday", "adjective", "/mʌnˈdeɪn/", "groceries-chores", "Folding laundry and washing dishes on a routine Tuesday", "Mundus (world) = ordinary everyday affairs."],
+      ["Negate", "cancel out; nullify; deny", "verb", "/nɪˈɡeɪt/", "cancelling-stamp", "A red 'VOID' stamp cancelling out a printed invoice", "Negate an advantage or nullify an agreement."],
+      ["Neophyte", "recent convert; beginner", "noun", "/ˈniː.oʊ.faɪt/", "novice-monk", "A novice monk donning white robes for the first day", "Neo- (new) + phyte (plant) = tender new beginner."],
+      ["Obdurate", "stubborn", "adjective", "/ˈɑːb.dʊr.ət/", "unyielding-rock", "An unmovable granite outcrop breaking towering ocean waves", "Durable against all pleading; stubbornly hard."],
+      ["Obsequious", "lavishly attentive; servile; sycophantic", "adjective", "/əbˈsiː.kwi.əs/", "bowing-servant", "A flatterer bowing excessively low while carrying someone's coat", "Obsequious sycophant licking boots for status."],
+      ["Obviate", "make unnecessary; get rid of", "verb", "/ˈɑːb.vi.eɪt/", "automated-bridge", "A new bridge that obviates the need for a slow river ferry", "Ob- + via = clear the obstacle out of the way."],
+      ["Occlude", "shut; close", "verb", "/əˈkluːd/", "blocked-pipe", "A thick mineral deposit completely plugging an iron pipe", "Occlude an artery or block off an opening."],
+      ["Officious", "meddlesome; excessively pushy in offering one's services", "adjective", "/əˈfɪʃ.əs/", "nosy-clerk", "A pushy assistant intruding with unwanted advice", "Busybody being officious where not requested."],
+      ["Onerous", "burdensome", "adjective", "/ˈoʊ.nɚ.əs/", "heavy-boulder-carry", "A laborer carrying an immense sack of stones up steps", "Onus (burden) = heavy, onerous responsibility."],
+      ["Opprobrium", "infamy; vilification", "noun", "/əˈproʊ.bri.əm/", "pillory-scorn", "A disgraced politician facing public disgrace and jeers", "Facing the opprobrium of the entire civilized world."],
+      ["Oscillate", "vibrate; waver", "verb", "/ˈɑː.səl.eɪt/", "clock-pendulum", "A grandfather clock pendulum swinging rhythmically back and forth", "Oscillate between two extreme decisions."],
+      ["Ostentatious", "showy; pretentious; trying to attract attention", "adjective", "/ˌɑː.stənˈteɪ.ʃəs/", "gold-limo", "A gold-plated luxury car parked outside a humble cafe", "Ostentatious display calculated to show off wealth."],
+      ["Paragon", "model of perfection", "noun", "/ˈper.ə.ɡɑːn/", "flawless-diamond", "A masterfully cut diamond reflecting flawless symmetrical light", "A paragon of virtue and unmatched excellence."],
+      ["Partisan", "one-sided; prejudiced; committed to a party", "noun / adjective", "/ˈpɑːr.t̬ə.zən/", "flag-bearer", "A supporter waving party banners while ignoring all opposing arguments", "Strictly partisan voting down party lines."],
+      ["Pathological", "pertaining to disease", "adjective", "/ˌpæθ.əˈlɑː.dʒɪkəl/", "virus-cells", "Stained microscopic slides revealing abnormal viral cell growth", "Pathological condition requiring clinical diagnosis."],
+      ["Paucity", "Scarcity", "noun", "/ˈpɑː.sə.t̬i/", "empty-silo", "A lone grain sitting inside a massive empty storage granary", "Paucity = severe scarcity of resources."],
+      ["Pedantic", "showing off learning; bookish", "adjective", "/pɪˈdæn.tɪk/", "grammar-red-pen", "A critic using a red pen to correct microscopic comma rules", "Pedantic teacher obsessed with trivial academic rules."],
+      ["Penchant", "strong inclination; liking", "noun", "/ˈpen.tʃənt/", "chocolate-pile", "Someone eyeing a shelf of artisan dark chocolate bars", "Having a penchant for fine books and dark chocolate."],
+      ["Penury", "severe poverty; stinginess", "noun", "/ˈpen.jɚ.i/", "empty-pockets", "A wanderer turning empty pockets inside out in cold winds", "Living in dire penury with zero savings."],
+      ["Perennial", "something long-lasting", "adjective", "/pəˈren.i.əl/", "evergreen-pine", "Ancient pine trees staying vibrant green through every winter", "Perennial flowers bloom year after year."],
+      ["Perfidious", "treacherous; disloyal", "adjective", "/pɚˈfɪd.i.əs/", "dagger-back", "A trusted ally holding a dagger concealed behind his back", "Perfidious traitor breaking sacred promises."],
+      ["Perfunctory", "superficial; not thorough; lacking interest, care, or enthusiasm", "adjective", "/pɚˈfʌŋk.tɚ.i/", "rubber-stamp", "A bored border clerk stamping passports without even glancing up", "A perfunctory nod done purely out of routine."],
+      ["Permeable", "penetrable; porous; allowing liquids or gas to pass through", "adjective", "/ˈpɝː.mi.ə.bəl/", "sponge-water", "A porous sea sponge drinking in seawater instantly", "Permeable membrane allowing fluids to pass."],
+      ["Pervasive", "spread throughout", "adjective", "/pɚˈveɪ.sɪv/", "incense-smoke", "Sweet cedar incense smoke filling every corner of a monastery", "Pervasive smell or pervasive cultural influence."],
+      ["Phlegmatic", "calm; not easily disturbed", "adjective", "/fleɡˈmæt̬.ɪk/", "basking-turtle", "A pond turtle sunning on a log, unbothered by frogs splashing nearby", "Phlegmatic disposition: unexcitable and calm."],
+      ["Piety", "devoutness; reverence for God", "noun", "/ˈpaɪ.ə.t̬i/", "praying-hands", "Hands folded reverently in candlelight within an ancient chapel", "Known for humility, charity, and devout piety."],
+      ["Placate", "pacify; conciliate", "verb", "/pleɪˈkeɪt/", "milk-saucer", "Offering a bowl of warm cream to a restless, hissing kitten", "Placate angry constituents with concessions."],
+      ["Plasticity", "ability to be molded", "noun", "/plæsˈtɪs.ə.t̬i/", "potter-clay", "Soft wet clay bending flexibly beneath a sculptor's fingers", "Neuroplasticity: brain's capacity to reshape and adapt."],
+      ["Platitude", "trite remark; commonplace statement", "noun", "/ˈplæt̬.ə.tuːd/", "motivational-poster", "A generic office poster saying 'Hang In There' with a kitten", "Empty platitudes that offer zero genuine comfort."],
+      ["Plethora", "excess; overabundance", "noun", "/ˈpleθ.ɚ.ə/", "cornucopia-fruit", "A woven cornucopia overflowing with apples, grapes, and grains", "Plethora = overwhelming overabundance."],
+      ["Plummet", "fall sharply", "verb", "/ˈplʌm.ɪt/", "diving-falcon", "A peregrine falcon diving vertically straight down from clouds", "Stock prices plummeted twenty percent in a single morning."],
+      ["Porous", "full of pores; like a sieve", "adjective", "/ˈpɔːr.əs/", "coral-rock", "Ocean pumice rock perforated with thousands of tiny chambers", "Porous rock absorbs liquids easily."],
+      ["Pragmatic", "practical (as opposed to idealistic); concerned with the practical worth or impact of something", "adjective", "/præɡˈmæt̬.ɪk/", "toolbox-gears", "A master mechanic selecting a reliable wrench over fancy gadgets", "Pragmatic decisions grounded in real-world facts."],
+      ["Preamble", "introductory statement", "noun", "/ˈpriː.æm.bəl/", "constitution-scroll", "The calligraphy opening line 'We the People' of a historic charter", "Preamble lays out the core purpose before details begin."],
+      ["Precarious", "uncertain; risky", "adjective", "/prɪˈker.i.əs/", "balanced-rocks", "Boulders stacked precariously on a cliff edge in high wind", "Precarious footing on slippery mountain ice."],
+      ["Precipitate", "rash, premature, hasty, sudden", "adjective / verb", "/prɪˈsɪp.ə.teɪt/", "leap-cliff", "A traveler leaping forward hastily without checking the landing", "Precipitate actions taken without due forethought."],
+      ["Precursor", "forerunner", "noun", "/prɪˈkɝː.sɚ/", "ancient-chariot", "A wooden oxcart parked beside an early steam locomotive", "A telegraph was the precursor to the modern internet."],
+      ["Presumptuous", "arrogant; taking liberties", "adjective", "/prɪˈzʌmp.tʃu.əs/", "sitting-throne", "A visiting courtier audaciously sitting down on the King's throne", "Presuming too much; overstepping proper boundaries."],
+      ["Prevaricate", "lie", "verb", "/prɪˈver.ə.keɪt/", "pinocchio-nose", "A suspect stuttering and dodging questions under courtroom cross-examination", "Prevaricate = skirt around the truth and tell lies."],
+      ["Pristine", "characteristic of earlier times; primitive; unspoiled", "adjective", "/ˈprɪs.tiːn/", "untouched-snow", "A pristine blanket of fresh mountain snow without a single footprint", "Pristine wilderness untouched by industrial pollution."],
+      ["Probity", "uprightness; incorruptibility", "noun", "/ˈproʊ.bə.t̬i/", "balanced-scales", "A judge holding scales of justice, refusing all secret bribes", "Probity = proven integrity and moral uprightness."],
+      ["Problematic", "doubtful; unsettled; questionable; perplexing", "adjective", "/ˌprɑː.bləˈmæt̬.ɪk/", "question-marks", "An engineering blueprint marked with red question marks and flaws", "Problematic assumptions that undermine the whole case."],
+      ["Prodigal", "wasteful; reckless with money", "adjective", "/ˈprɑː.dɪ.ɡəl/", "wasting-coins", "A young heir tossing golden coins into a fountain for sport", "The prodigal son squandering fortunes on reckless living."],
+      ["Profound", "deep; not superficial; complete", "adjective", "/prəˈfaʊnd/", "deep-abyss", "A deep sapphire ocean trench descending into quiet mysteries", "Profound insights that completely transform understanding."],
+      ["Prohibitive", "tending to prevent the purchase or use of something; inclined to prevent or forbid", "adjective", "/proʊˈhɪb.ə.t̬ɪv/", "expensive-vault", "A luxury price tag so exorbitant that nobody can buy it", "Prohibitive costs preventing young students from enrolling."],
+      ["Proliferate", "grow rapidly; spread; multiply", "verb", "/prəˈlɪf.ə.reɪt/", "cell-mitosis", "Living biological cells dividing and multiplying rapidly in a dish", "Smartphone apps proliferating across the globe."],
+      ["Propensity", "natural inclination", "noun", "/prəˈpen.sə.t̬i/", "sunflower-turning", "A sunflower naturally turning its face toward morning sunlight", "A propensity for debate and philosophical inquiry."],
+      ["Propitiate", "appease", "verb", "/proʊˈpɪʃ.i.eɪt/", "altar-offering", "Priests placing fruit baskets upon an ancient stone altar to calm seas", "Propitiate offended gods or hostile rivals."],
+      ["Propriety", "fitness; correct conduct", "noun", "/prəˈpraɪ.ə.t̬i/", "formal-handshake", "Dignitaries greeting one another with flawless formal etiquette", "Observing the highest standards of propriety."],
+      ["Proscribe", "ostracize; banish; outlaw", "verb", "/proʊˈskraɪb/", "prohibited-stamp", "A royal decree outlawing contraband books with a red ban wax", "Proscribe = formally prohibit and ban."],
+      ["Pungent", "stinging; sharp in taste or smell; caustic", "adjective", "/ˈpʌn.dʒənt/", "cut-onions", "Sharp freshly cut garlic and red chili peppers smoking in a wok", "Pungent aroma of spices or pungent satire."],
+      ["Qualified", "limited; restricted", "adjective", "/ˈkwɑː.lə.faɪd/", "hedged-approval", "A scientist giving approval with several strict experimental caveats", "Qualified praise = praise with reservations and limits."],
+      ["Quibble", "minor objection or complaint", "noun / verb", "/ˈkwɪb.əl/", "magnifying-hairs", "Two scholars arguing over an insignificant microscopic typo", "Quibbling over minor details while missing the big picture."],
+      ["Quiescent", "at rest; dormant; temporarily inactive", "adjective", "/kwiˈes.ənt/", "silent-volcano", "A frozen dormant mountain resting under quiet starry skies", "Quiescent state of rest before seasonal revival."],
+      ["Rarefied", "made less dense (of a gas)", "adjective", "/ˈrer.ə.faɪd/", "thin-air-summit", "A mountaineer breathing thin air at 25,000 feet on Everest", "Rarefied atmosphere at high alpine altitudes."],
+      ["Recalcitrant", "obstinately stubborn; determined to resist authority; unruly", "adjective", "/rɪˈkæl.sɪ.trənt/", "kicking-horse", "A wild stallion kicking against the barn paddock gates", "Root calcitrare (kick) = kicking against authority."],
+      ["Recant", "disclaim or disavow; retract a previous statement; openly confess error", "verb", "/rɪˈkænt/", "tearing-confession", "A witness signing a formal paper retracting earlier testimony", "Recant past statements and disavow former beliefs."],
+      ["Recluse", "hermit; loner", "noun", "/ˈrek.luːs/", "cabin-woods", "A solitary woodcarver living peacefully in an isolated forest cabin", "Recluse shunning town gatherings for solitary peace."],
+      ["Recondite", "abstruse; profound; secret", "adjective", "/ˈrek.ən.daɪt/", "ancient-scrolls", "An obscure medieval codex written in long-forgotten ciphers", "Recondite philosophical doctrines known to very few."],
+      ["Refractory", "stubborn; unmanageable", "adjective", "/rɪˈfræk.tɚ.i/", "balking-donkey", "A stubborn donkey refusing to step across a small puddle", "Refractory patient resisting standard medicine."],
+      ["Refute", "disprove", "verb", "/rɪˈfjuːt/", "counter-proof", "A mathematician pointing out a fatal error in a rival proof", "Refute false allegations with undeniable facts."],
+      ["Relegate", "banish to an inferior position; delegate; assign", "verb", "/ˈrel.ə.ɡeɪt/", "basement-office", "An executive having her desk moved down to the archive basement", "Relegated to a minor secondary role."],
+      ["Reproach", "express disapproval or disappointment", "verb / noun", "/rɪˈproʊtʃ/", "disapproving-gaze", "A father looking with quiet, sorrowful reproach at his son", "Beyond reproach = free from all possible blame."],
+      ["Reprobate", "person hardened in sin; devoid of a sense of decency", "noun", "/ˈrep.rə.beɪt/", "scoundrel-tavern", "A notorious scoundrel laughing after cheating all his companions", "An unrepentant reprobate lacking moral conscience."],
+      ["Repudiate", "disown; disavow", "verb", "/rɪˈpjuː.di.eɪt/", "burned-contract", "A merchant throwing a forged business contract into the hearth", "Repudiate false treaties or debts."],
+      ["Rescind", "cancel", "verb", "/rɪˈsɪnd/", "voided-check", "An official court order stamping 'RESCINDED' across a treaty", "Rescind an invitation or cancel an executive decree."],
+      ["Resolution", "Determination", "noun", "/ˌrez.əˈluː.ʃən/", "iron-will", "A determined athlete staring down the final lap with grit", "Unshakable resolution to conquer all obstacles."],
+      ["Resolve", "determination; firmness of purpose", "noun / verb", "/rɪˈzɑːlv/", "firm-clenched-fist", "A climber tightening harness straps with absolute resolve", "Resolve to complete the arduous task."],
+      ["Reticent", "reserved; uncommunicative; inclined to silence", "adjective", "/ˈret̬.ə.sənt/", "closed-lips", "A quiet witness answering questions with brief single words", "Reticent person who speaks only when strictly necessary."],
+      ["Reverent", "respectful; worshipful", "adjective", "/ˈrev.ɚ.ənt/", "temple-bow", "Pilgrims bowing with deep devotion before an ancient shrine", "A reverent silence sweeping through the cathedral."],
+      ["Sage", "person celebrated for wisdom", "noun / adjective", "/seɪdʒ/", "wise-elder", "A white-bearded elder counselling younger villagers beneath an oak", "A venerable sage giving profound guidance."],
+      ["Salubrious", "healthful", "adjective", "/səˈluː.bri.əs/", "alpine-meadow", "Fresh crisp alpine breeze blowing across wildflower meadows", "Salubrious mountain climate restoring vitality."],
+      ["Sanction", "approve; ratify", "verb / noun", "/ˈsæŋk.ʃən/", "official-seal", "A golden wax seal stamped onto an approved international pact", "Official sanction granted by the governing body."],
+      ["Satiate", "satisfy fully", "verb", "/ˈseɪ.ʃi.eɪt/", "bountiful-feast", "A satisfied diner leaning back after a generous seven-course feast", "Satiate hunger completely; satisfied fully."],
+      ["Saturate", "soak thoroughly", "verb", "/ˈsætʃ.ə.reɪt/", "soaked-sponge", "A sponge completely submerged under water, heavy and dripping", "Saturate soil with water or market with goods."],
+      ["Savor", "enjoy; have a distinctive flavor, smell, or quality", "verb / noun", "/ˈseɪ.vɚ/", "tasting-wine", "A chef closing eyes to fully taste a drop of simmered reduction", "Savor every precious moment of success."],
+      ["Secrete", "hide away or cache; produce and release a substance into an organism", "verb", "/sɪˈkriːt/", "squirrel-acorn", "A squirrel tucking acorns deep into a hidden hollow trunk", "Secrete hormones in biology or secrete stolen gold."],
+      ["Shard", "fragment, generally of pottery", "noun", "/ʃɑːrd/", "broken-ceramic", "Sharp painted clay pieces of a broken ancient Greek amphora", "Pottery shards unearthed at an excavation site."],
+      ["Skeptic", "doubter; person who suspends judgment until having examined evidence supporting a point of view", "noun", "/ˈskep.tɪk/", "raised-eyebrow", "A scientist examining miraculous claims through a microscope", "A healthy skeptic demands verifiable empirical proof."],
+      ["Solicitous", "worried; concerned", "adjective", "/səˈlɪs.ə.t̬əs/", "caring-nurse", "A nurse adjusting pillows and checking a patient's comfort", "Solicitous regarding a friend's recovery and well-being."],
+      ["Soporific", "sleep-causing; marked by sleepiness", "adjective / noun", "/ˌsɑː.pəˈrɪf.ɪk/", "drowsy-fire", "Warm crackling fireplace embers lulling listeners to sleep", "A warm glass of milk has a soporific effect."],
+      ["Specious", "seemingly reasonable but incorrect; misleading (often intentionally)", "adjective", "/ˈspiː.ʃəs/", "fool-gold", "A shiny rock of iron pyrite that looks like gold but isn't", "Specious reasoning that sounds clever but falls apart."],
+      ["Spectrum", "colored band produced when a beam of light passes through a prism", "noun", "/ˈspek.trəm/", "rainbow-prism", "A glass prism separating white light into a rainbow spectrum", "Broad spectrum of political beliefs or optical colors."],
+      ["Sporadic", "occurring irregularly", "adjective", "/spəˈræd.ɪk/", "scattered-drops", "A few isolated raindrops falling once every ten minutes", "Sporadic outbursts of applause throughout the room."],
+      ["Stigma", "token of disgrace; brand", "noun", "/ˈstɪɡ.mə/", "scarlet-letter", "A marked seal carrying social disapproval and shame", "Breaking the social stigma surrounding mental health."],
+      ["Stint", "be thrifty; set limits", "verb / noun", "/stɪnt/", "pinched-purse", "Carefully measuring out grain rations so none is wasted", "Do not stint on safety measures; a short work stint."],
+      ["Stipulate", "make express conditions; specify", "verb", "/ˈstɪp.jə.leɪt/", "contract-clause", "An attorney underlining specific conditions in a contract clause", "The treaty stipulates that borders remain open."],
+      ["Stolid", "dull; impassive", "adjective", "/ˈstɑː.lɪd/", "stone-statue", "A heavy stone gargoyle remaining completely impassive in rain", "Stolid exterior showing neither grief nor joy."],
+      ["Striated", "marked with parallel bands; grooved", "adjective", "/ˈstraɪ.eɪ.t̬ɪd/", "striped-canyon", "Red and white sediment layers running in parallel canyon bands", "Striated muscle fibers or striated canyon rock."],
+      ["Strut", "walk pompously; supporting bar", "noun / verb", "/strʌt/", "peacock-walk", "A proud peacock spreading tail feathers and walking with a haughty swagger", "Strut with arrogant posture; architectural strut."],
+      ["Subpoena", "writ summoning a witness to appear", "noun / verb", "/səˈpiː.nə/", "legal-summons", "A court bailiff handing a legal summons document to a witness", "Under penalty (sub-poena) you must appear in court."],
+      ["Subside", "settle down; descend; grow quiet", "verb", "/səbˈsaɪd/", "receding-flood", "Floodwaters slowly draining away, revealing the road again", "The fever began to subside after rest."],
+      ["Substantiate", "establish by evidence; verify; support", "verb", "/səbˈstæn.ʃi.eɪt/", "verified-stamp", "An investigator backing up claims with receipts and timestamps", "Substantiate allegations with hard physical evidence."],
+      ["Supersede", "cause to be set aside; replace; make obsolete", "verb", "/ˌsuː.pɚˈsiːd/", "smartphone-typewriter", "A sleek touchscreen tablet resting over an obsolete typewriter", "New technology supersedes older machinery."],
+      ["Supposition", "hypothesis; surmise", "noun", "/ˌsʌp.əˈzɪʃ.ən/", "thought-bubble", "A scientist writing possible explanatory theories on a pad", "A theory based on mere supposition rather than fact."],
+      ["Tacit", "understood; not put into words", "adjective", "/ˈtæs.ɪt/", "silent-nod", "Two partners exchanging a subtle nod, sealing an unsaid deal", "Tacit agreement made without speaking a single word."],
+      ["Tangential", "peripheral; only slightly connected; digressing", "adjective", "/tænˈdʒen.ʃəl/", "tangent-circle", "A line just barely grazing the outer curve of a circle", "A tangential remark that strays far from the main topic."],
+      ["Tenuous", "thin; rare; slim", "adjective", "/ˈten.ju.əs/", "spider-silk", "A single strand of spider web vibrating in a gentle breeze", "A tenuous hold on power; a thin, fragile thread."],
+      ["Tirade", "extended scolding; denunciation; harangue", "noun", "/ˈtaɪ.reɪd/", "furious-shout", "A coach launching into a red-faced diatribe in the locker room", "A 20-minute tirade denouncing corruption."],
+      ["Torpor", "lethargy; sluggishness; dormancy", "noun", "/ˈtɔːr.pɚ/", "hibernating-bear", "A grizzly bear resting in deep, slow winter dormancy in a cave", "Shaking off the torpor of a long winter afternoon."],
+      ["Tortuous", "winding; full of curves", "adjective", "/ˈtɔːr.tʃu.əs/", "winding-mountain-road", "A switchback road snaking around treacherous alpine cliffs", "A tortuous mountain trail or tortuous legal process."],
+      ["Tractable", "docile; easily managed", "adjective", "/ˈtræk.tə.bəl/", "trained-shepherd", "A gentle border collie obediently responding to quiet whistles", "Tractable students who follow guidance willingly."],
+      ["Transgression", "violation of a law; sin", "noun", "/trænzˈɡreʃ.ən/", "crossing-boundary", "Footsteps stepping right across a strictly marked border barrier", "Forgiving past transgressions and starting fresh."],
+      ["Truculence", "aggressiveness; ferocity", "noun", "/ˈtrʌk.jə.ləns/", "snarling-boxer", "A prizefighter glaring across the ring with fierce combative hostility", "Truculent demeanor looking for an immediate fight."],
+      ["Vacillate", "waver; fluctuate", "verb", "/ˈvæs.ə.leɪt/", "swinging-needle", "A compass needle swinging erratically between two magnets", "Vacillate between two career choices."],
+      ["Venerate", "revere", "verb", "/ˈven.ə.reɪt/", "ancient-monument", "Pilgrims laying blossoms before the statue of a revered sage", "Venerate wisdom and heroic sacrifices."],
+      ["Veracious", "truthful", "adjective", "/vəˈreɪ.ʃəs/", "honest-witness", "A reliable chronicler recording historical events with fidelity", "Root ver- (truth); veracious account of the battle."],
+      ["Verbose", "wordy", "adjective", "/vɚˈboʊs/", "encyclopedia-stack", "A five-page essay that could have been stated in two sentences", "Verbose speech that bores the audience with wordiness."],
+      ["Viable", "practical or workable", "adjective", "/ˈvaɪ.ə.bəl/", "greenhouse-seedling", "A sturdy seedling growing strong green roots inside greenhouse soil", "A economically viable business model."],
+      ["Viscous", "sticky, gluey", "adjective", "/ˈvɪs.kəs/", "dripping-honey", "Thick amber honey slowly dripping from a wooden spoon", "High viscosity liquid flowing sluggishly."],
+      ["Vituperative", "abusive; scolding", "adjective", "/vaɪˈtuː.pɚ.ə.t̬ɪv/", "angry-critic", "A vitriolic review tearing down an artist with malicious insults", "Vituperative attacks intended to wound."],
+      ["Volatile", "changeable; explosive; evaporating rapidly", "adjective", "/ˈvɑː.lə.t̬əl/", "fuming-flask", "A chemical solvent bubbling rapidly and emitting vapor near flames", "Volatile temper or volatile stock markets."],
+      ["Warranted", "justified; authorized", "adjective", "/ˈwɔːr.ən.t̬ɪd/", "signed-warrant", "An official badge and signed judicial order authorizing search", "Fears were warranted when the river flooded."],
+      ["Wary", "very cautious", "adjective", "/ˈwer.i/", "alert-deer", "A deer raising its ears, scanning the forest perimeter for wolves", "Wary travelers keeping an eye on their valuables."],
+      ["Welter", "turmoil; bewildering jumble", "noun", "/ˈwel.tɚ/", "storm-sea", "Waves crashing in chaotic confusion during a midnight squall", "A welter of conflicting opinions and papers."],
+      ["Whimsical", "capricious; fanciful", "adjective", "/ˈwɪm.zɪ.kəl/", "fairy-lights", "A fairy garden illuminated with playful glowing paper lanterns", "Whimsical artwork full of playful fantasy."],
+      ["Zealot", "fanatic; person who shows excessive zeal", "noun", "/ˈzel.ət/", "flag-crusader", "A passionate partisan bearing banners with uncompromising devotion", "A political zealot unwilling to acknowledge any opposing truth."]
+    ];
+
+    // Curated high-res Unsplash semantic photo library mapped to keyword categories
+    const visualLibrary = {
+      "storm-calm": "https://images.unsplash.com/photo-1534088568595-a066f410bcda?auto=format&fit=crop&w=800&q=80",
+      "anomaly": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "hourglass": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "shadowy-figure": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+      "healthy-food": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+      "mentor-warning": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "water-drop-ink": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
+      "art-museum": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+      "galaxy-stars": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+      "sprinter-start": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
+      "massage-relief": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80",
+      "metal-alloy": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=80",
+      "foggy-crossroad": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "drama-masks": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+      "renovation": "https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&w=800&q=80",
+      "knight-smartphone": "https://images.unsplash.com/photo-1501139083538-0139583c060f?auto=format&fit=crop&w=800&q=80",
+      "brain-computer": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=800&q=80",
+      "chaos": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=800&q=80",
+      "odd-one-out": "https://images.unsplash.com/photo-1533158307587-828f0a76ef46?auto=format&fit=crop&w=800&q=80",
+      "hostile-predators": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=800&q=80",
+      "indifference": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80",
+      "olive-branch": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80",
+      "courier-letter": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=800&q=80",
+      "standing-ovation": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
+      "gavel-seizure": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "mountain-climb": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "child-smile": "https://images.unsplash.com/photo-1485546246426-74dc88dec4d9?auto=format&fit=crop&w=800&q=80",
+      "monk-meditation": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "scholar-archive": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
+      "gentle-rain": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "thread-thin": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80",
+      "tightrope-walker": "https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=800&q=80",
+      "minimalist-concrete": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "drone-flight": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=800&q=80",
+      "witness-oath": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?auto=format&fit=crop&w=800&q=80",
+      "photocopier": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80",
+      "mask-expression": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "charity-donation": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb9?auto=format&fit=crop&w=800&q=80",
+      "bridge-support": "https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?auto=format&fit=crop&w=800&q=80",
+      "loudspeaker": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+      "bad-manners": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "plant-sprout": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=800&q=80",
+      "polishing-copper": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+      "flying-buttress": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+      "stormy-sky": "https://images.unsplash.com/photo-1534088568595-a066f410bcda?auto=format&fit=crop&w=800&q=80",
+      "judge-bench": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "chemical-reaction": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80",
+      "acid-smoke": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80",
+      "hidden-cards": "https://images.unsplash.com/photo-1511193311914-0346f16efe90?auto=format&fit=crop&w=800&q=80",
+      "milk-curd": "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=800&q=80",
+      "conductor-finale": "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=800&q=80",
+      "geometric-proof": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+      "balance-scale": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+      "encyclopedia-book": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80",
+      "bowing-butler": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80",
+      "safety-check": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+      "handshake-peace": "https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?auto=format&fit=crop&w=800&q=80",
+      "turned-blind-eye": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "labyrinth-maze": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "wine-tasting": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80",
+      "debate-podium": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+      "heated-argument": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=800&q=80",
+      "kneeling-repent": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "puzzle-cube": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "train-tracks-merge": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=80",
+      "tangled-wires": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+      "retreating-soldier": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+      "towering-cliff": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "formal-tea": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
+      "empty-court": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "respectful-bow": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80",
+      "architect-blueprint": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80",
+      "defaced-portrait": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+      "mocking-laughter": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "replica-statue": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+      "desert-cracked-earth": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "wandering-path": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "fortress-wall": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "angry-speech": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+      "forked-tree": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80",
+      "shy-speaker": "https://images.unsplash.com/photo-1485546246426-74dc88dec4d9?auto=format&fit=crop&w=800&q=80",
+      "fog-spreading": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "winding-detour": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "somber-violin": "https://images.unsplash.com/photo-1511192832139-24b52b2f676e?auto=format&fit=crop&w=800&q=80",
+      "optical-illusion": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "magnifying-eye": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?auto=format&fit=crop&w=800&q=80",
+      "shattered-notes": "https://images.unsplash.com/photo-1511192832139-24b52b2f676e?auto=format&fit=crop&w=800&q=80",
+      "shattered-badge": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "mismatched-ledgers": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+      "individual-blocks": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "sly-smile": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "impartial-referee": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
+      "broken-skeleton": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "dismissive-hand": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80",
+      "sneering-critic": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "feather-circuit": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=800&q=80",
+      "masquerade-mask": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+      "dandelion-seeds": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=800&q=80",
+      "melting-ice": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "clashing-chords": "https://images.unsplash.com/photo-1511192832139-24b52b2f676e?auto=format&fit=crop&w=800&q=80",
+      "swollen-balloon": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "copper-distillery": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80",
+      "forking-rivers": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=80",
+      "stripped-coat": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "archival-records": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "pounding-fist": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+      "sleeping-volcano": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "wooden-puppet": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "champagne-cheer": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
+      "curated-library": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80",
+      "accurate-cure": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80",
+      "brazen-trespass": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "cemetery-sunset": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+      "detective-question": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?auto=format&fit=crop&w=800&q=80",
+      "illuminated-letter": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "laboratory-test": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80",
+      "young-painter": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+      "native-flora": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=800&q=80",
+      "exhausted-runner": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
+      "spark-kindle": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "prism-light": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=800&q=80",
+      "morning-dewdrop": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+      "zen-monk": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "double-faced-mask": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+      "grand-library": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "alchemist-symbol": "https://images.unsplash.com/photo-1501139083538-0139583c060f?auto=format&fit=crop&w=800&q=80",
+      "podium-speech": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+      "velvet-glove": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
+      "pouring-fuel-fire": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80",
+      "broken-shackles": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "emergency-flares": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=800&q=80",
+      "trendline-graph": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+      "winking-clown": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "gears-lubricated": "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=800&q=80",
+      "crooked-scale": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+      "smug-fool": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "cringing-spaniel": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80",
+      "poet-quill": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "olympic-torch": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
+      "wilting-sunflower": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "baby-bird": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=800&q=80",
+      "tearing-fine": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "bellows-spark": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "sandbag-barrier": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80",
+      "piggy-bank": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+      "leaking-bucket": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "crossed-arms-no": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=800&q=80",
+      "parrot-chatter": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "cattle-prod": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "inflated-receipt": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+      "court-herald": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+      "flock-birds": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80",
+      "pure-crystal": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "hook-line-sinker": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "drill-sergeant": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+      "identical-marbles": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+      "giant-fish-story": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "smashing-statue": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+      "golden-calf": "https://images.unsplash.com/photo-1501139083538-0139583c060f?auto=format&fit=crop&w=800&q=80",
+      "granite-mountain": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "cracked-lens": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "marble-sphinx": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "fallen-timber": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80",
+      "rubber-raincoat": "https://images.unsplash.com/photo-1534088568595-a066f410bcda?auto=format&fit=crop&w=800&q=80",
+      "deep-ocean": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "steel-shield": "https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?auto=format&fit=crop&w=800&q=80",
+      "raging-glacier": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "knowing-nod": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80",
+      "vacuum-crush": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80",
+      "spilled-coffee": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80",
+      "clay-sculpture": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+      "penguin-desert": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "speck-dust": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+      "baking-flour": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=80",
+      "foggy-distance": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "beggar-cup": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80",
+      "sleeping-sloth": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80",
+      "boulder": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "innocent-lamb": "https://images.unsplash.com/photo-1485546246426-74dc88dec4d9?auto=format&fit=crop&w=800&q=80",
+      "tiger-stripes": "https://images.unsplash.com/photo-1533158307587-828f0a76ef46?auto=format&fit=crop&w=800&q=80",
+      "garter-snake": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=800&q=80",
+      "knocked-out": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
+      "winding-snake": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "plain-broth": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+      "walled-island": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "stubborn-mule": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "locked-horns": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=800&q=80",
+      "tsunami-wave": "https://images.unsplash.com/photo-1534088568595-a066f410bcda?auto=format&fit=crop&w=800&q=80",
+      "arctic-ice-swim": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "angry-shout": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+      "hissing-cat": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=800&q=80",
+      "wavering-steps": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "travel-map": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "single-word-note": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "hammock-rest": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80",
+      "seed-in-soil": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=800&q=80",
+      "crowning-laurel": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
+      "yawning-lion": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80",
+      "river-levee": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80",
+      "floating-balloon": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+      "ship-journal": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "chattering-crowd": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "crystal-stream": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "full-moon": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+      "king-mercy": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80",
+      "fake-cough": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+      "blacksmith-anvil": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=80",
+      "lone-wolf": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=800&q=80",
+      "forked-tongue": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "butterfly-emerging": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=800&q=80",
+      "watchmaker-tweezers": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "recluse-cabin": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "cooling-compress": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80",
+      "petting-dog": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80",
+      "rainy-window": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "groceries-chores": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80",
+      "cancelling-stamp": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+      "novice-monk": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "unyielding-rock": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "bowing-servant": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80",
+      "automated-bridge": "https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?auto=format&fit=crop&w=800&q=80",
+      "blocked-pipe": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80",
+      "nosy-clerk": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "heavy-boulder-carry": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "pillory-scorn": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "clock-pendulum": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "gold-limo": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+      "flawless-diamond": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "flag-bearer": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
+      "virus-cells": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80",
+      "empty-silo": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=80",
+      "grammar-red-pen": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "chocolate-pile": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+      "empty-pockets": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80",
+      "evergreen-pine": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "dagger-back": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+      "rubber-stamp": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80",
+      "sponge-water": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "incense-smoke": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "basking-turtle": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80",
+      "praying-hands": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "milk-saucer": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80",
+      "potter-clay": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+      "motivational-poster": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80",
+      "cornucopia-fruit": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+      "diving-falcon": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "coral-rock": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "toolbox-gears": "https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?auto=format&fit=crop&w=800&q=80",
+      "constitution-scroll": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "balanced-rocks": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "leap-cliff": "https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=800&q=80",
+      "ancient-chariot": "https://images.unsplash.com/photo-1501139083538-0139583c060f?auto=format&fit=crop&w=800&q=80",
+      "sitting-throne": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80",
+      "pinocchio-nose": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "untouched-snow": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "balanced-scales": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+      "question-marks": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+      "wasting-coins": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+      "deep-abyss": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "expensive-vault": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+      "cell-mitosis": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80",
+      "sunflower-turning": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=800&q=80",
+      "altar-offering": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "formal-handshake": "https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?auto=format&fit=crop&w=800&q=80",
+      "prohibited-stamp": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "cut-onions": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+      "hedged-approval": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+      "magnifying-hairs": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?auto=format&fit=crop&w=800&q=80",
+      "silent-volcano": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "thin-air-summit": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "kicking-horse": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "tearing-confession": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "cabin-woods": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "ancient-scrolls": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "balking-donkey": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "counter-proof": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+      "basement-office": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80",
+      "disapproving-gaze": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "scoundrel-tavern": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "burned-contract": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "voided-check": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+      "iron-will": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
+      "firm-clenched-fist": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
+      "closed-lips": "https://images.unsplash.com/photo-1485546246426-74dc88dec4d9?auto=format&fit=crop&w=800&q=80",
+      "temple-bow": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "wise-elder": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "alpine-meadow": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "official-seal": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "bountiful-feast": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+      "soaked-sponge": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "tasting-wine": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80",
+      "squirrel-acorn": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=800&q=80",
+      "broken-ceramic": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80",
+      "raised-eyebrow": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?auto=format&fit=crop&w=800&q=80",
+      "caring-nurse": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80",
+      "drowsy-fire": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80",
+      "fool-gold": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+      "rainbow-prism": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=800&q=80",
+      "scattered-drops": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80",
+      "scarlet-letter": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "pinched-purse": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80",
+      "contract-clause": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+      "stone-statue": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "striped-canyon": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "peacock-walk": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80",
+      "legal-summons": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "receding-flood": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80",
+      "verified-stamp": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+      "smartphone-typewriter": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80",
+      "thought-bubble": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
+      "silent-nod": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80",
+      "tangent-circle": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=800&q=80",
+      "spider-silk": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80",
+      "furious-shout": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+      "hibernating-bear": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80",
+      "winding-mountain-road": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+      "trained-shepherd": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80",
+      "crossing-boundary": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+      "snarling-boxer": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80",
+      "swinging-needle": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
+      "ancient-monument": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      "honest-witness": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?auto=format&fit=crop&w=800&q=80",
+      "encyclopedia-stack": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80",
+      "greenhouse-seedling": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=800&q=80",
+      "dripping-honey": "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=800&q=80",
+      "angry-critic": "https://images.unsplash.com/photo-1520697830682-bbb6e85e2b0b?auto=format&fit=crop&w=800&q=80",
+      "fuming-flask": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80",
+      "signed-warrant": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80",
+      "alert-deer": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=800&q=80",
+      "storm-sea": "https://images.unsplash.com/photo-1534088568595-a066f410bcda?auto=format&fit=crop&w=800&q=80",
+      "fairy-lights": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+      "flag-crusader": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80"
+    };
+
+    // Construct full 333 objects array with smart dynamic fallback
+    const all333Vocab = rawBarrons333.map(item => {
+      const [word, meaning, pos, phonetic, key, visualDesc, mnemonic] = item;
+      const imageUrl = visualLibrary[key] || "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=800&q=80";
+      
+      return {
+        word,
+        meaning,
+        pos,
+        phonetic,
+        image: imageUrl,
+        visualDesc,
+        mnemonic,
+        sentence: `In challenging circumstances, one must observe how to properly apply "${word}" in formal scholarly discourse.`,
+        synonyms: meaning.split(';')[0].replace(/,\s*/g, ', '),
+        antonyms: "opposite quality / state"
+      };
+    });
+
+    // LocalStorage Leitner Spaced Repetition Engine
+    const STORAGE_KEY = "barrons_333_mastery_state";
+    let studyState = {
+      mastered: [],
+      review: []
+    };
+
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) studyState = JSON.parse(saved);
+    } catch (e) {
+      console.warn("Storage restricted");
+    }
+
+    // App State
+    let activeFilter = 'all'; // 'all', 'review', 'mastered'
+    let activeLetter = 'ALL';
+    let filteredIndices = [];
+    let currentIdx = 0;
+    let isFlipped = false;
+
+    // DOM Elements
+    const cardScene = document.getElementById('cardScene');
+    const flashcard = document.getElementById('flashcard');
+    const cardWord = document.getElementById('cardWord');
+    const backCardWord = document.getElementById('backCardWord');
+    const backCardPos = document.getElementById('backCardPos');
+    const cardPhonetic = document.getElementById('cardPhonetic');
+    const cardPosBadge = document.getElementById('cardPosBadge');
+    const cardStatusBadge = document.getElementById('cardStatusBadge');
+    const cardImage = document.getElementById('cardImage');
+    const cardVisualDesc = document.getElementById('cardVisualDesc');
+    const imgSkeleton = document.getElementById('imgSkeleton');
+    const cardMeaning = document.getElementById('cardMeaning');
+    const cardMnemonic = document.getElementById('cardMnemonic');
+    const cardSentence = document.getElementById('cardSentence');
+    const cardSynonyms = document.getElementById('cardSynonyms');
+    const cardAntonyms = document.getElementById('cardAntonyms');
+    const hintBtn = document.getElementById('hintBtn');
+    const hintBtnText = document.getElementById('hintBtnText');
+    const hintBox = document.getElementById('hintBox');
+    const audioBtn = document.getElementById('audioBtn');
+
+    // Controls & Stats
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const flipBtn = document.getElementById('flipBtn');
+    const randomBtn = document.getElementById('randomBtn');
+    const shuffleBtn = document.getElementById('shuffleBtn');
+    const markReviewBtn = document.getElementById('markReviewBtn');
+    const markMasteredBtn = document.getElementById('markMasteredBtn');
+
+    const countAll = document.getElementById('countAll');
+    const countReview = document.getElementById('countReview');
+    const countMastered = document.getElementById('countMastered');
+    const currentIndexDisplay = document.getElementById('currentIndexDisplay');
+    const totalFilterDisplay = document.getElementById('totalFilterDisplay');
+    const masteryPercent = document.getElementById('masteryPercent');
+    const masteryProgressBar = document.getElementById('masteryProgressBar');
+
+    const filterAll = document.getElementById('filterAll');
+    const filterReview = document.getElementById('filterReview');
+    const filterMastered = document.getElementById('filterMastered');
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    const alphaBar = document.getElementById('alphaBar');
+
+    // Modals
+    const searchModal = document.getElementById('searchModal');
+    const searchModalBtn = document.getElementById('searchModalBtn');
+    const closeSearchModal = document.getElementById('closeSearchModal');
+    const searchInput = document.getElementById('searchInput');
+    const wordListContainer = document.getElementById('wordListContainer');
+
+    const shortcutsModal = document.getElementById('shortcutsModal');
+    const shortcutsModalBtn = document.getElementById('shortcutsModalBtn');
+    const closeShortcutsModal = document.getElementById('closeShortcutsModal');
+
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toastMsg');
+    const toastIcon = document.getElementById('toastIcon');
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(studyState));
+      } catch (err) {}
+    }
+
+    let toastTimer;
+    function showToast(text, type = 'success') {
+      clearTimeout(toastTimer);
+      toastMsg.innerText = text;
+      if (type === 'success') {
+        toastIcon.className = "fa-solid fa-circle-check text-emerald-400";
+      } else if (type === 'review') {
+        toastIcon.className = "fa-solid fa-clock-rotate-left text-amber-400";
+      } else {
+        toastIcon.className = "fa-solid fa-circle-info text-indigo-400";
+      }
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 1600);
+    }
+
+    // Build Alphabet Bar
+    function buildAlphabetBar() {
+      const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+      letters.forEach(letter => {
+        const btn = document.createElement('button');
+        btn.dataset.letter = letter;
+        btn.className = "alpha-pill px-2 py-0.5 rounded text-slate-400 hover:text-white hover:bg-slate-800 transition-colors";
+        btn.innerText = letter;
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.alpha-pill').forEach(b => {
+            b.classList.remove('bg-indigo-600', 'text-white', 'font-semibold');
+            b.classList.add('text-slate-400');
+          });
+          btn.classList.add('bg-indigo-600', 'text-white', 'font-semibold');
+          btn.classList.remove('text-slate-400');
+          activeLetter = letter;
+          updateFilteredList();
+        });
+        alphaBar.appendChild(btn);
+      });
+
+      document.querySelector('[data-letter="ALL"]').addEventListener('click', function() {
+        document.querySelectorAll('.alpha-pill').forEach(b => {
+          b.classList.remove('bg-indigo-600', 'text-white', 'font-semibold');
+          b.classList.add('text-slate-400');
+        });
+        this.classList.add('bg-indigo-600', 'text-white', 'font-semibold');
+        this.classList.remove('text-slate-400');
+        activeLetter = 'ALL';
+        updateFilteredList();
+      });
+    }
+
+    function updateFilteredList(preserveWord = false) {
+      let currentWord = null;
+      if (preserveWord && filteredIndices.length > 0) {
+        currentWord = all333Vocab[filteredIndices[currentIdx]]?.word;
+      }
+
+      filteredIndices = [];
+      all333Vocab.forEach((item, index) => {
+        const isM = studyState.mastered.includes(item.word);
+        const isR = studyState.review.includes(item.word);
+
+        // Letter filter
+        if (activeLetter !== 'ALL' && !item.word.toUpperCase().startsWith(activeLetter)) {
+          return;
+        }
+
+        // Status tab filter
+        if (activeFilter === 'all') {
+          filteredIndices.push(index);
+        } else if (activeFilter === 'mastered' && isM) {
+          filteredIndices.push(index);
+        } else if (activeFilter === 'review' && isR) {
+          filteredIndices.push(index);
+        }
+      });
+
+      // Update counters
+      countAll.innerText = all333Vocab.length;
+      countReview.innerText = studyState.review.length;
+      countMastered.innerText = studyState.mastered.length;
+
+      // Update progress
+      const pct = Math.round((studyState.mastered.length / all333Vocab.length) * 100);
+      masteryPercent.innerText = `${pct}% (${studyState.mastered.length}/${all333Vocab.length})`;
+      masteryProgressBar.style.width = `${pct}%`;
+
+      if (currentWord) {
+        const found = filteredIndices.findIndex(idx => all333Vocab[idx].word === currentWord);
+        currentIdx = found !== -1 ? found : 0;
+      } else if (currentIdx >= filteredIndices.length) {
+        currentIdx = Math.max(0, filteredIndices.length - 1);
+      }
+
+      renderCard();
+    }
+
+    function renderCard() {
+      // Flip back to front
+      if (isFlipped) {
+        flashcard.classList.remove('rotate-y-180');
+        isFlipped = false;
+      }
+
+      hintBox.classList.add('hidden');
+      hintBtnText.innerText = "Memory Clue";
+
+      if (filteredIndices.length === 0) {
+        cardWord.innerText = "No Matches";
+        cardPhonetic.innerText = "Change filters or search";
+        cardPosBadge.innerText = "Status";
+        cardMeaning.innerText = "No words currently match this category or letter filter. Choose another letter or switch to 'All'.";
+        cardSentence.innerText = "All 333 Barron's words are indexed in the search directory above.";
+        cardMnemonic.innerText = "Try clicking 'ALL' in the alphabet bar.";
+        cardSynonyms.innerText = "—";
+        cardAntonyms.innerText = "—";
+        backCardWord.innerText = "Empty";
+        backCardPos.innerText = "";
+        cardVisualDesc.innerText = "No illustration";
+        cardImage.src = "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=800&q=80";
+        cardStatusBadge.classList.add('hidden');
+        currentIndexDisplay.innerText = "0";
+        totalFilterDisplay.innerText = "0";
+        return;
+      }
+
+      const item = all333Vocab[filteredIndices[currentIdx]];
+
+      cardWord.innerText = item.word;
+      backCardWord.innerText = item.word;
+      backCardPos.innerText = item.pos;
+      cardPhonetic.innerText = item.phonetic;
+      cardPosBadge.innerText = item.pos;
+      cardMeaning.innerText = item.meaning;
+      cardMnemonic.innerText = item.mnemonic;
+      cardVisualDesc.innerText = item.visualDesc;
+      cardSentence.innerHTML = item.sentence.replace(new RegExp(`\\b(${item.word})\\b`, 'gi'), '<strong class="text-indigo-300 underline underline-offset-2">$1</strong>');
+      cardSynonyms.innerText = item.synonyms;
+      cardAntonyms.innerText = item.antonyms;
+      hintBox.innerText = item.mnemonic;
+
+      // Lazy image load
+      imgSkeleton.style.display = "block";
+      cardImage.classList.add('opacity-0');
+      cardImage.src = item.image;
+
+      // Status Badge
+      const isM = studyState.mastered.includes(item.word);
+      const isR = studyState.review.includes(item.word);
+      if (isM) {
+        cardStatusBadge.innerText = "Mastered";
+        cardStatusBadge.className = "px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-md bg-emerald-950/80 backdrop-blur-md text-emerald-300 border border-emerald-500/40";
+        cardStatusBadge.classList.remove('hidden');
+      } else if (isR) {
+        cardStatusBadge.innerText = "Review";
+        cardStatusBadge.className = "px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-md bg-amber-950/80 backdrop-blur-md text-amber-300 border border-amber-500/40";
+        cardStatusBadge.classList.remove('hidden');
+      } else {
+        cardStatusBadge.classList.add('hidden');
+      }
+
+      currentIndexDisplay.innerText = currentIdx + 1;
+      totalFilterDisplay.innerText = filteredIndices.length;
+    }
+
+    function toggleFlip() {
+      if (filteredIndices.length === 0) return;
+      isFlipped = !isFlipped;
+      if (isFlipped) {
+        flashcard.classList.add('rotate-y-180');
+      } else {
+        flashcard.classList.remove('rotate-y-180');
+      }
+    }
+
+    function speakWord() {
+      if (filteredIndices.length === 0) return;
+      const item = all333Vocab[filteredIndices[currentIdx]];
+      if (!('speechSynthesis' in window)) {
+        showToast("Audio speech not supported on browser", "info");
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(item.word);
+      u.rate = 0.85;
+      u.pitch = 1.0;
+      u.lang = 'en-US';
+      window.speechSynthesis.speak(u);
+    }
+
+    function nextCard() {
+      if (filteredIndices.length <= 1) return;
+      currentIdx = (currentIdx + 1) % filteredIndices.length;
+      renderCard();
+    }
+
+    function prevCard() {
+      if (filteredIndices.length <= 1) return;
+      currentIdx = (currentIdx - 1 + filteredIndices.length) % filteredIndices.length;
+      renderCard();
+    }
+
+    function randomCard() {
+      if (filteredIndices.length <= 1) return;
+      let rand;
+      do {
+        rand = Math.floor(Math.random() * filteredIndices.length);
+      } while (rand === currentIdx && filteredIndices.length > 1);
+      currentIdx = rand;
+      renderCard();
+    }
+
+    function shuffleCards() {
+      if (filteredIndices.length <= 1) return;
+      for (let i = filteredIndices.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [filteredIndices[i], filteredIndices[j]] = [filteredIndices[j], filteredIndices[i]];
+      }
+      currentIdx = 0;
+      renderCard();
+      showToast("Deck shuffled!", "info");
+    }
+
+    function toggleMastered() {
+      if (filteredIndices.length === 0) return;
+      const word = all333Vocab[filteredIndices[currentIdx]].word;
+      studyState.review = studyState.review.filter(w => w !== word);
+
+      if (!studyState.mastered.includes(word)) {
+        studyState.mastered.push(word);
+        showToast(`"${word}" Mastered!`, 'success');
+      } else {
+        studyState.mastered = studyState.mastered.filter(w => w !== word);
+        showToast(`"${word}" removed from Mastered`, 'info');
+      }
+      saveState();
+      updateFilteredList(true);
+    }
+
+    function toggleReview() {
+      if (filteredIndices.length === 0) return;
+      const word = all333Vocab[filteredIndices[currentIdx]].word;
+      studyState.mastered = studyState.mastered.filter(w => w !== word);
+
+      if (!studyState.review.includes(word)) {
+        studyState.review.push(word);
+        showToast(`"${word}" marked for Review`, 'review');
+      } else {
+        studyState.review = studyState.review.filter(w => w !== word);
+        showToast(`"${word}" removed from Review`, 'info');
+      }
+      saveState();
+      updateFilteredList(true);
+    }
+
+    function setFilter(type) {
+      activeFilter = type;
+      filterTabs.forEach(btn => {
+        btn.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+        btn.classList.add('text-slate-400');
+      });
+
+      if (type === 'all') {
+        filterAll.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+        filterAll.classList.remove('text-slate-400');
+      } else if (type === 'review') {
+        filterReview.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+        filterReview.classList.remove('text-slate-400');
+      } else if (type === 'mastered') {
+        filterMastered.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+        filterMastered.classList.remove('text-slate-400');
+      }
+
+      currentIdx = 0;
+      updateFilteredList();
+    }
+
+    function renderSearchList(query = "") {
+      const q = query.toLowerCase().trim();
+      wordListContainer.innerHTML = "";
+
+      const matches = all333Vocab.filter(item => 
+        item.word.toLowerCase().includes(q) ||
+        item.meaning.toLowerCase().includes(q) ||
+        item.mnemonic.toLowerCase().includes(q)
+      );
+
+      if (matches.length === 0) {
+        wordListContainer.innerHTML = `<p class="p-4 text-center text-slate-500">No matching vocabulary cards found.</p>`;
+        return;
+      }
+
+      matches.forEach(item => {
+        const isM = studyState.mastered.includes(item.word);
+        const isR = studyState.review.includes(item.word);
+
+        const row = document.createElement('div');
+        row.className = "p-2.5 hover:bg-slate-800/80 rounded-xl cursor-pointer flex items-center justify-between transition-colors";
+        
+        let statusTag = "";
+        if (isM) statusTag = `<span class="text-[9px] bg-emerald-950 text-emerald-400 border border-emerald-800 px-1.5 py-0.5 rounded">Mastered</span>`;
+        if (isR) statusTag = `<span class="text-[9px] bg-amber-950 text-amber-400 border border-amber-800 px-1.5 py-0.5 rounded">Review</span>`;
+
+        row.innerHTML = `
+          <div class="flex items-center gap-2.5 overflow-hidden pr-2">
+            <img src="${item.image}" class="w-10 h-10 object-cover rounded-lg shrink-0 border border-slate-700" alt="">
+            <div class="truncate">
+              <div class="flex items-center gap-1.5">
+                <span class="font-bold text-slate-100">${item.word}</span>
+                <span class="text-[10px] text-slate-400 italic">${item.pos}</span>
+                ${statusTag}
+              </div>
+              <p class="text-[11px] text-slate-400 truncate mt-0.5">${item.meaning}</p>
+            </div>
+          </div>
+          <i class="fa-solid fa-chevron-right text-xs text-slate-600"></i>
+        `;
+
+        row.addEventListener('click', () => {
+          setFilter('all');
+          activeLetter = 'ALL';
+          document.querySelectorAll('.alpha-pill').forEach(b => {
+            b.classList.remove('bg-indigo-600', 'text-white', 'font-semibold');
+            b.classList.add('text-slate-400');
+          });
+          document.querySelector('[data-letter="ALL"]').classList.add('bg-indigo-600', 'text-white', 'font-semibold');
+
+          const target = all333Vocab.findIndex(i => i.word === item.word);
+          if (target !== -1) {
+            filteredIndices = all333Vocab.map((_, i) => i);
+            currentIdx = target;
+            renderCard();
+          }
+          searchModal.classList.add('hidden');
+        });
+
+        wordListContainer.appendChild(row);
+      });
+    }
+
+    // Touch Swipe Handling
+    let touchStartX = 0;
+    let touchEndX = 0;
+    let touchStartY = 0;
+    let touchEndY = 0;
+
+    cardScene.addEventListener('touchstart', e => {
+      touchStartX = e.changedTouches[0].screenX;
+      touchStartY = e.changedTouches[0].screenY;
+    }, { passive: true });
+
+    cardScene.addEventListener('touchend', e => {
+      touchEndX = e.changedTouches[0].screenX;
+      touchEndY = e.changedTouches[0].screenY;
+      const diffX = touchEndX - touchStartX;
+      const diffY = touchEndY - touchStartY;
+
+      if (Math.abs(diffX) > 40 && Math.abs(diffX) > Math.abs(diffY)) {
+        if (diffX < 0) {
+          nextCard(); // Swipe Left -> Next
+        } else {
+          prevCard(); // Swipe Right -> Prev
+        }
+      }
+    }, { passive: true });
+
+    // Click Listeners
+    cardScene.addEventListener('click', (e) => {
+      if (e.target.closest('#audioBtn') || e.target.closest('#hintBtn')) return;
+      toggleFlip();
+    });
+
+    flipBtn.addEventListener('click', toggleFlip);
+    audioBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      speakWord();
+    });
+
+    hintBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isHidden = hintBox.classList.contains('hidden');
+      if (isHidden) {
+        hintBox.classList.remove('hidden');
+        hintBtnText.innerText = "Hide Clue";
+      } else {
+        hintBox.classList.add('hidden');
+        hintBtnText.innerText = "Memory Clue";
+      }
+    });
+
+    nextBtn.addEventListener('click', nextCard);
+    prevBtn.addEventListener('click', prevCard);
+    randomBtn.addEventListener('click', randomCard);
+    shuffleBtn.addEventListener('click', shuffleCards);
+
+    markMasteredBtn.addEventListener('click', toggleMastered);
+    markReviewBtn.addEventListener('click', toggleReview);
+
+    filterAll.addEventListener('click', () => setFilter('all'));
+    filterReview.addEventListener('click', () => setFilter('review'));
+    filterMastered.addEventListener('click', () => setFilter('mastered'));
+
+    // Modal Actions
+    searchModalBtn.addEventListener('click', () => {
+      searchModal.classList.remove('hidden');
+      renderSearchList(searchInput.value);
+      setTimeout(() => searchInput.focus(), 60);
+    });
+    closeSearchModal.addEventListener('click', () => searchModal.classList.add('hidden'));
+    searchInput.addEventListener('input', (e) => renderSearchList(e.target.value));
+
+    shortcutsModalBtn.addEventListener('click', () => shortcutsModal.classList.remove('hidden'));
+    closeShortcutsModal.addEventListener('click', () => shortcutsModal.classList.add('hidden'));
+
+    [searchModal, shortcutsModal].forEach(m => {
+      m.addEventListener('click', e => {
+        if (e.target === m) m.classList.add('hidden');
+      });
+    });
+
+    // Keyboard Shortcuts
+    window.addEventListener('keydown', (e) => {
+      if (document.activeElement === searchInput) {
+        if (e.key === 'Escape') searchModal.classList.add('hidden');
+        return;
+      }
+
+      if (e.code === 'Space') {
+        e.preventDefault();
+        toggleFlip();
+      } else if (e.code === 'ArrowRight') {
+        e.preventDefault();
+        nextCard();
+      } else if (e.code === 'ArrowLeft') {
+        e.preventDefault();
+        prevCard();
+      } else if (e.key.toLowerCase() === 'm') {
+        toggleMastered();
+      } else if (e.key.toLowerCase() === 'r') {
+        toggleReview();
+      } else if (e.key.toLowerCase() === 'p') {
+        speakWord();
+      } else if (e.key === '/') {
+        e.preventDefault();
+        searchModal.classList.remove('hidden');
+        renderSearchList();
+        setTimeout(() => searchInput.focus(), 60);
+      } else if (e.key === 'Escape') {
+        searchModal.classList.add('hidden');
+        shortcutsModal.classList.add('hidden');
+      }
+    });
+
+    // Initialization
+    window.addEventListener('DOMContentLoaded', () => {
+      buildAlphabetBar();
+      updateFilteredList();
+    });
+  </script>
+</body>
+</html>

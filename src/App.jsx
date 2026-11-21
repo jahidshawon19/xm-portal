@@ -3,6 +3,9 @@ import HomePage from './components/HomePage.jsx'
 import ExamConfig from './components/ExamConfig.jsx'
 import QuizScreen from './components/QuizScreen.jsx'
 import ResultScreen from './components/ResultScreen.jsx'
+import RepeatedQuestions from './components/RepeatedQuestions.jsx'
+import ConstitutionScreen from './components/ConstitutionScreen.jsx'
+import VocabularyScreen from './components/VocabularyScreen.jsx'
 import './App.css'
 
 export default function App() {
@@ -11,7 +14,7 @@ export default function App() {
   const [error, setError] = useState(null)
 
   const [screen, setScreen] = useState('home')
-  const [examMode, setExamMode] = useState(null) // 'mini' | 'mock' | 'full'
+  const [examMode, setExamMode] = useState(null) // 'mini' | 'mock' | 'full' | 'flashcards'
   const [selectedTopic, setSelectedTopic] = useState(null)
   const [examConfig, setExamConfig] = useState(null)
   const [quizQuestions, setQuizQuestions] = useState([])
@@ -24,11 +27,15 @@ export default function App() {
       fetch('/data/all_bcs_by_topic.json').then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() }),
       fetch('/data/501_sentence_completion.json').then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() }),
       fetch('/data/gre_sentence_completion.json').then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() }),
+      fetch('/data/mcq_data-v2.json').then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() }),
+      fetch('/data/sat_sentence_completion_mcq.json').then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() }),
     ])
-      .then(([bcs, raw501, rawGRE]) => {
+      .then(([bcs, raw501, rawGRE, rawMajortest, rawSATSC]) => {
         const topic501 = transform501(raw501)
         const topicGRE = transformGRE(rawGRE)
-        const extras = [topic501, topicGRE]
+        const topicMajortest = transformMajortest(rawMajortest)
+        const topicSATSC = transformSATSC(rawSATSC)
+        const extras = [topic501, topicGRE, topicMajortest, topicSATSC]
         const merged = {
           ...bcs,
           topics: [...bcs.topics, ...extras],
@@ -73,6 +80,48 @@ export default function App() {
     return {
       subject_key: '501-SENTENCE-COMPLETION',
       subject: '501 Sentence Completion',
+      total_questions: questions.length,
+      questions,
+      batchSizeOverrides: { mini: 5, mock: 20 },
+    }
+  }
+
+  function transformMajortest(raw) {
+    const questions = raw.tests.flatMap(test =>
+      test.questions.map(q => ({
+        exam: test.test_title,
+        exam_slug: test.test_id,
+        question_no: q.id,
+        question: q.question,
+        options: q.options,
+        correct_answer: q.correct_answer,
+        explanation: '',
+      }))
+    )
+    return {
+      subject_key: 'MAJORTEST-IBA',
+      subject: 'Majortest Sentence Completion for IBA',
+      total_questions: questions.length,
+      questions,
+      batchSizeOverrides: { mini: 5, mock: 20 },
+    }
+  }
+
+  function transformSATSC(raw) {
+    const questions = raw.tests.flatMap(test =>
+      test.questions.map(q => ({
+        exam: test.test_title,
+        exam_slug: test.test_id,
+        question_no: q.id,
+        question: q.question,
+        options: q.options,
+        correct_answer: q.correct_answer,
+        explanation: q.explanation || '',
+      }))
+    )
+    return {
+      subject_key: 'SAT-SENTENCE-COMPLETION',
+      subject: 'SAT Sentence Completion',
       total_questions: questions.length,
       questions,
       batchSizeOverrides: { mini: 5, mock: 20 },
@@ -139,13 +188,38 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
+  const handleFlashcards = () => {
+    setScreen('flashcards')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const handleRepeatedQuestions = () => {
+    setScreen('repeated')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const handleConstitution = () => {
+    setScreen('constitution')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const handleVocabulary = () => {
+    setScreen('vocabulary')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const handleWordsmart = () => {
+    setScreen('wordsmart')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
   if (loading) {
     return (
       <div className="app">
-        <AppHeader data={null} onLogoClick={() => {}} />
+        <AppHeader data={null} onLogoClick={() => {}} onFlashcards={() => {}} onRepeated={() => {}} onConstitution={() => {}} onVocabulary={() => {}} onWordsmart={() => {}} currentScreen="home" />
         <main className="app-main">
           <div className="loading-screen">
-            <div className="spinner" />
+            <div className="loader" />
             <p className="loading-text">প্রশ্নব্যাংক লোড হচ্ছে...</p>
           </div>
         </main>
@@ -156,7 +230,7 @@ export default function App() {
   if (error) {
     return (
       <div className="app">
-        <AppHeader data={null} onLogoClick={() => {}} />
+        <AppHeader data={null} onLogoClick={() => {}} onFlashcards={() => {}} onRepeated={() => {}} onConstitution={() => {}} onVocabulary={() => {}} onWordsmart={() => {}} currentScreen="home" />
         <main className="app-main">
           <div className="error-screen">
             <h2>⚠️ লোড করা যায়নি</h2>
@@ -170,8 +244,8 @@ export default function App() {
 
   return (
     <div className="app">
-      <AppHeader data={data} onLogoClick={handleRestart} />
-      <main className="app-main">
+      <AppHeader data={data} onLogoClick={handleRestart} onFlashcards={handleFlashcards} onRepeated={handleRepeatedQuestions} onConstitution={handleConstitution} onVocabulary={handleVocabulary} onWordsmart={handleWordsmart} currentScreen={screen} />
+      <main className={`app-main${(screen === 'flashcards' || screen === 'wordsmart') ? ' app-main--fullscreen' : ''}`}>
         {screen === 'home' && (
           <HomePage
             data={data}
@@ -207,9 +281,40 @@ export default function App() {
             onRetake={() => handleStartExam(examConfig)}
           />
         )}
+        {screen === 'flashcards' && <FlashcardScreen />}
+        {screen === 'wordsmart' && <WordsmartScreen />}
+        {screen === 'repeated' && (
+          <RepeatedQuestions data={data} onBack={handleRestart} />
+        )}
+        {screen === 'constitution' && (
+          <ConstitutionScreen data={data} onBack={handleRestart} />
+        )}
+        {screen === 'vocabulary' && (
+          <VocabularyScreen data={data} onBack={handleRestart} />
+        )}
       </main>
-      <AppFooter />
+      {!['flashcards', 'wordsmart', 'repeated', 'constitution', 'vocabulary'].includes(screen) && <AppFooter />}
     </div>
+  )
+}
+
+function WordsmartScreen() {
+  return (
+    <iframe
+      src="/wordsmart.html"
+      title="Word Smart Flash Card"
+      style={{ width: '100%', flex: 1, border: 'none', display: 'block', minHeight: 0 }}
+    />
+  )
+}
+
+function FlashcardScreen() {
+  return (
+    <iframe
+      src="/flashcards.html"
+      title="GRE 333 Flash Card"
+      style={{ width: '100%', flex: 1, border: 'none', display: 'block', minHeight: 0 }}
+    />
   )
 }
 
@@ -231,15 +336,47 @@ function AppFooter() {
   )
 }
 
-function AppHeader({ data, onLogoClick }) {
+function AppHeader({ data, onLogoClick, onFlashcards, onRepeated, onConstitution, onVocabulary, onWordsmart, currentScreen }) {
   return (
     <header className="app-header">
       <div className="header-content">
         <div className="logo" onClick={onLogoClick} role="button" tabIndex={0}
           onKeyDown={e => e.key === 'Enter' && onLogoClick()}>
-          <span className="logo-icon">📚</span>
-          <span className="logo-text">Exam Portal</span>
+          <img src="/avatar.png" alt="বাকের ভাই" className="logo-avatar" />
+          <span className="logo-text">বাকের ভাই</span>
         </div>
+        <nav className="header-nav">
+          <button
+            className={`header-nav-btn${currentScreen === 'vocabulary' ? ' header-nav-btn--active' : ''}`}
+            onClick={onVocabulary}
+          >
+            📖 <span className="header-nav-label">Vocabulary</span>
+          </button>
+          <button
+            className={`header-nav-btn${currentScreen === 'constitution' ? ' header-nav-btn--active' : ''}`}
+            onClick={onConstitution}
+          >
+            ⚖️ <span className="header-nav-label">সংবিধান</span>
+          </button>
+          <button
+            className={`header-nav-btn${currentScreen === 'repeated' ? ' header-nav-btn--active' : ''}`}
+            onClick={onRepeated}
+          >
+            🔁 <span className="header-nav-label">বারবার আসা প্রশ্ন</span>
+          </button>
+          <button
+            className={`header-nav-btn${currentScreen === 'flashcards' ? ' header-nav-btn--active' : ''}`}
+            onClick={onFlashcards}
+          >
+            🃏 <span className="header-nav-label">GRE 333</span>
+          </button>
+          <button
+            className={`header-nav-btn${currentScreen === 'wordsmart' ? ' header-nav-btn--active' : ''}`}
+            onClick={onWordsmart}
+          >
+            📚 <span className="header-nav-label">Wordsmart</span>
+          </button>
+        </nav>
         {data && (
           <div className="header-badges">
             <span className="header-badge">{data.total_questions.toLocaleString()} প্রশ্ন</span>

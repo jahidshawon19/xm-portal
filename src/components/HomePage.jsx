@@ -125,10 +125,12 @@ export default function HomePage({ data, examMode, onModeSelect, onTopicSelect }
   return (
     <div className="home-page">
       <div className="home-hero">
-        <h1 className="hero-title">বিসিএস পরীক্ষার প্রস্তুতি নিন</h1>
-        <p className="hero-subtitle">
-          {data.total_questions.toLocaleString()} টি প্রশ্ন · {data.total_exams} টি পরীক্ষা · {data.total_topics} টি বিষয়
-        </p>
+        <h1 className="hero-title">বিসিএস অথবা জিআরই /আইবিএ ভর্তি পরীক্ষার প্রস্তুতি নিন</h1>
+        <div className="hero-subtitle">
+          <span className="hero-stat"><span className="hero-stat-dot" />{data.total_questions.toLocaleString()} প্রশ্ন</span>
+          <span className="hero-stat"><span className="hero-stat-dot" style={{background:'#10b981'}} />{data.total_exams} পরীক্ষা</span>
+          <span className="hero-stat"><span className="hero-stat-dot" style={{background:'#f59e0b'}} />{data.total_topics} বিষয়</span>
+        </div>
       </div>
 
       {/* ── Step 1: Exam mode ── */}

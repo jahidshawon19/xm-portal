@@ -1,0 +1,5782 @@
+{
+  "deck_name": "Word Smart 1 Vocabulary Flashcards",
+  "source": "Word Smart 1 (Bangla Meaning Edition)",
+  "total_cards": 825,
+  "cards": [
+    {
+      "id": 1,
+      "word": "ABASH",
+      "bangla_meaning": "লজা দদওয়া, অপসরত দফলা",
+      "english_meaning": "to make ashamed; to embarrass",
+      "section": "1-50"
+    },
+    {
+      "id": 2,
+      "word": "ABATE",
+      "bangla_meaning": "কমারনা , পশমমত করা",
+      "english_meaning": "to subside; to reduce",
+      "section": "1-50"
+    },
+    {
+      "id": 3,
+      "word": "ABDICATE",
+      "bangla_meaning": "দাময়ত দথরক সরর দাঁডারনা, মসংহাসন ত্াগ করা",
+      "english_meaning": "to step down from a positon of power or responsibility",
+      "section": "1-50"
+    },
+    {
+      "id": 4,
+      "word": "ABERRATION",
+      "bangla_meaning": "মবপথগামমতা , সামময়ক সৃমতভংশ",
+      "english_meaning": "EN: something not typical; a deviaton from the standard",
+      "section": "1-50"
+    },
+    {
+      "id": 5,
+      "word": "ABHOR",
+      "bangla_meaning": "গভীর ঘৃণার দচারখ দদখা",
+      "english_meaning": "to hate very, very much; to detest",
+      "section": "1-50"
+    },
+    {
+      "id": 6,
+      "word": "ABJECT",
+      "bangla_meaning": "দশাচনীয় , অধম",
+      "english_meaning": "hopeless; extremely sad and servile; defeated",
+      "section": "1-50"
+    },
+    {
+      "id": 7,
+      "word": "ABNEGATE",
+      "bangla_meaning": "মনরজরক বমঞত করা, ত্াগ করা",
+      "english_meaning": "to deny oneself things; to reject; to renounce",
+      "section": "1-50"
+    },
+    {
+      "id": 8,
+      "word": "ABORTIVE",
+      "bangla_meaning": "মনষল , ব্থর , অপমরণত",
+      "english_meaning": "unsuccessful",
+      "section": "1-50"
+    },
+    {
+      "id": 9,
+      "word": "ABRIDGE",
+      "bangla_meaning": "সংমকপ করা",
+      "english_meaning": "to shorten; to condense",
+      "section": "1-50"
+    },
+    {
+      "id": 10,
+      "word": "ABSOLUTE",
+      "bangla_meaning": "চরম, পুররাপুমর, অসংখ্",
+      "english_meaning": "total; unlimited",
+      "section": "1-50"
+    },
+    {
+      "id": 11,
+      "word": "ABSOLVE",
+      "bangla_meaning": "বাধ্বাধকতা দথরক মুমক, মবচারর মনরদরাষ দঘাষণা করা",
+      "english_meaning": "to forgive or free from blame; to free from sin; to free from an obligaton",
+      "section": "1-50"
+    },
+    {
+      "id": 12,
+      "word": "ABSTINENT",
+      "bangla_meaning": "সংযমী",
+      "english_meaning": "voluntarily not doing something, especially something pleasant that is bad for you or has a bad reputaton",
+      "section": "1-50"
+    },
+    {
+      "id": 13,
+      "word": "ABSTRACT",
+      "bangla_meaning": "বসমনররপক , অমূত র, মবমূত র",
+      "english_meaning": "EN: theoretcal; impersonal",
+      "section": "1-50"
+    },
+    {
+      "id": 14,
+      "word": "ABSTRUSE",
+      "bangla_meaning": "দুরবরাধ্ , দুরর র য়",
+      "english_meaning": "EN: hard to understand",
+      "section": "1-50"
+    },
+    {
+      "id": 15,
+      "word": "ABYSMAL",
+      "bangla_meaning": "অতলসশর",
+      "english_meaning": "extremely hopeless or wretched; botomless",
+      "section": "1-50"
+    },
+    {
+      "id": 16,
+      "word": "ACCOLADE",
+      "bangla_meaning": "পশংসা , সাধুবাদ",
+      "english_meaning": "an award; an honor",
+      "section": "1-50"
+    },
+    {
+      "id": 17,
+      "word": "ACCOST",
+      "bangla_meaning": "গাঁরয় পরড মকছু বলা, খরদর ডাকা",
+      "english_meaning": "to approach and speak to someone aggressively",
+      "section": "1-50"
+    },
+    {
+      "id": 18,
+      "word": "ACERBIC",
+      "bangla_meaning": "সষ ও দসাজাসুমজ( কথা বলার ধরণ)",
+      "english_meaning": "sour; severe; like acid in temper, mood, or tone",
+      "section": "1-50"
+    },
+    {
+      "id": 19,
+      "word": "ACQUIESCE",
+      "bangla_meaning": "দমৌনভারব সমত হওয়া, মবনা আপমতরত দমরন দনওয়া",
+      "english_meaning": "to comply passively; to accept; to assent; to agree",
+      "section": "1-50"
+    },
+    {
+      "id": 20,
+      "word": "ACRID",
+      "bangla_meaning": "উগ , কটু , ঝাঁজারলা , জালাধরারনা",
+      "english_meaning": "harshly pungent; biter",
+      "section": "1-50"
+    },
+    {
+      "id": 21,
+      "word": "ACRIMONIOUS",
+      "bangla_meaning": "মতক, মবরদষপূণর, কদযর",
+      "english_meaning": "full of spite; biter; nasty",
+      "section": "1-50"
+    },
+    {
+      "id": 22,
+      "word": "ACUMEN",
+      "bangla_meaning": "সূকদৃমষ , অনদৃরমষ",
+      "english_meaning": "keenness of judgment; mental sharpness",
+      "section": "1-50"
+    },
+    {
+      "id": 23,
+      "word": "ACUTE",
+      "bangla_meaning": "তীক- ধারারলা , তীব , মবচকণ",
+      "english_meaning": "sharp; shrewd",
+      "section": "1-50"
+    },
+    {
+      "id": 24,
+      "word": "ADAMANT",
+      "bangla_meaning": "অনড , অনমনীয়",
+      "english_meaning": "stubborn; unyielding; completely infexible",
+      "section": "1-50"
+    },
+    {
+      "id": 25,
+      "word": "ADDRESS",
+      "bangla_meaning": "সরমাধন করা, বক ৃ তা দদওয়া",
+      "english_meaning": "to speak to; to direct one's atenton to",
+      "section": "1-50"
+    },
+    {
+      "id": 26,
+      "word": "ADHERENT",
+      "bangla_meaning": "অনুসরণকারী, অনুগত, মবশস",
+      "english_meaning": "follower; supporter; believer",
+      "section": "1-50"
+    },
+    {
+      "id": 27,
+      "word": "ADMONISH",
+      "bangla_meaning": "মতরসার করা, ধমক দদওয়া, সাবধান করর দদওয়া",
+      "english_meaning": "to scold gently; to warn",
+      "section": "1-50"
+    },
+    {
+      "id": 28,
+      "word": "ADROIT",
+      "bangla_meaning": "দক , ক ু শলী, মনপুণ , পটু",
+      "english_meaning": "skillful; dexterous; clever; shrewd; socially at ease",
+      "section": "1-50"
+    },
+    {
+      "id": 29,
+      "word": "ADULATION",
+      "bangla_meaning": "দতাষণ , দতাষারমাদ",
+      "english_meaning": "wild or excessive admiraton; fatery",
+      "section": "1-50"
+    },
+    {
+      "id": 30,
+      "word": "ADULTERATE",
+      "bangla_meaning": "মবশদতা নষ করা, খাদ দমশারনা, দভজাল দদওয়া, ব্মভচারী",
+      "english_meaning": "to contaminate; to make impure",
+      "section": "1-50"
+    },
+    {
+      "id": 31,
+      "word": "ADVERSE",
+      "bangla_meaning": "মবররাধী , পমতক ূ ল, অসুমবধাজনক",
+      "english_meaning": "unfavorable; antagonistc",
+      "section": "1-50"
+    },
+    {
+      "id": 32,
+      "word": "AESTHETIC",
+      "bangla_meaning": "দসৌনযররবাধ সংকান, নানমনক , মশলরমচসমত",
+      "english_meaning": "having to do with artstc beauty; artstc",
+      "section": "1-50"
+    },
+    {
+      "id": 33,
+      "word": "AFFABLE",
+      "bangla_meaning": "মমশরক , সদালাপী",
+      "english_meaning": "easy to talk to; friendly",
+      "section": "1-50"
+    },
+    {
+      "id": 34,
+      "word": "AFFECTATION",
+      "bangla_meaning": "ভান",
+      "english_meaning": "unnatural or articial behavior, usually intended to impress",
+      "section": "1-50"
+    },
+    {
+      "id": 35,
+      "word": "AFFINITY",
+      "bangla_meaning": "অনুরাগ, বংশগত মমল",
+      "english_meaning": "EN: sympathy; atracton; kinship; similarity",
+      "section": "1-50"
+    },
+    {
+      "id": 36,
+      "word": "AFFLUENT",
+      "bangla_meaning": "পাচুযরময় , সমৃমদশালী , ধনী",
+      "english_meaning": "rich; prosperous",
+      "section": "1-50"
+    },
+    {
+      "id": 37,
+      "word": "AGENDA",
+      "bangla_meaning": "সমাদ্ কাযরাবলী, সভায় আরলাচ্ মবষয়তামলকা",
+      "english_meaning": "program; the things to be done",
+      "section": "1-50"
+    },
+    {
+      "id": 38,
+      "word": "AGGREGATE",
+      "bangla_meaning": "দমাট , সমমষগত , রামশক ৃ ত, দযাগফল",
+      "english_meaning": "sum total; a collecton of separate things mixed together",
+      "section": "1-50"
+    },
+    {
+      "id": 39,
+      "word": "AGNOSTIC",
+      "bangla_meaning": "অররয়বাদ",
+      "english_meaning": "one who believes that the existence of a god can be neither proven nor disproven",
+      "section": "1-50"
+    },
+    {
+      "id": 40,
+      "word": "AGRARIAN",
+      "bangla_meaning": "ক ৃ মষসমকরয়",
+      "english_meaning": "EN: relatng to land; relatng to the management or farming of land",
+      "section": "1-50"
+    },
+    {
+      "id": 41,
+      "word": "ALACRITY",
+      "bangla_meaning": "ব্গতা,মকপতা, আগহ",
+      "english_meaning": "cheerful eagerness or readiness to respond",
+      "section": "1-50"
+    },
+    {
+      "id": 42,
+      "word": "ALLEGE",
+      "bangla_meaning": "পমাণ ছাডা কাউরক অমভযুক করা",
+      "english_meaning": "to assert without proof",
+      "section": "1-50"
+    },
+    {
+      "id": 43,
+      "word": "ALLEVIATE",
+      "bangla_meaning": "উপশম বা পশমমত বা হাস করা, সহনীয় করর দতালা",
+      "english_meaning": "to relieve, usually temporarily or incompletely; to make bearable; to lessen",
+      "section": "1-50"
+    },
+    {
+      "id": 44,
+      "word": "ALLOCATE",
+      "bangla_meaning": "বণন করা, দবঁরট দদওয়া, বরাদ করা",
+      "english_meaning": "to distribute; to assign; to allot",
+      "section": "1-50"
+    },
+    {
+      "id": 45,
+      "word": "ALLOY",
+      "bangla_meaning": "সংকর ধাতু, মমশ ধাতু, মূল্বান ধাতুর সারথ কমদামী ধাতুর মমশণ",
+      "english_meaning": "EN: a combinaton of two or more things, usually metals",
+      "section": "1-50"
+    },
+    {
+      "id": 46,
+      "word": "ALLUSION",
+      "bangla_meaning": "পররাক উরলখ বা ইমঙত",
+      "english_meaning": "EN: an indirect reference",
+      "section": "1-50"
+    },
+    {
+      "id": 47,
+      "word": "ALOOF",
+      "bangla_meaning": "দূরর তফারত, দূর , উদাসীন , মনমলরপ",
+      "english_meaning": "uninvolved; standing of; keeping one's distance",
+      "section": "1-50"
+    },
+    {
+      "id": 48,
+      "word": "ALTRUISM",
+      "bangla_meaning": "পরমহততষণা , পরাথরবাদ , পরাথরপরতা",
+      "english_meaning": "selfessness; generosity; devoton to the interests of others",
+      "section": "1-50"
+    },
+    {
+      "id": 49,
+      "word": "AMBIENCE",
+      "bangla_meaning": "পমররবষনী, দকান সারনর পমররবশ",
+      "english_meaning": "EN: atmosphere; mood; feeling",
+      "section": "1-50"
+    },
+    {
+      "id": 50,
+      "word": "AMBIGUOUS",
+      "bangla_meaning": "অসষ , দ্থররবাধক , মবভামনকর",
+      "english_meaning": "unclear in meaning; confusing; capable of being interpreted in diferent ways",
+      "section": "51-100"
+    },
+    {
+      "id": 51,
+      "word": "AMBIVALENT",
+      "bangla_meaning": "অমনশয়তাময় , দদাটানায় পরডরছ এমন, মদমুখী , দ্থরব্ঞক , দদাদুল্মান",
+      "english_meaning": "undecided; having opposed feelings simultaneously",
+      "section": "51-100"
+    },
+    {
+      "id": 52,
+      "word": "AMELIORATE",
+      "bangla_meaning": "উত্কষর সাধন করা, উনমত করা, ভারলা হওয়া",
+      "english_meaning": "to make beter or more tolerable",
+      "section": "51-100"
+    },
+    {
+      "id": 53,
+      "word": "AMENABLE",
+      "bangla_meaning": "ককমফয়ত মদরত বাধ্, অনুক ূ ল",
+      "english_meaning": "EN: obedient; willing to give in to the wishes of another; agreeable",
+      "section": "51-100"
+    },
+    {
+      "id": 54,
+      "word": "AMENITY",
+      "bangla_meaning": "আরামদায়ক টয়রলরটর উপাদান,সুবরনাবস, মরনারমতা",
+      "english_meaning": "pleasantness; atractve or comfortable feature",
+      "section": "51-100"
+    },
+    {
+      "id": 55,
+      "word": "AMIABLE",
+      "bangla_meaning": "বন ু ভাবাপন, অমাময়ক",
+      "english_meaning": "friendly; agreeable",
+      "section": "51-100"
+    },
+    {
+      "id": 56,
+      "word": "AMNESTY",
+      "bangla_meaning": "মবরশষত রাষমবররাধী অপরারধর দকরত পদমশরত সাধারণ কমা।",
+      "english_meaning": "an ofcial pardon for a group of people who have violated a law or policy",
+      "section": "51-100"
+    },
+    {
+      "id": 57,
+      "word": "AMORAL",
+      "bangla_meaning": "অতনমতক , কনমতকতার সরঙ সমক র হীন, কনমতক দচতনা বমজরত",
+      "english_meaning": "EN: lacking a sense of right and wrong; neither good nor bad, neither moral nor immoral; without moral feelings",
+      "section": "51-100"
+    },
+    {
+      "id": 58,
+      "word": "AMOROUS",
+      "bangla_meaning": "পণয়ঘমটত, কামজমনত",
+      "english_meaning": "feeling loving, especially in a sexual sense; in love; relatng to love",
+      "section": "51-100"
+    },
+    {
+      "id": 59,
+      "word": "AMORPHOUS",
+      "bangla_meaning": "মনমদরষ আকারশূন্, অমনয়তাকার",
+      "english_meaning": "shapeless; without a regular or stable shape; bloblike",
+      "section": "51-100"
+    },
+    {
+      "id": 60,
+      "word": "ANACHRONISM",
+      "bangla_meaning": "একযুরগর বস, ব্মক, ঘটনা ইত্ামদরক ভুল করর অন্ যুরগর সংরগ জমডরয় দফলা, অসামঞস্",
+      "english_meaning": "something out of place in tme or history; an incongruity",
+      "section": "51-100"
+    },
+    {
+      "id": 61,
+      "word": "ANALOGY",
+      "bangla_meaning": "সমতা , অনুরপতা , সাদৃশ্ , উপমমমত",
+      "english_meaning": "a comparison of one thing to another; similarity",
+      "section": "51-100"
+    },
+    {
+      "id": 62,
+      "word": "ANARCHY",
+      "bangla_meaning": "কনরাজ্ , অরাজকতা , মবশৃঙলা , মাংস্ন্ায়",
+      "english_meaning": "absence of government or control; lawlessness; disorder",
+      "section": "51-100"
+    },
+    {
+      "id": 63,
+      "word": "ANECDOTE",
+      "bangla_meaning": "দকারনা ব্মক বা ঘটনারক দকন করর দছারটাখারটা আকষরণীয় বা মজার গল, চুটমক",
+      "english_meaning": "a short account of a humorous or revealing incident",
+      "section": "51-100"
+    },
+    {
+      "id": 64,
+      "word": "ANGUISH",
+      "bangla_meaning": "মনদারণ যনণা বা উরদগ",
+      "english_meaning": "EN: agonizing physical or mental pain",
+      "section": "51-100"
+    },
+    {
+      "id": 65,
+      "word": "ANIMOSITY",
+      "bangla_meaning": "মবরদষ , কবমরতা , শততা",
+      "english_meaning": "resentment; hostlity; ill will",
+      "section": "51-100"
+    },
+    {
+      "id": 66,
+      "word": "ANOMALY",
+      "bangla_meaning": "অসাভামবক, ব্ত্য়",
+      "english_meaning": "an aberraton; an irregularity; a deviaton",
+      "section": "51-100"
+    },
+    {
+      "id": 67,
+      "word": "ANTECEDENT",
+      "bangla_meaning": "পূবরবতর , পূবরগামী",
+      "english_meaning": "someone or something that went before; something that provides a model for something that came afer it",
+      "section": "51-100"
+    },
+    {
+      "id": 68,
+      "word": "ANTIPATHY",
+      "bangla_meaning": "মজাগত বা সায়ী অনীহা, মবতৃষা",
+      "english_meaning": "irm dislike; a dislike",
+      "section": "51-100"
+    },
+    {
+      "id": 69,
+      "word": "ANTITHESIS",
+      "bangla_meaning": "সরাসমর মবপরীত মত",
+      "english_meaning": "EN: the direct opposite",
+      "section": "51-100"
+    },
+    {
+      "id": 70,
+      "word": "APARTHEID",
+      "bangla_meaning": "দমকণ আমফকার বণরতবষম্ নীমত",
+      "english_meaning": "EN: the former policy of racial segregaton and oppression in the",
+      "section": "51-100"
+    },
+    {
+      "id": 71,
+      "word": "APATHY",
+      "bangla_meaning": "ঔদাসীন্ , অনাকাঙা",
+      "english_meaning": "lack of interest; lack of feeling",
+      "section": "51-100"
+    },
+    {
+      "id": 72,
+      "word": "APHORISM",
+      "bangla_meaning": "অথরপূণর সংমকপ উমক, বচন",
+      "english_meaning": "a brief, ofen wity saying; a proverb",
+      "section": "51-100"
+    },
+    {
+      "id": 73,
+      "word": "APOCALYPSE",
+      "bangla_meaning": "রহস্দঘাটন , রহস্উরনাচন , আবরণ উরনাচন, অপারবণ , অনাবৃতকরণ ,অরলৌমকক- উরনাচন",
+      "english_meaning": "a prophetc revelaton, especially one concerning the end of the world",
+      "section": "51-100"
+    },
+    {
+      "id": 74,
+      "word": "APOCRYPHAL",
+      "bangla_meaning": "সরনহজনক উৎস, কালমনক অথবা জাল",
+      "english_meaning": "EN: of dubious authentcity; icttous; spurious",
+      "section": "51-100"
+    },
+    {
+      "id": 75,
+      "word": "APOTHEOSIS",
+      "bangla_meaning": "দকান মকছুর উপর দদবত আররাপ, দকান মকছুর চরম মবকাশ বা সবরচরয় ভাল উদাহরণ",
+      "english_meaning": "EN: elevaton to divine status; the perfect example of something",
+      "section": "51-100"
+    },
+    {
+      "id": 76,
+      "word": "APPEASE",
+      "bangla_meaning": "দকান মকছু মদরয় শান করা, মমমটরয় দদওয়া, খুমশ করা",
+      "english_meaning": "to soothe; to pacify by giving in to",
+      "section": "51-100"
+    },
+    {
+      "id": 77,
+      "word": "APPRECIATE",
+      "bangla_meaning": "মূল্ বৃমদ পাওয়া",
+      "english_meaning": "to increase in value",
+      "section": "51-100"
+    },
+    {
+      "id": 78,
+      "word": "APPREHENSIVE",
+      "bangla_meaning": "শমঙত , উমদগ",
+      "english_meaning": "worried; anxious",
+      "section": "51-100"
+    },
+    {
+      "id": 79,
+      "word": "APPROBATION",
+      "bangla_meaning": "অনুরমাদন , পসংশা",
+      "english_meaning": "approval; praise",
+      "section": "51-100"
+    },
+    {
+      "id": 80,
+      "word": "APPROPRIATE",
+      "bangla_meaning": "না বরল দনওয়া, উপযুক কারজ ব্বহার করা",
+      "english_meaning": "to take without permission; to set aside for a partcular use",
+      "section": "51-100"
+    },
+    {
+      "id": 81,
+      "word": "APTITUDE",
+      "bangla_meaning": "সাভামবক সকমতা, দশখার সকমতা",
+      "english_meaning": "capacity for learning; natural ability",
+      "section": "51-100"
+    },
+    {
+      "id": 82,
+      "word": "ARBITER",
+      "bangla_meaning": "মববাদ দমটাবার অমধকারসমন ব্মক, মধ্স",
+      "english_meaning": "one who decides; a judge",
+      "section": "51-100"
+    },
+    {
+      "id": 83,
+      "word": "ARBITRARY",
+      "bangla_meaning": "কদবভারব , দখয়ালমামফক",
+      "english_meaning": "random; capricious",
+      "section": "51-100"
+    },
+    {
+      "id": 84,
+      "word": "ARCANE",
+      "bangla_meaning": "মনগূঢ় ,গূঢ়- রহস্ময় , সংগপ",
+      "english_meaning": "mysterious; known only to a select few",
+      "section": "51-100"
+    },
+    {
+      "id": 85,
+      "word": "ARCHAIC",
+      "bangla_meaning": "পাচীন, দসরকরল",
+      "english_meaning": "Very old or old-fashioned.",
+      "section": "51-100"
+    },
+    {
+      "id": 86,
+      "word": "ARCHETYPE",
+      "bangla_meaning": "আমদরপ , মূল",
+      "english_meaning": "an original model or patern",
+      "section": "51-100"
+    },
+    {
+      "id": 87,
+      "word": "ARDENT",
+      "bangla_meaning": "উদ্মী, উৎসাহী",
+      "english_meaning": "passionate; enthusiastc",
+      "section": "51-100"
+    },
+    {
+      "id": 88,
+      "word": "ARDUOUS",
+      "bangla_meaning": "কষকর , শমসাধ্",
+      "english_meaning": "hard; difcult",
+      "section": "51-100"
+    },
+    {
+      "id": 89,
+      "word": "ARISTOCRATIC",
+      "bangla_meaning": "খানদামন, আমভজাতপূণর, আমভজামতক, ক ু লীন",
+      "english_meaning": "EN: of noble birth; snobbish",
+      "section": "51-100"
+    },
+    {
+      "id": 90,
+      "word": "ARTFUL",
+      "bangla_meaning": "দসয়ানা, ক ূ টবুমদপূণর, ফমনবাজ",
+      "english_meaning": "crafy; wily; sly",
+      "section": "51-100"
+    },
+    {
+      "id": 91,
+      "word": "ARTIFICE",
+      "bangla_meaning": "চাতুরীপূণর দকৌশল",
+      "english_meaning": "EN: a clever trick; cunning",
+      "section": "51-100"
+    },
+    {
+      "id": 92,
+      "word": "ASCENDANCY",
+      "bangla_meaning": "উতান , অভু্তান",
+      "english_meaning": "supremacy; dominaton",
+      "section": "51-100"
+    },
+    {
+      "id": 93,
+      "word": "ASCETIC",
+      "bangla_meaning": "দযাগী , তপসী",
+      "english_meaning": "hermitlike; practcing self-denial",
+      "section": "51-100"
+    },
+    {
+      "id": 94,
+      "word": "ASSIDUOUS",
+      "bangla_meaning": "পমরশমী , অধ্বসায়ী",
+      "english_meaning": "hardworking; busy; quite diligent",
+      "section": "51-100"
+    },
+    {
+      "id": 95,
+      "word": "ASSIMILATE",
+      "bangla_meaning": "অঙীভূত করা, আতসাত্ করা",
+      "english_meaning": "to take in; to absorb; to learn thoroughly",
+      "section": "51-100"
+    },
+    {
+      "id": 96,
+      "word": "ASSUAGE",
+      "bangla_meaning": "উপশম করা",
+      "english_meaning": "to soothe; to pacify; to ease the pain of; to relieve",
+      "section": "51-100"
+    },
+    {
+      "id": 97,
+      "word": "ASTUTE",
+      "bangla_meaning": "তীকবুমদসমন, সূক মবচারশমকর পমরচায়ক",
+      "english_meaning": "EN: shrewd; keen in judgment",
+      "section": "51-100"
+    },
+    {
+      "id": 98,
+      "word": "ATHEIST",
+      "bangla_meaning": "মনরীশরবাদী , নামসক , অধামমরক , দুষ",
+      "english_meaning": "one who does not believe in the existence of any god or divine being",
+      "section": "51-100"
+    },
+    {
+      "id": 99,
+      "word": "ATTRITION",
+      "bangla_meaning": "ঘষরণজমনত কয়",
+      "english_meaning": "EN: gradual wearing away, weakening, or loss; a natural or expected decrease in numbers or size",
+      "section": "51-100"
+    },
+    {
+      "id": 100,
+      "word": "AUDACITY",
+      "bangla_meaning": "দুঃসাহস , ঔদত্ , দগাঁয়াতুর মম",
+      "english_meaning": "EN: boldness; reckless daring; impertnence",
+      "section": "101-150"
+    },
+    {
+      "id": 101,
+      "word": "AUGMENT",
+      "bangla_meaning": "বমধরত করা বা হওয়া",
+      "english_meaning": "to make bigger; to add to; to increase",
+      "section": "101-150"
+    },
+    {
+      "id": 102,
+      "word": "AUSPICIOUS",
+      "bangla_meaning": "শভ , অনুক ূ ল, সুপসন",
+      "english_meaning": "favorable; promising; pointng to a good result",
+      "section": "101-150"
+    },
+    {
+      "id": 103,
+      "word": "AUSTERE",
+      "bangla_meaning": "মনরাভরণ, অলংকারহীন",
+      "english_meaning": "unadorned; stern; forbidding; without excess",
+      "section": "101-150"
+    },
+    {
+      "id": 104,
+      "word": "AUTOCRATIC",
+      "bangla_meaning": "কসরাচারী",
+      "english_meaning": "ruling with absolute authority; extremely bossy",
+      "section": "101-150"
+    },
+    {
+      "id": 105,
+      "word": "AUTONOMOUS",
+      "bangla_meaning": "সশামসত , সাধীন",
+      "english_meaning": "actng independently",
+      "section": "101-150"
+    },
+    {
+      "id": 106,
+      "word": "AVARICE",
+      "bangla_meaning": "অথরলালসা , দলালুপতা",
+      "english_meaning": "greed; excessive love of riches",
+      "section": "101-150"
+    },
+    {
+      "id": 107,
+      "word": "AVOW",
+      "bangla_meaning": "সীকার করা, মনভ র রয় দাবী করা",
+      "english_meaning": "to claim; to declare boldly; to admit",
+      "section": "101-150"
+    },
+    {
+      "id": 108,
+      "word": "AVUNCULAR",
+      "bangla_meaning": "মামা/ চাচার মরতা",
+      "english_meaning": "like an uncle, especially a nice uncle",
+      "section": "101-150"
+    },
+    {
+      "id": 109,
+      "word": "AWRY",
+      "bangla_meaning": "দবঁরক যাওয়া, সানভষ হওয়া",
+      "english_meaning": "of course; twisted to one side",
+      "section": "101-150"
+    },
+    {
+      "id": 110,
+      "word": "AXIOM",
+      "bangla_meaning": "সবজরনমবমদত নীমত",
+      "english_meaning": "EN: a self-evident rule or truth; a widely accepted saying",
+      "section": "101-150"
+    },
+    {
+      "id": 111,
+      "word": "BANAL",
+      "bangla_meaning": "গতানুগমতক এবং মবরমককর; খুবই সাধারণ বা তুচ রকরমর",
+      "english_meaning": "EN: unoriginal; ordinary",
+      "section": "101-150"
+    },
+    {
+      "id": 112,
+      "word": "BANE",
+      "bangla_meaning": "ধংরসর কারণ, মবষ",
+      "english_meaning": "poison; torment; cause of harm",
+      "section": "101-150"
+    },
+    {
+      "id": 113,
+      "word": "BASTION",
+      "bangla_meaning": "দুগর, ঘাঁমট",
+      "english_meaning": "stronghold; fortress; fortied place",
+      "section": "101-150"
+    },
+    {
+      "id": 114,
+      "word": "BEGET",
+      "bangla_meaning": "উৎপন করা, জন দদওয়া",
+      "english_meaning": "to give birth to; to create; to lead to; to cause",
+      "section": "101-150"
+    },
+    {
+      "id": 115,
+      "word": "BELABOR",
+      "bangla_meaning": "বার বার একই কাজ করা, খুব পহার করা",
+      "english_meaning": "to go over repeatedly or to an absurd extent",
+      "section": "101-150"
+    },
+    {
+      "id": 116,
+      "word": "BELEAGUER",
+      "bangla_meaning": "অবররাধ করা",
+      "english_meaning": "to surround; to besiege; to harass",
+      "section": "101-150"
+    },
+    {
+      "id": 117,
+      "word": "BELIE",
+      "bangla_meaning": "মমথ্া বণরনা পদান করা, আশানুরপ না হওয়া",
+      "english_meaning": "to give a false impression of; to contradict",
+      "section": "101-150"
+    },
+    {
+      "id": 118,
+      "word": "BELITTLE",
+      "bangla_meaning": "দছারটা করর দদখারনা, তুচরান করা",
+      "english_meaning": "to make to seem litle; to put someone down",
+      "section": "101-150"
+    },
+    {
+      "id": 119,
+      "word": "BELLIGERENT",
+      "bangla_meaning": "যুদভাবাপন",
+      "english_meaning": "combatve; quarrelsome; waging war",
+      "section": "101-150"
+    },
+    {
+      "id": 120,
+      "word": "BEMUSED",
+      "bangla_meaning": "মবভান , মবমূঢ়",
+      "english_meaning": "confused; bewildered",
+      "section": "101-150"
+    },
+    {
+      "id": 121,
+      "word": "BENEFACTOR",
+      "bangla_meaning": "উপকারী ব্মক, পৃষরপাষক",
+      "english_meaning": "one who provides help, especially in the form of a gif or donaton",
+      "section": "101-150"
+    },
+    {
+      "id": 122,
+      "word": "BENEVOLENT",
+      "bangla_meaning": "মহততষী , দানশীল",
+      "english_meaning": "generous; kind; doing good deeds",
+      "section": "101-150"
+    },
+    {
+      "id": 123,
+      "word": "BENIGN",
+      "bangla_meaning": "অমাময়ক",
+      "english_meaning": "gentle; not harmful; kind; mild",
+      "section": "101-150"
+    },
+    {
+      "id": 124,
+      "word": "BEQUEST",
+      "bangla_meaning": "উইলদারা পদানক ৃ ত, বংশধররর জন্ রামখয়া- যাতয়া সসমত(N)",
+      "english_meaning": "something lef to someone in a will",
+      "section": "101-150"
+    },
+    {
+      "id": 125,
+      "word": "BEREAVED",
+      "bangla_meaning": "দশাকাত র, মপপয়জন - মনরয়াগমবধুর",
+      "english_meaning": "deprived or lef desolate, especially through death",
+      "section": "101-150"
+    },
+    {
+      "id": 126,
+      "word": "BESET",
+      "bangla_meaning": "পমরবৃত করা",
+      "english_meaning": "to harass; to surround",
+      "section": "101-150"
+    },
+    {
+      "id": 127,
+      "word": "BLASPHEMY",
+      "bangla_meaning": "ধরমরর মননা",
+      "english_meaning": "irreverence; an insult to something held sacred; profanity",
+      "section": "101-150"
+    },
+    {
+      "id": 128,
+      "word": "BLATANT",
+      "bangla_meaning": "আকমণাতক, অমামজরত",
+      "english_meaning": "unpleasantly or ofensively noisy; glaring",
+      "section": "101-150"
+    },
+    {
+      "id": 129,
+      "word": "BLIGHT",
+      "bangla_meaning": "যা দকান মকছু ধংস করর, গাছপালার দরাগ",
+      "english_meaning": "EN: a disease in plants; anything that injures or destroys",
+      "section": "101-150"
+    },
+    {
+      "id": 130,
+      "word": "BLITHE",
+      "bangla_meaning": "পফ ু ল, উদাসীন",
+      "english_meaning": "carefree; cheerful",
+      "section": "101-150"
+    },
+    {
+      "id": 131,
+      "word": "BOURGEOIS",
+      "bangla_meaning": "বুরজরায়া, মধ্মবত ব্বসায়ী দশণী",
+      "english_meaning": "middle class, usually in a pejoratve sense; boringly conventonal",
+      "section": "101-150"
+    },
+    {
+      "id": 132,
+      "word": "BOVINE",
+      "bangla_meaning": "মনরবরাধ , ষাঁড বা গর সংকান",
+      "english_meaning": "EN: cow related; cowlike",
+      "section": "101-150"
+    },
+    {
+      "id": 133,
+      "word": "BREVITY",
+      "bangla_meaning": "কমণকতা , সংমকপতা",
+      "english_meaning": "briefness",
+      "section": "101-150"
+    },
+    {
+      "id": 134,
+      "word": "BROACH",
+      "bangla_meaning": "দকারনা মবষরয় আরলাচনা শর করা",
+      "english_meaning": "to open up a subject for discussion, ofen a delicate subject",
+      "section": "101-150"
+    },
+    {
+      "id": 135,
+      "word": "BUCOLIC",
+      "bangla_meaning": "গামীণ জীবন ও চাষবাস সংকান",
+      "english_meaning": "EN: charmingly rural; rustc; countrylike",
+      "section": "101-150"
+    },
+    {
+      "id": 136,
+      "word": "BUREAUCRACY",
+      "bangla_meaning": "আমলাতন ,আমলারশণী",
+      "english_meaning": "a system of government administraton consistng of numerous bureaus or ofces, especially one run according to infexible and inefcient rules; any large administratve system characterized by inefciency, lots of rules, and red tape",
+      "section": "101-150"
+    },
+    {
+      "id": 137,
+      "word": "BURGEON",
+      "bangla_meaning": "মবকমশত হওয়া, মুক ু ল বা পাতার মবকমশত হওয়া",
+      "english_meaning": "to expand; to fourish",
+      "section": "101-150"
+    },
+    {
+      "id": 138,
+      "word": "BURLESQUE",
+      "bangla_meaning": "ব্ঙাতক অনুকরণ",
+      "english_meaning": "EN: a ludicrous, mocking, lewd imitaton",
+      "section": "101-150"
+    },
+    {
+      "id": 139,
+      "word": "CACOPHONY",
+      "bangla_meaning": "কক র শ শব",
+      "english_meaning": "EN: harsh-sounding mixture of words, voices, or sounds",
+      "section": "101-150"
+    },
+    {
+      "id": 140,
+      "word": "CADENCE",
+      "bangla_meaning": "শরবর ছনময় দদালা",
+      "english_meaning": "rhythm; the rise and fall of sounds",
+      "section": "101-150"
+    },
+    {
+      "id": 141,
+      "word": "CAJOLE",
+      "bangla_meaning": "দতাষারমাদ করর রামজ করা",
+      "english_meaning": "to persuade someone to do something he or she doesn't want to do",
+      "section": "101-150"
+    },
+    {
+      "id": 142,
+      "word": "CALLOW",
+      "bangla_meaning": "অপমরণত",
+      "english_meaning": "immature",
+      "section": "101-150"
+    },
+    {
+      "id": 143,
+      "word": "CANDOR",
+      "bangla_meaning": "সত্বামদতা, সততা",
+      "english_meaning": "truthfulness; sincere honesty",
+      "section": "101-150"
+    },
+    {
+      "id": 144,
+      "word": "CAPITALISM",
+      "bangla_meaning": "পুঁমজবাদ , ধনতন",
+      "english_meaning": "an economic system in which businesses are owned by private citzens",
+      "section": "101-150"
+    },
+    {
+      "id": 145,
+      "word": "CAPITULATE",
+      "bangla_meaning": "আতসমপণর করা",
+      "english_meaning": "to surrender; to give up or give in",
+      "section": "101-150"
+    },
+    {
+      "id": 146,
+      "word": "CAPRICIOUS",
+      "bangla_meaning": "চঞল,খামরখয়ালী, অমনভ র ররযাগ্",
+      "english_meaning": "unpredictable; likely to change at any moment",
+      "section": "101-150"
+    },
+    {
+      "id": 147,
+      "word": "CARICATURE",
+      "bangla_meaning": "অমতরমঞত , মজাদার অনুকরণ",
+      "english_meaning": "EN: a portrait or descripton that is purposely distorted or exaggerated, ofen to prove some point about its subject",
+      "section": "101-150"
+    },
+    {
+      "id": 148,
+      "word": "CASTIGATE",
+      "bangla_meaning": "শামস দদওয়া, কডা সমারলাচনা করা",
+      "english_meaning": "to critcize severely; to chastse",
+      "section": "101-150"
+    },
+    {
+      "id": 149,
+      "word": "CATALYST",
+      "bangla_meaning": "অনুঘটক",
+      "english_meaning": "in chemistry, something that changes the rate of a chemical reacton without itself being changed; anyone or anything that makes something happen without being directly involved in it",
+      "section": "101-150"
+    },
+    {
+      "id": 150,
+      "word": "CATEGORICAL",
+      "bangla_meaning": "মনঃশত র, অনারপমকক , পত্ক",
+      "english_meaning": "unconditonal; absolute",
+      "section": "151-200"
+    },
+    {
+      "id": 151,
+      "word": "CATHARSIS",
+      "bangla_meaning": "মানমসকভারব পমরশমদ, দরচন",
+      "english_meaning": "puriicaton that brings emotonal relief or renewal",
+      "section": "151-200"
+    },
+    {
+      "id": 152,
+      "word": "CATHOLIC",
+      "bangla_meaning": "উদাররচতা ,মবশজনীন, দরারমর চারচ র র পমত অনুগত ব্মক",
+      "english_meaning": "EN: universal; embracing everything",
+      "section": "151-200"
+    },
+    {
+      "id": 153,
+      "word": "CAUSTIC",
+      "bangla_meaning": "কয়কারী বস",
+      "english_meaning": "EN: like acid; corrosive",
+      "section": "151-200"
+    },
+    {
+      "id": 154,
+      "word": "CELIBACY",
+      "bangla_meaning": "দকৌমাযর",
+      "english_meaning": "abstnence from sex",
+      "section": "151-200"
+    },
+    {
+      "id": 155,
+      "word": "CENSURE",
+      "bangla_meaning": "দকান খারাপ কারজর জন্ তীব মতরসার করা",
+      "english_meaning": "to condemn severely for doing something bad",
+      "section": "151-200"
+    },
+    {
+      "id": 156,
+      "word": "CEREBRAL",
+      "bangla_meaning": "বুমদদীপ; মমসষসংকান",
+      "english_meaning": "brainy; intellectually reined",
+      "section": "151-200"
+    },
+    {
+      "id": 157,
+      "word": "CHAGRIN",
+      "bangla_meaning": "অপমান; অপমানযুক হতাশা",
+      "english_meaning": "humiliaton; embarrassed disappointment",
+      "section": "151-200"
+    },
+    {
+      "id": 158,
+      "word": "CHARISMA",
+      "bangla_meaning": "মানুষরক বশ করার অসাধারণ দকতা",
+      "english_meaning": "a magical-seeming ability to atract followers or inspire loyalty",
+      "section": "151-200"
+    },
+    {
+      "id": 159,
+      "word": "CHARLATAN",
+      "bangla_meaning": "হাতুরড, ভন",
+      "english_meaning": "fraud; quack; con man",
+      "section": "151-200"
+    },
+    {
+      "id": 160,
+      "word": "CHASM",
+      "bangla_meaning": "গভীর খাদ, অরনক তফাৎ",
+      "english_meaning": "EN: a deep, gaping hole; a gorge",
+      "section": "151-200"
+    },
+    {
+      "id": 161,
+      "word": "CHASTISE",
+      "bangla_meaning": "গরতর শামস দদওয়া",
+      "english_meaning": "to infict punishment on; to discipline",
+      "section": "151-200"
+    },
+    {
+      "id": 162,
+      "word": "CHICANERY",
+      "bangla_meaning": "ছলচাতুমর , পতারণা",
+      "english_meaning": "trickery; deceitulness; artice, especially legal or politcal",
+      "section": "151-200"
+    },
+    {
+      "id": 163,
+      "word": "CHIMERA",
+      "bangla_meaning": "মবভম, কালমনক জীব",
+      "english_meaning": "EN: an illusion; a foolish fancy",
+      "section": "151-200"
+    },
+    {
+      "id": 164,
+      "word": "CHOLERIC",
+      "bangla_meaning": "রাগী , বদরাগী",
+      "english_meaning": "hotempered; quick to anger",
+      "section": "151-200"
+    },
+    {
+      "id": 165,
+      "word": "CHRONIC",
+      "bangla_meaning": "দীঘরসায়ী , দুরাররাগ্",
+      "english_meaning": "constant; lastng a long tme; inveterate",
+      "section": "151-200"
+    },
+    {
+      "id": 166,
+      "word": "CHRONICLE",
+      "bangla_meaning": "ঘটনাপমঞ , পমতকা",
+      "english_meaning": "a record of events in order of tme; a history",
+      "section": "151-200"
+    },
+    {
+      "id": 167,
+      "word": "CIRCUITOUS",
+      "bangla_meaning": "দঘারারনা , আঁকাবাঁকা",
+      "english_meaning": "roundabout; not following a direct path",
+      "section": "151-200"
+    },
+    {
+      "id": 168,
+      "word": "CIRCUMLOCUTION",
+      "bangla_meaning": "অনথরক এবং অসষ বাক্মবসার, চাতুযরপূণর কথা বলা",
+      "english_meaning": "an indirect expression; use of wordy or evasive language",
+      "section": "151-200"
+    },
+    {
+      "id": 169,
+      "word": "CIRCUMSCRIBE",
+      "bangla_meaning": "চামরমদরক দরখা দটরন দদওয়া, মনমদরষ করর দদওয়া",
+      "english_meaning": "to draw a line around; to set the limits; to deine; to restrict",
+      "section": "151-200"
+    },
+    {
+      "id": 170,
+      "word": "CIRCUMSPECT",
+      "bangla_meaning": "সতক র, সবমদরক নজর রারখ এমন",
+      "english_meaning": "EN: cautous",
+      "section": "151-200"
+    },
+    {
+      "id": 171,
+      "word": "CIRCUMVENT",
+      "bangla_meaning": "ফাঁরদ দফলা, দবাকা বানারনা",
+      "english_meaning": "to frustrate as though by surrounding",
+      "section": "151-200"
+    },
+    {
+      "id": 172,
+      "word": "CIVIL",
+      "bangla_meaning": "মানবসমাজ সংকান, নাগমরক সভ্তা সংকান, অসামমরক , দদওয়ামন",
+      "english_meaning": "polite; civilized; courteous",
+      "section": "151-200"
+    },
+    {
+      "id": 173,
+      "word": "CLEMENCY",
+      "bangla_meaning": "অনুকমা , দয়া , কমাশীলতা",
+      "english_meaning": "mercy; forgiveness; mildness",
+      "section": "151-200"
+    },
+    {
+      "id": 174,
+      "word": "CLICHE",
+      "bangla_meaning": "গতানুগমতক",
+      "english_meaning": "an overused saying or idea",
+      "section": "151-200"
+    },
+    {
+      "id": 175,
+      "word": "CLIQUE",
+      "bangla_meaning": "ক ু দ দল, উপদল",
+      "english_meaning": "an exclusive group bound together by some shared quality or interest",
+      "section": "151-200"
+    },
+    {
+      "id": 176,
+      "word": "COALESCE",
+      "bangla_meaning": "একমতত হওয়া, দবীভুত হওয়া",
+      "english_meaning": "to come together as one; to fuse; to unite",
+      "section": "151-200"
+    },
+    {
+      "id": 177,
+      "word": "COERCE",
+      "bangla_meaning": "বল পরয়াগ করর বাধ্ করা",
+      "english_meaning": "to force someone to do or not to do something",
+      "section": "151-200"
+    },
+    {
+      "id": 178,
+      "word": "COGENT",
+      "bangla_meaning": "দজারারলা , পবল মবশাসরযাগ্",
+      "english_meaning": "powerfully convincing",
+      "section": "151-200"
+    },
+    {
+      "id": 179,
+      "word": "COGNITIVE",
+      "bangla_meaning": "দচতনাগত; মচনা-ভাবনা, দচতনা- অনুভূমত ও অমভরতার মাধ্রম রান ও অনদৃরমষ অজররনর মানমসক পমকয়া",
+      "english_meaning": "dealing with how we know the world around us through our senses; mental",
+      "section": "151-200"
+    },
+    {
+      "id": 180,
+      "word": "COGNIZANT",
+      "bangla_meaning": "রাত , অবগত",
+      "english_meaning": "aware; conscious",
+      "section": "151-200"
+    },
+    {
+      "id": 181,
+      "word": "COHERENT",
+      "bangla_meaning": "সুসঙত",
+      "english_meaning": "holding together; making sense",
+      "section": "151-200"
+    },
+    {
+      "id": 182,
+      "word": "COLLOQUIAL",
+      "bangla_meaning": "সাধারণ কথাবাত র ায় ব্বহত",
+      "english_meaning": "EN: conversatonal; informal in language",
+      "section": "151-200"
+    },
+    {
+      "id": 183,
+      "word": "COLLUSION",
+      "bangla_meaning": "অশভ আঁতাত, তলায় তলায় দবাঝাপডা",
+      "english_meaning": "conspiracy; secret cooperaton",
+      "section": "151-200"
+    },
+    {
+      "id": 184,
+      "word": "COMMENSURATE",
+      "bangla_meaning": "সমমবসার , সমানুপামতক",
+      "english_meaning": "equal; proportonate",
+      "section": "151-200"
+    },
+    {
+      "id": 185,
+      "word": "COMPELLING",
+      "bangla_meaning": "বাধ্কারী (Adj.)",
+      "english_meaning": "forceful; causing to yield",
+      "section": "151-200"
+    },
+    {
+      "id": 186,
+      "word": "COMPENDIUM",
+      "bangla_meaning": "সারমমর , সংমকপসার , সারসংরকপ",
+      "english_meaning": "a summary; an abridgment",
+      "section": "151-200"
+    },
+    {
+      "id": 187,
+      "word": "COMPLACENT",
+      "bangla_meaning": "আতসনষ",
+      "english_meaning": "self-satsied; overly pleased with oneself; contented to a fault",
+      "section": "151-200"
+    },
+    {
+      "id": 188,
+      "word": "COMPLEMENT",
+      "bangla_meaning": "পূরক , অনুপূরক , সমূণর করা",
+      "english_meaning": "to complete or ill up; to be the perfect counterpart",
+      "section": "151-200"
+    },
+    {
+      "id": 189,
+      "word": "COMPLICITY",
+      "bangla_meaning": "দুষরমর সহায়তা বা অংশগহণ",
+      "english_meaning": "EN: partcipaton in wrongdoing; the act of being an accomplice",
+      "section": "151-200"
+    },
+    {
+      "id": 190,
+      "word": "COMPREHENSIVE",
+      "bangla_meaning": "মবসৃত , সবরাঙীণ",
+      "english_meaning": "covering or including everything",
+      "section": "151-200"
+    },
+    {
+      "id": 191,
+      "word": "COMPRISE",
+      "bangla_meaning": "অংশীভূত করা, একরত গঠন করা",
+      "english_meaning": "to consist of",
+      "section": "151-200"
+    },
+    {
+      "id": 192,
+      "word": "CONCILIATORY",
+      "bangla_meaning": "বন ু তপূণর, কমতীসূচক , মমলনসাধক",
+      "english_meaning": "making peace; atemptng to resolve a dispute through goodwill",
+      "section": "151-200"
+    },
+    {
+      "id": 193,
+      "word": "CONCISE",
+      "bangla_meaning": "সংমকপ এবং সষ",
+      "english_meaning": "EN: brief and to the point; succinct",
+      "section": "151-200"
+    },
+    {
+      "id": 194,
+      "word": "CONCORD",
+      "bangla_meaning": "মমল , ঐক্",
+      "english_meaning": "harmony; agreement",
+      "section": "151-200"
+    },
+    {
+      "id": 195,
+      "word": "CONCURRENT",
+      "bangla_meaning": "একই সরঙ সংঘমটত, সহঘমটত , সমাপমতত , সহাবমসত , সমবতর",
+      "english_meaning": "happening at the same tme; parallel",
+      "section": "151-200"
+    },
+    {
+      "id": 196,
+      "word": "CONDESCEND",
+      "bangla_meaning": "মনরজর অভ্স উচ অবসান দথরক দসচায় দনরম আসা",
+      "english_meaning": "to stoop to someone else's level, usually in an ofensive way; to patronize",
+      "section": "151-200"
+    },
+    {
+      "id": 197,
+      "word": "CONDONE",
+      "bangla_meaning": "উরপকা করা, কমা করা,কমার, উরপকার দযাগ্ করর দতালা",
+      "english_meaning": "to overlook; to permit to happen",
+      "section": "151-200"
+    },
+    {
+      "id": 198,
+      "word": "CONDUCIVE",
+      "bangla_meaning": "সহায়ক",
+      "english_meaning": "promotng",
+      "section": "151-200"
+    },
+    {
+      "id": 199,
+      "word": "CONFLUENCE",
+      "bangla_meaning": "সংগমসল , সমপবাহী হওয়া",
+      "english_meaning": "a fowing together, especially of rivers; the place where they begin to fow together",
+      "section": "151-200"
+    },
+    {
+      "id": 200,
+      "word": "CONGENIAL",
+      "bangla_meaning": "উপরযাগী , অনুক ূ ল",
+      "english_meaning": "EN: agreeably suitable; pleasant",
+      "section": "201-250"
+    },
+    {
+      "id": 201,
+      "word": "CONGENITAL",
+      "bangla_meaning": "জনগত , সহজাত , আজন মবদ্মান",
+      "english_meaning": "EN: describing a trait or conditon acquired between concepton and birth; innate",
+      "section": "201-250"
+    },
+    {
+      "id": 202,
+      "word": "CONGREGATE",
+      "bangla_meaning": "সমামবষ করা, একমতত করা বা হওয়া, জরডা হওয়া, জরডা করা",
+      "english_meaning": "to come together",
+      "section": "201-250"
+    },
+    {
+      "id": 203,
+      "word": "CONJECTURE",
+      "bangla_meaning": "অনুমান করা, আনাজ করা, আঁচ করা",
+      "english_meaning": "to guess; to deduce or infer on slight evidence",
+      "section": "201-250"
+    },
+    {
+      "id": 204,
+      "word": "CONJURE",
+      "bangla_meaning": "দভলমকর মাধ্রম দকানমকছু উপমসত করা, সমনবরন অনুররাধ করা",
+      "english_meaning": "to summon or bring into being as if by magic",
+      "section": "201-250"
+    },
+    {
+      "id": 205,
+      "word": "CONNOISSEUR",
+      "bangla_meaning": "মশলকলা পভৃমতর সমঝদার, রসর ব্মক",
+      "english_meaning": "EN: an expert, partcularly in maters of art or taste",
+      "section": "201-250"
+    },
+    {
+      "id": 206,
+      "word": "CONSECRATE",
+      "bangla_meaning": "পমবত রারন সতনভারব রাখা, পমবত দঘাষণা করা",
+      "english_meaning": "to make or declare sacred",
+      "section": "201-250"
+    },
+    {
+      "id": 207,
+      "word": "CONSENSUS",
+      "bangla_meaning": "সবরসমমত , সংখ্াগমররষর মত",
+      "english_meaning": "EN: unanimity or general agreement",
+      "section": "201-250"
+    },
+    {
+      "id": 208,
+      "word": "CONSONANT",
+      "bangla_meaning": "সংগমতপূণর , ব্ঞনবণর , সুসংগত , সুসমমনত",
+      "english_meaning": "harmonious; in agreement",
+      "section": "201-250"
+    },
+    {
+      "id": 209,
+      "word": "CONSTRUE",
+      "bangla_meaning": "ভাষানমরত করা, শব ধরর ধরর অনুবাদ করা, মবরশষভারব দবাঝা, মবরশষণ করা",
+      "english_meaning": "to interpret",
+      "section": "201-250"
+    },
+    {
+      "id": 210,
+      "word": "CONSUMMATE",
+      "bangla_meaning": "সুসমূণর , মনখুঁত , সবরাঙসুনর , অমনন্ , অনবদ্",
+      "english_meaning": "perfect; complete; supremely skillful",
+      "section": "201-250"
+    },
+    {
+      "id": 211,
+      "word": "CONTENTIOUS",
+      "bangla_meaning": "কলহমপয় , কলহপরায়ণ , ঝগডারট , ক ুঁ দুরল, মবতক র মূলক",
+      "english_meaning": "EN: argumentatve; quarrelsome",
+      "section": "201-250"
+    },
+    {
+      "id": 212,
+      "word": "CONTIGUOUS",
+      "bangla_meaning": "সংলগ , সমনমহত , লারগায়া , পাশাপামশ",
+      "english_meaning": "side by side; adjoining",
+      "section": "201-250"
+    },
+    {
+      "id": 213,
+      "word": "CONTINGENT",
+      "bangla_meaning": "মনভ র রশীল, দকান মকছু ঘটার খুব সামান্ সমবনা",
+      "english_meaning": "dependent; possible",
+      "section": "201-250"
+    },
+    {
+      "id": 214,
+      "word": "CONTRITE",
+      "bangla_meaning": "অনুতপ",
+      "english_meaning": "admitting guilt; especially feeling remorseful",
+      "section": "201-250"
+    },
+    {
+      "id": 215,
+      "word": "CONTRIVED",
+      "bangla_meaning": "ক ৃ মতম, অমত অমভনয়",
+      "english_meaning": "EN: articial; labored",
+      "section": "201-250"
+    },
+    {
+      "id": 216,
+      "word": "CONVENTIONAL",
+      "bangla_meaning": "পচমলত, রীমতমসদ, ব্ামতকম নয়",
+      "english_meaning": "EN: common; customary; unexceptonal",
+      "section": "201-250"
+    },
+    {
+      "id": 217,
+      "word": "CONVIVIAL",
+      "bangla_meaning": "বন ু তপূণর, উৎসবপূণর",
+      "english_meaning": "fond of partying; festve",
+      "section": "201-250"
+    },
+    {
+      "id": 218,
+      "word": "COPIOUS",
+      "bangla_meaning": "অরঢল",
+      "english_meaning": "abundant; plentful",
+      "section": "201-250"
+    },
+    {
+      "id": 219,
+      "word": "COROLLARY",
+      "bangla_meaning": "অনুমসদান , উপমসদান",
+      "english_meaning": "something that follows; a natural consequence",
+      "section": "201-250"
+    },
+    {
+      "id": 220,
+      "word": "CORROBORATE",
+      "bangla_meaning": "সুমনমশত করা, উপযুক সাক্- তথ্সহ পমাণ করা",
+      "english_meaning": "to conirm; to back up with evidence",
+      "section": "201-250"
+    },
+    {
+      "id": 221,
+      "word": "COSMOPOLITAN",
+      "bangla_meaning": "মবশজনীন , সবরজনীন , বহজামতক , মবশনাগমরক",
+      "english_meaning": "at home in many places or situatons; internatonally sophistcated",
+      "section": "201-250"
+    },
+    {
+      "id": 222,
+      "word": "COUNTENANCE",
+      "bangla_meaning": "মুখাবয়ব, কনমতক সমথরন",
+      "english_meaning": "face; facial expression, especially an encouraging one",
+      "section": "201-250"
+    },
+    {
+      "id": 223,
+      "word": "COUP",
+      "bangla_meaning": "বুমদদীপ জয়; সামমরক অভু্তান",
+      "english_meaning": "a brilliant victory or accomplishment; the violent overthrow of a government by a small internal group",
+      "section": "201-250"
+    },
+    {
+      "id": 224,
+      "word": "COVENANT",
+      "bangla_meaning": "চুমকপত , অঙীকারপত",
+      "english_meaning": "a solemn agreement; a contract; a pledge",
+      "section": "201-250"
+    },
+    {
+      "id": 225,
+      "word": "COVERT",
+      "bangla_meaning": "গপ , দগাপন , ছদ , আতরগাপরনর জন্ ব্বহত দঝাপঝাড",
+      "english_meaning": "EN: secret; hidden",
+      "section": "201-250"
+    },
+    {
+      "id": 226,
+      "word": "COVET",
+      "bangla_meaning": "দলাভ করা, লালাময়ত হওয়া, ব্াক ু লভারব কামনা করা",
+      "english_meaning": "to wish for enviously",
+      "section": "201-250"
+    },
+    {
+      "id": 227,
+      "word": "CREDULOUS",
+      "bangla_meaning": "অত্মধক মবশাসপবণ, সহরজই মবশাস করর দফরল এমন",
+      "english_meaning": "EN: eager to believe; gullible",
+      "section": "201-250"
+    },
+    {
+      "id": 228,
+      "word": "CRITERION",
+      "bangla_meaning": "মভমত, মবচাররর মভমত",
+      "english_meaning": "EN: standard; basis for judgment",
+      "section": "201-250"
+    },
+    {
+      "id": 229,
+      "word": "CRYPTIC",
+      "bangla_meaning": "গপ , রহস্ময় , দুরবরাধ্",
+      "english_meaning": "mysterious; mystfying",
+      "section": "201-250"
+    },
+    {
+      "id": 230,
+      "word": "CULINARY",
+      "bangla_meaning": "রানা বা রানাঘর সমনীয়",
+      "english_meaning": "EN: relatng to cooking or the kitchen",
+      "section": "201-250"
+    },
+    {
+      "id": 231,
+      "word": "CULMINATE",
+      "bangla_meaning": "চূডান পমরণমত পাওয়া, চরম মাতায় দপৌঁছারনা",
+      "english_meaning": "to climax; to reach full efect",
+      "section": "201-250"
+    },
+    {
+      "id": 232,
+      "word": "CULPABLE",
+      "bangla_meaning": "দূষণীয় , শামসর দযাগ্",
+      "english_meaning": "deserving blame; guilty",
+      "section": "201-250"
+    },
+    {
+      "id": 233,
+      "word": "CURSORY",
+      "bangla_meaning": "দত- মনষন , উপমরগত ,ভাসা- ভাসা",
+      "english_meaning": "hasty; supericial",
+      "section": "201-250"
+    },
+    {
+      "id": 234,
+      "word": "CURTAIL",
+      "bangla_meaning": "দছারটা করর দদওয়া, হাস করা, কমারনা , খামনকটা অংশ দকরট বাদ দদওয়া",
+      "english_meaning": "to shorten; to cut short",
+      "section": "201-250"
+    },
+    {
+      "id": 235,
+      "word": "CYNIC",
+      "bangla_meaning": "দয পরত্ক মানুষরক অমবশাস করর এবং সাথরপর মরন করর",
+      "english_meaning": "EN: one who deeply distrusts human nature; one who believes humans are motvated only by selishness",
+      "section": "201-250"
+    },
+    {
+      "id": 236,
+      "word": "DAUNT",
+      "bangla_meaning": "দমারনা , ভয় দদখারনা",
+      "english_meaning": "to make fearful; to intmidate",
+      "section": "201-250"
+    },
+    {
+      "id": 237,
+      "word": "DEARTH",
+      "bangla_meaning": "অভাব , অপাচুযর , দুষপাপ্তা",
+      "english_meaning": "lack; scarcity",
+      "section": "201-250"
+    },
+    {
+      "id": 238,
+      "word": "DEBACLE",
+      "bangla_meaning": "আকমসক পতন, মবপযরয় , ছতভঙ",
+      "english_meaning": "violent breakdown; sudden overthrow; overwhelming defeat",
+      "section": "201-250"
+    },
+    {
+      "id": 239,
+      "word": "DEBAUCHERY",
+      "bangla_meaning": "লামট্, ব্ামভচামর, দবরললাপনা",
+      "english_meaning": "wild living; excessive intemperance",
+      "section": "201-250"
+    },
+    {
+      "id": 240,
+      "word": "DEBILITATE",
+      "bangla_meaning": "দুবরল করা, বলহীন করা, মনরসজ করা",
+      "english_meaning": "to weaken; to cripple",
+      "section": "201-250"
+    },
+    {
+      "id": 241,
+      "word": "DECADENT",
+      "bangla_meaning": "অবকীয়মান",
+      "english_meaning": "decaying or decayed, especially in terms of morals",
+      "section": "201-250"
+    },
+    {
+      "id": 242,
+      "word": "DECIMATE",
+      "bangla_meaning": "বহ দলাককয় করা",
+      "english_meaning": "to kill or destroy a large part of",
+      "section": "201-250"
+    },
+    {
+      "id": 243,
+      "word": "DECOROUS",
+      "bangla_meaning": "দশাভন , শালীন , ভদ , ভব্ , সুরমচসমত",
+      "english_meaning": "proper; in good taste; orderly",
+      "section": "201-250"
+    },
+    {
+      "id": 244,
+      "word": "DEDUCE",
+      "bangla_meaning": "তথ্ দথরক যুমকর সাহারয্ দকারনা মসদারন উপনীত হওয়া",
+      "english_meaning": "to conclude from the evidence; to infer",
+      "section": "201-250"
+    },
+    {
+      "id": 245,
+      "word": "DEFAME",
+      "bangla_meaning": "মান হামন করা, অপবাদ দদওয়া",
+      "english_meaning": "to libel or slander; to ruin the good name of",
+      "section": "201-250"
+    },
+    {
+      "id": 246,
+      "word": "DEFERENCE",
+      "bangla_meaning": "পরমতবশ্তা",
+      "english_meaning": "submission to another's will; respect; courtesy",
+      "section": "201-250"
+    },
+    {
+      "id": 247,
+      "word": "DEFINITIVE",
+      "bangla_meaning": "মনমশত, চূডান",
+      "english_meaning": "conclusive; providing the last word",
+      "section": "201-250"
+    },
+    {
+      "id": 248,
+      "word": "DEGENERATE",
+      "bangla_meaning": "খারাপমদরক রপ দনওয়া",
+      "english_meaning": "to break down; to deteriorate",
+      "section": "201-250"
+    },
+    {
+      "id": 249,
+      "word": "DELETERIOUS",
+      "bangla_meaning": "হামনকর , কমতকারক , অমনষজনক",
+      "english_meaning": "harmful",
+      "section": "201-250"
+    },
+    {
+      "id": 250,
+      "word": "DELINEATE",
+      "bangla_meaning": "মচমতত করা, বণরনা করা",
+      "english_meaning": "to describe accurately; to draw in outline",
+      "section": "251-300"
+    },
+    {
+      "id": 251,
+      "word": "DELUDE",
+      "bangla_meaning": "পতারণা করা, দভালারনা",
+      "english_meaning": "to deceive",
+      "section": "251-300"
+    },
+    {
+      "id": 252,
+      "word": "DELUGE",
+      "bangla_meaning": "মহাপাবন",
+      "english_meaning": "a food; an inundaton",
+      "section": "251-300"
+    },
+    {
+      "id": 253,
+      "word": "DEMAGOGUE",
+      "bangla_meaning": "জনমপয় দনতা মযমন আররা কমতার জন্ ক ু সংসার ব্বহার করর",
+      "english_meaning": "EN: a leader who uses prejudice to get more power",
+      "section": "251-300"
+    },
+    {
+      "id": 254,
+      "word": "DENIZEN",
+      "bangla_meaning": "অমধবাসী",
+      "english_meaning": "inhabitant",
+      "section": "251-300"
+    },
+    {
+      "id": 255,
+      "word": "DEPRAVITY",
+      "bangla_meaning": "চরম ভষতা বা দুনরমতপরায়ণতা",
+      "english_meaning": "extreme wickedness or corrupton",
+      "section": "251-300"
+    },
+    {
+      "id": 256,
+      "word": "DEPRECATE",
+      "bangla_meaning": "সায় না দদওয়া, অনুরমাদন না করা",
+      "english_meaning": "to express disapproval of",
+      "section": "251-300"
+    },
+    {
+      "id": 257,
+      "word": "DERIDE",
+      "bangla_meaning": "উপহাস করা",
+      "english_meaning": "to ridicule; to laugh at contemptuously",
+      "section": "251-300"
+    },
+    {
+      "id": 258,
+      "word": "DEROGATORY",
+      "bangla_meaning": "অসমানজনক, মযরাদাহামনকর",
+      "english_meaning": "disapproving; degrading",
+      "section": "251-300"
+    },
+    {
+      "id": 259,
+      "word": "DESICCATE",
+      "bangla_meaning": "শষ করা",
+      "english_meaning": "to dry out",
+      "section": "251-300"
+    },
+    {
+      "id": 260,
+      "word": "DESPONDENT",
+      "bangla_meaning": "হতাশ",
+      "english_meaning": "extremely depressed; full of despair",
+      "section": "251-300"
+    },
+    {
+      "id": 261,
+      "word": "DESPOT",
+      "bangla_meaning": "কসরাচারী শাসক, অত্াচারী",
+      "english_meaning": "an absolute ruler; an autocrat",
+      "section": "251-300"
+    },
+    {
+      "id": 262,
+      "word": "DESTITUTE",
+      "bangla_meaning": "মনঃস , সবরসান",
+      "english_meaning": "extremely poor; uterly lacking",
+      "section": "251-300"
+    },
+    {
+      "id": 263,
+      "word": "DESULTORY",
+      "bangla_meaning": "অসংলগ , এরলারমরলা",
+      "english_meaning": "without a plan or purpose; disconnected; random",
+      "section": "251-300"
+    },
+    {
+      "id": 264,
+      "word": "DEXTROUS",
+      "bangla_meaning": "দক (, দচৌকস",
+      "english_meaning": "skillful; adroit",
+      "section": "251-300"
+    },
+    {
+      "id": 265,
+      "word": "DIALECTICAL",
+      "bangla_meaning": "দযৌমকক আরলাচনা সংকান",
+      "english_meaning": "EN: relatng to discussions; relatng to the rules and methods of reasoning; approaching truth in the middle of opposing extremes",
+      "section": "251-300"
+    },
+    {
+      "id": 266,
+      "word": "DICTUM",
+      "bangla_meaning": "আরদশাবলী , নীমতবাক্ , পবচন",
+      "english_meaning": "an authoritatve saying; an adage; a maxim; a proverb",
+      "section": "251-300"
+    },
+    {
+      "id": 267,
+      "word": "DIDACTIC",
+      "bangla_meaning": "মশকামূলক , উপরদশাতক",
+      "english_meaning": "intended to teach; morally instructve; pedantc",
+      "section": "251-300"
+    },
+    {
+      "id": 268,
+      "word": "DIFFIDENT",
+      "bangla_meaning": "আতমবশাসহীন , মদধাগস",
+      "english_meaning": "tmid; lacking in self-conidence",
+      "section": "251-300"
+    },
+    {
+      "id": 269,
+      "word": "DIGRESS",
+      "bangla_meaning": "মূল গমতপথ দথরক সরর যাওয়া, মূল মবষয় দছরড বলা বা দলখা",
+      "english_meaning": "to stray from the main subject",
+      "section": "251-300"
+    },
+    {
+      "id": 270,
+      "word": "DILETTANTE",
+      "bangla_meaning": "মশলকলার অনুরাগী তরব রান ভাসাভাসা, অপটু কমর",
+      "english_meaning": "EN: someone with supericial knowledge of the arts; an amateur; a dabbler",
+      "section": "251-300"
+    },
+    {
+      "id": 271,
+      "word": "DISCERN",
+      "bangla_meaning": "পরভদ বুঝরত পারা",
+      "english_meaning": "to have insight; to see things clearly; to discriminate; to diferentate",
+      "section": "251-300"
+    },
+    {
+      "id": 272,
+      "word": "DISCREET",
+      "bangla_meaning": "মবরবচক , সতক র",
+      "english_meaning": "EN: prudent; judiciously reserved",
+      "section": "251-300"
+    },
+    {
+      "id": 273,
+      "word": "DISCRETE",
+      "bangla_meaning": "সতন , ধারাবামহকতা",
+      "english_meaning": "unconnected; separate; distnct",
+      "section": "251-300"
+    },
+    {
+      "id": 274,
+      "word": "DISCRIMINATE",
+      "bangla_meaning": "আলাদা করা, কবষম্সূচক আচরণ করা",
+      "english_meaning": "to notce or point out the diference between two or more things; to discern; to diferentate",
+      "section": "251-300"
+    },
+    {
+      "id": 275,
+      "word": "DISDAIN",
+      "bangla_meaning": "অনাদর , অবরা , অসমানজনক মরন করা",
+      "english_meaning": "arrogant scorn; contempt",
+      "section": "251-300"
+    },
+    {
+      "id": 276,
+      "word": "DISINTERESTED",
+      "bangla_meaning": "মনমলরপ, পকপাতহীন",
+      "english_meaning": "not taking sides; unbiased",
+      "section": "251-300"
+    },
+    {
+      "id": 277,
+      "word": "DISPARAGE",
+      "bangla_meaning": "সমানহামন করা, তামচল্ করর কথা বলা",
+      "english_meaning": "to belitle; to say uncomplimentary things about, usually in a somewhat indirect way",
+      "section": "251-300"
+    },
+    {
+      "id": 278,
+      "word": "DISPARATE",
+      "bangla_meaning": "মবসদৃশ",
+      "english_meaning": "diferent; incompatble; unequal",
+      "section": "251-300"
+    },
+    {
+      "id": 279,
+      "word": "DISSEMINATE",
+      "bangla_meaning": "ছমডরয় দদওয়া, মবকীণর করা",
+      "english_meaning": "to spread the seeds of something; to scater; to make widely known",
+      "section": "251-300"
+    },
+    {
+      "id": 280,
+      "word": "DISSIPATE",
+      "bangla_meaning": "ছমডরয় দদওয়া বা যাওয়া, নয়ছয় করা",
+      "english_meaning": "to thin out, drif away, or dissolve; to cause to thin out, drif away, or dissolve; to waste or squander",
+      "section": "251-300"
+    },
+    {
+      "id": 281,
+      "word": "DISSOLUTION",
+      "bangla_meaning": "ইমত ঘটারনা, ক ু দ অংরশ ভাগ করর দফলা",
+      "english_meaning": "the breaking up or dissolving of something into parts; disintegraton",
+      "section": "251-300"
+    },
+    {
+      "id": 282,
+      "word": "DISTEND",
+      "bangla_meaning": "সীত হওয়া বা করা",
+      "english_meaning": "to swell; to extend a great deal",
+      "section": "251-300"
+    },
+    {
+      "id": 283,
+      "word": "DISTINGUISH",
+      "bangla_meaning": "পরভদ করা,� াাহর করা, পাথরক্ মনরদরশ করা",
+      "english_meaning": "to tell apart; to cause to stand out",
+      "section": "251-300"
+    },
+    {
+      "id": 284,
+      "word": "DOCILE",
+      "bangla_meaning": "সহজবশ্ , অনুগত , মনরীহ",
+      "english_meaning": "easily taught; obedient; easy to handle",
+      "section": "251-300"
+    },
+    {
+      "id": 285,
+      "word": "DOCTRINAIRE",
+      "bangla_meaning": "পারয়ামগক মবরবচনা ছাডাই মতবাদ আররাপকারী",
+      "english_meaning": "infexibly commited to a doctrine or theory without regard to its practcality; dogmatc",
+      "section": "251-300"
+    },
+    {
+      "id": 286,
+      "word": "DOGMATIC",
+      "bangla_meaning": "যুমকপমাণ ছাডাই উদতভারব বা দজাডকরর উপসামপত",
+      "english_meaning": "EN: arrogantly assertve of unproven ideas; stubbornly claiming that something",
+      "section": "251-300"
+    },
+    {
+      "id": 287,
+      "word": "DOMESTIC",
+      "bangla_meaning": "গৃহপামলত , পামরবার সমমক র ত, মবরদশী নয় এমন",
+      "english_meaning": "EN: having to do with the household or family; not foreign",
+      "section": "251-300"
+    },
+    {
+      "id": 288,
+      "word": "DORMANT",
+      "bangla_meaning": "সুপ , অপকট",
+      "english_meaning": "inactve; as though asleep; asleep",
+      "section": "251-300"
+    },
+    {
+      "id": 289,
+      "word": "DUBIOUS",
+      "bangla_meaning": "মদধাগস",
+      "english_meaning": "j full of doubt; uncertain",
+      "section": "251-300"
+    },
+    {
+      "id": 290,
+      "word": "DUPLICITY",
+      "bangla_meaning": "পতারণা",
+      "english_meaning": "the act of being two-faced; double-dealing; decepton",
+      "section": "251-300"
+    },
+    {
+      "id": 291,
+      "word": "EBULLIENT",
+      "bangla_meaning": "ফ ু মটরতরছ এমন, উরতমজত , অত্তসাহী , উচমসত",
+      "english_meaning": "boiling; bubbling with excitement; exuberant",
+      "section": "251-300"
+    },
+    {
+      "id": 292,
+      "word": "ECCENTRIC",
+      "bangla_meaning": "খাপছাডা, অদুদসভাব",
+      "english_meaning": "not conventonal; a litle kooky; irregular",
+      "section": "251-300"
+    },
+    {
+      "id": 293,
+      "word": "ECLECTIC",
+      "bangla_meaning": "সমস মকছুর ভাল বামছয়া গহন করর এমন, সারগাহী",
+      "english_meaning": "choosing the best from many sources; drawn from many sources",
+      "section": "251-300"
+    },
+    {
+      "id": 294,
+      "word": "EDIFY",
+      "bangla_meaning": "আরলামকত করা; কাউরক কনমতক বা ধমরয় মশকা দদওয়া",
+      "english_meaning": "to enlighten; to instruct, especially in moral or religious maters",
+      "section": "251-300"
+    },
+    {
+      "id": 295,
+      "word": "EFFACE",
+      "bangla_meaning": "উপমবভাগ নষ করা",
+      "english_meaning": "to erase; to rub away the features of",
+      "section": "251-300"
+    },
+    {
+      "id": 296,
+      "word": "EFFUSION",
+      "bangla_meaning": "ভারবাচাস",
+      "english_meaning": "a pouring forth, a sudden and uncontrolled expression of strong emoton",
+      "section": "251-300"
+    },
+    {
+      "id": 297,
+      "word": "EGALITARIAN",
+      "bangla_meaning": "পমতমট মানুরষর সামামজক ও অথরতনমতক সাম্তায় মবশাস করা",
+      "english_meaning": "believing in the social and economic equality of all people",
+      "section": "251-300"
+    },
+    {
+      "id": 298,
+      "word": "EGOCENTRIC",
+      "bangla_meaning": "সাথরপর",
+      "english_meaning": "selish; believing that one is the center of everything",
+      "section": "251-300"
+    },
+    {
+      "id": 299,
+      "word": "EGREGIOUS",
+      "bangla_meaning": "দচারখ পডার মরতা খারাপ বা গরতর, মবমশষ বা উরলখ করার মরতা ভারলা",
+      "english_meaning": "extremely bad; fagrant, remarkably good.",
+      "section": "251-300"
+    },
+    {
+      "id": 300,
+      "word": "ELICIT",
+      "bangla_meaning": "টামনয়া বামহর করা, পকাশ করা",
+      "english_meaning": "to bring out; to call forth",
+      "section": "301-350"
+    },
+    {
+      "id": 301,
+      "word": "ELLIPTICAL",
+      "bangla_meaning": "উপবৃতাকার , শব ঊহ্ থাকার কাররণ অসষ",
+      "english_meaning": "EN: oval; missing a word or words; obscure",
+      "section": "301-350"
+    },
+    {
+      "id": 302,
+      "word": "ELUSIVE",
+      "bangla_meaning": "পতারণা পূণর, অধরা",
+      "english_meaning": "hard to pin down; evasive",
+      "section": "301-350"
+    },
+    {
+      "id": 303,
+      "word": "EMIGRATE",
+      "bangla_meaning": "দদশানরী হওয়া বা করান",
+      "english_meaning": "EN: to leave a country permanently; to expatriate",
+      "section": "301-350"
+    },
+    {
+      "id": 304,
+      "word": "EMINENT",
+      "bangla_meaning": "মহান , মবমশষ",
+      "english_meaning": "wellknown and respected; standing",
+      "section": "301-350"
+    },
+    {
+      "id": 305,
+      "word": "EMPIRICAL",
+      "bangla_meaning": "পারয়ামগক , পরীকামূলক",
+      "english_meaning": "relying on experience or observaton; not merely theoretcal",
+      "section": "301-350"
+    },
+    {
+      "id": 306,
+      "word": "EMULATE",
+      "bangla_meaning": "অনুকরণ করা, অনুকররণর মাধ্রম সমকক অথবা মূল ছামডরয় যাবার দচষা",
+      "english_meaning": "to strive to equal or excel, usually through imitaton",
+      "section": "301-350"
+    },
+    {
+      "id": 307,
+      "word": "ENCROACH",
+      "bangla_meaning": "অনমধকার পরবশ করা",
+      "english_meaning": "to make gradual or stealthy inroads into; to trespass",
+      "section": "301-350"
+    },
+    {
+      "id": 308,
+      "word": "ENDEMIC",
+      "bangla_meaning": "সানীয় , আঞমলক",
+      "english_meaning": "natve; restricted to a partcular region or era; indigenous",
+      "section": "301-350"
+    },
+    {
+      "id": 309,
+      "word": "ENERVATE",
+      "bangla_meaning": "সায়ুহীন বা শমকহীন বা সাহসহীন করা, দুবরল করা",
+      "english_meaning": "to reduce the strength or energy of, especially to do so gradually",
+      "section": "301-350"
+    },
+    {
+      "id": 310,
+      "word": "ENFRANCHISE",
+      "bangla_meaning": "মুক করা, সাধীনতা দদওয়া, দভাট মদবার অমধকার দদওয়া",
+      "english_meaning": "to grant the privileges of citzenship, especially the right to vote",
+      "section": "301-350"
+    },
+    {
+      "id": 311,
+      "word": "ENGENDER",
+      "bangla_meaning": "পসব করা, জন দদওয়া, উত্পাদন করা",
+      "english_meaning": "to bring into existence; to create; to cause",
+      "section": "301-350"
+    },
+    {
+      "id": 312,
+      "word": "ENIGMA",
+      "bangla_meaning": "ধাঁধা , দহ ঁ য়ামল, পরহমলকা",
+      "english_meaning": "a mystery",
+      "section": "301-350"
+    },
+    {
+      "id": 313,
+      "word": "ENORMITY",
+      "bangla_meaning": "ভয়াবহ অন্ায়",
+      "english_meaning": "EN: extreme evil; a hideous ofense; immensity",
+      "section": "301-350"
+    },
+    {
+      "id": 314,
+      "word": "EPHEMERAL",
+      "bangla_meaning": "অলকণসায়ী",
+      "english_meaning": "lastng a very short tme",
+      "section": "301-350"
+    },
+    {
+      "id": 315,
+      "word": "EPIGRAM",
+      "bangla_meaning": "সরস বুমদদীপ ক ু দ কমবতা",
+      "english_meaning": "a brief and usually wity or satrical saying",
+      "section": "301-350"
+    },
+    {
+      "id": 316,
+      "word": "EPITOME",
+      "bangla_meaning": "সংমকপসার বা চুমক অংশ; দকান মকছুর সবরচরয় সুনর উদাহরণ",
+      "english_meaning": "EN: a brief summary that captures the meaning of the whole; the perfect example of something; a paradigm",
+      "section": "301-350"
+    },
+    {
+      "id": 317,
+      "word": "EQUANIMITY",
+      "bangla_meaning": "ধীরতা",
+      "english_meaning": "composure; calm",
+      "section": "301-350"
+    },
+    {
+      "id": 318,
+      "word": "EQUITABLE",
+      "bangla_meaning": "ন্ায্ এবং মনররপক",
+      "english_meaning": "EN: fair",
+      "section": "301-350"
+    },
+    {
+      "id": 319,
+      "word": "EQUIVOCAL",
+      "bangla_meaning": "অসষ(ইচাক ৃ ত); দ্াথরক; অমনমশত",
+      "english_meaning": "ambiguous; intentonally",
+      "section": "301-350"
+    },
+    {
+      "id": 320,
+      "word": "ERUDITE",
+      "bangla_meaning": "পামণত , পামণতাপূণর",
+      "english_meaning": "scholarly; deeply learned",
+      "section": "301-350"
+    },
+    {
+      "id": 321,
+      "word": "ESOTERIC",
+      "bangla_meaning": "গপ , অল করয়কজন মনবরামচত ব্মকরক দশখারনা হয় এমন",
+      "english_meaning": "EN: hard to understand; understood by only a select few; peculiar",
+      "section": "301-350"
+    },
+    {
+      "id": 322,
+      "word": "ESPOUSE",
+      "bangla_meaning": "সমথরন দদওয়া, মববাহ দদওয়া বা করা",
+      "english_meaning": "to support; to advocate",
+      "section": "301-350"
+    },
+    {
+      "id": 323,
+      "word": "ETHEREAL",
+      "bangla_meaning": "অমত সূক, ঈথারময়",
+      "english_meaning": "heavenly; as light and insubstantal as a gas or ether",
+      "section": "301-350"
+    },
+    {
+      "id": 324,
+      "word": "EUPHEMISM",
+      "bangla_meaning": "শমতকটু পরদর পমরবরত র দকামলতর পরদর পরয়াগ",
+      "english_meaning": "EN: a pleasant or inofensive expression used in place of an unpleasant or ofensive one",
+      "section": "301-350"
+    },
+    {
+      "id": 325,
+      "word": "EVANESCENT",
+      "bangla_meaning": "কণসায়ী , মবলীয়মান",
+      "english_meaning": "feetng; vanishing; happening for only the briefest period",
+      "section": "301-350"
+    },
+    {
+      "id": 326,
+      "word": "EXACERBATE",
+      "bangla_meaning": "অমধকতর খারাপ করা",
+      "english_meaning": "to make worse",
+      "section": "301-350"
+    },
+    {
+      "id": 327,
+      "word": "EXACTING",
+      "bangla_meaning": "দামবদার , মছদারনষী , মখমটখরট , খুঁতখুঁরত",
+      "english_meaning": "extremely demanding; difcult; requiring great skill or care",
+      "section": "301-350"
+    },
+    {
+      "id": 328,
+      "word": "EXALT",
+      "bangla_meaning": "উরচ সাপন করা, উনত বা উমনত করা",
+      "english_meaning": "to raise high; to glorify",
+      "section": "301-350"
+    },
+    {
+      "id": 329,
+      "word": "EXASPERATE",
+      "bangla_meaning": "অমতশয় ক ু দ করা, পরকাপ- বৃমদ করা",
+      "english_meaning": "to annoy thoroughly; to make very angry; to try the patence of",
+      "section": "301-350"
+    },
+    {
+      "id": 330,
+      "word": "EXEMPLIFY",
+      "bangla_meaning": "উদাহরণদারা ব্াখ্া করা বা উদাহরণসরপ হওয়া",
+      "english_meaning": "to illustrate by example; to serve as a good example",
+      "section": "301-350"
+    },
+    {
+      "id": 331,
+      "word": "EXHAUSTIVE",
+      "bangla_meaning": "পুঙানুপুঙ, করঠার, পমরপূণর, শমসাধ্",
+      "english_meaning": "thorough; rigorous; complete; painstaking",
+      "section": "301-350"
+    },
+    {
+      "id": 332,
+      "word": "EXHORT",
+      "bangla_meaning": "পরণামদত করা, সমনবরন মমনমত করা",
+      "english_meaning": "to urge strongly; to give a serious warning to",
+      "section": "301-350"
+    },
+    {
+      "id": 333,
+      "word": "EXIGENCY",
+      "bangla_meaning": "অত্াবশ্কতা , সংকট",
+      "english_meaning": "an emergency; an urgency",
+      "section": "301-350"
+    },
+    {
+      "id": 334,
+      "word": "EXISTENTIAL",
+      "bangla_meaning": "অমসত-সমনীয়",
+      "english_meaning": "having to do with existence; having to do with the body of thought called existentalism, which basically holds that human beings are responsible for their own actons but is otherwise too complicated to summarize in a single sentence",
+      "section": "301-350"
+    },
+    {
+      "id": 335,
+      "word": "EXONERATE",
+      "bangla_meaning": "দদাষ দথরক মুমক দদওয়া",
+      "english_meaning": "to free completely from blame; to exculpate; to absolve",
+      "section": "301-350"
+    },
+    {
+      "id": 336,
+      "word": "EXPATRIATE",
+      "bangla_meaning": "মনবরামসত করা(V), মনবরামসত ব্মক(N), দদশত্াগী ব্মক(N)",
+      "english_meaning": "to throw (someone) out of his or her natve land; to move away from one’s natve land; to emigrate",
+      "section": "301-350"
+    },
+    {
+      "id": 337,
+      "word": "EXPEDIENT",
+      "bangla_meaning": "উপরযাগী বা সুমবধাজনক",
+      "english_meaning": "EN: providing an immediate advantage; serving one’s immediate self-interest; practcal",
+      "section": "301-350"
+    },
+    {
+      "id": 338,
+      "word": "EXPEDITE",
+      "bangla_meaning": "তরমনত করা, সহজসাধ্ করা(Adj.)",
+      "english_meaning": "to speed up or ease the progress of",
+      "section": "301-350"
+    },
+    {
+      "id": 339,
+      "word": "EXPLICIT",
+      "bangla_meaning": "সষ , মবশদ , ব্ক",
+      "english_meaning": "clearly and directly expressed",
+      "section": "301-350"
+    },
+    {
+      "id": 340,
+      "word": "EXTOL",
+      "bangla_meaning": "উচপশংসা করা",
+      "english_meaning": "to praise highly; to laud",
+      "section": "301-350"
+    },
+    {
+      "id": 341,
+      "word": "EXTRANEOUS",
+      "bangla_meaning": "অপরয়াজনীয়, অপাসমঙক, অমতমরক",
+      "english_meaning": "unnecessary; irrelevant; extra",
+      "section": "301-350"
+    },
+    {
+      "id": 342,
+      "word": "EXTRAPOLATE",
+      "bangla_meaning": "আরগই জানা(V), পূরবরই দদখা(V), দূরদশরন করা(V)",
+      "english_meaning": "to project or deduce from something known; to infer",
+      "section": "301-350"
+    },
+    {
+      "id": 343,
+      "word": "EXTRICATE",
+      "bangla_meaning": "মবজমডত অবসা হইরত মুক করা, মুক করা",
+      "english_meaning": "to free from difculty",
+      "section": "301-350"
+    },
+    {
+      "id": 344,
+      "word": "EXTROVERT",
+      "bangla_meaning": "বমহমূরখী ব্মক",
+      "english_meaning": "EN: an open, outgoing person; a person whose atenton is focused on others rather than on himself or herself",
+      "section": "301-350"
+    },
+    {
+      "id": 345,
+      "word": "EXULT",
+      "bangla_meaning": "অমতশয় আনন করা, উলমসত হওয়া",
+      "english_meaning": "to rejoice; to celebrate",
+      "section": "301-350"
+    },
+    {
+      "id": 346,
+      "word": "FABRICATION",
+      "bangla_meaning": "জামলয়ামত, কারখানাজাত",
+      "english_meaning": "a lie; something made up",
+      "section": "301-350"
+    },
+    {
+      "id": 347,
+      "word": "FACETIOUS",
+      "bangla_meaning": "মজার , ইয়ারমকরত ভরা",
+      "english_meaning": "humorous; not serious; clumsily humorous, হাস্রসাতক",
+      "section": "301-350"
+    },
+    {
+      "id": 348,
+      "word": "FACILE",
+      "bangla_meaning": "সাবলীল, সহজ, কারজ দক মকন দত মনষন না কররল আররা সুনর হরত পারত",
+      "english_meaning": "EN: fuent; skillful in a supericial way; easy",
+      "section": "301-350"
+    },
+    {
+      "id": 349,
+      "word": "FACTION",
+      "bangla_meaning": "দরলর মরধ্ দছাট অংশ, দলাদমল",
+      "english_meaning": "a group, usually a small part of a larger group, united around some cause; disagreement within an organizaton",
+      "section": "301-350"
+    },
+    {
+      "id": 350,
+      "word": "FARCICAL",
+      "bangla_meaning": "হাস্কর,আজগমব, অবরাপূণর",
+      "english_meaning": "absurd; ludicrous",
+      "section": "351-400"
+    },
+    {
+      "id": 351,
+      "word": "FASTIDIOUS",
+      "bangla_meaning": "খুঁতখুঁরত , অমতসুক রমচসমন",
+      "english_meaning": "EN: metculous; demanding; inicky",
+      "section": "351-400"
+    },
+    {
+      "id": 352,
+      "word": "FATALIST",
+      "bangla_meaning": "অদৃষবাদী (N)",
+      "english_meaning": "someone who believes that future events are already determined and that humans are powerless to change them",
+      "section": "351-400"
+    },
+    {
+      "id": 353,
+      "word": "FATUOUS",
+      "bangla_meaning": "দবাকা-দবাকা, মনরবরারধর মরতা",
+      "english_meaning": "foolish; silly; idiotc",
+      "section": "351-400"
+    },
+    {
+      "id": 354,
+      "word": "FAUNA",
+      "bangla_meaning": "মনমদরষ এলাকা বা যুরগর জাবতীয় পাণীক ু ল, তার তামলকা বা তত্সমমক র ত গন",
+      "english_meaning": "EN: animals",
+      "section": "351-400"
+    },
+    {
+      "id": 355,
+      "word": "FECUND",
+      "bangla_meaning": "ফলপসূ , বহপসূ , উবরর",
+      "english_meaning": "fertle; productve",
+      "section": "351-400"
+    },
+    {
+      "id": 356,
+      "word": "FELICITY",
+      "bangla_meaning": "সুখ, পারদমশরতা, সুরখ থাকা, সুমনবরামচত বা সুপযুক উমক",
+      "english_meaning": "EN: happiness; skillfulness, especially at expressing things; adeptness",
+      "section": "351-400"
+    },
+    {
+      "id": 357,
+      "word": "FERVOR",
+      "bangla_meaning": "ব্গতা, উৎসাহ",
+      "english_meaning": "great warmth or earnestness; ardor; zeal",
+      "section": "351-400"
+    },
+    {
+      "id": 358,
+      "word": "FETTER",
+      "bangla_meaning": "পারয়র দবমড, বমনদশা , পমতবনক , বাধা দদওয়া",
+      "english_meaning": "to restrain; to hamper",
+      "section": "351-400"
+    },
+    {
+      "id": 359,
+      "word": "FIDELITY",
+      "bangla_meaning": "আনুগত্ , মবশসতা (N)",
+      "english_meaning": "faithfulness; loyalty",
+      "section": "351-400"
+    },
+    {
+      "id": 360,
+      "word": "FIGURATIVE",
+      "bangla_meaning": "আলংকামরক , পতীকী",
+      "english_meaning": "based on igures of speech; expressing something in terms usually used for something else; metaphorical",
+      "section": "351-400"
+    },
+    {
+      "id": 361,
+      "word": "FINESSE",
+      "bangla_meaning": "মনপুণতা , দকৌশল বা চাতুমরর আশয় দনওয়া",
+      "english_meaning": "skillful maneuvering; subtlety; crafiness",
+      "section": "351-400"
+    },
+    {
+      "id": 362,
+      "word": "FLAGRANT",
+      "bangla_meaning": "দবপররায়া , পকট , দঘারা , জঘন্",
+      "english_meaning": "glaringly bad; notorious; scandalous",
+      "section": "351-400"
+    },
+    {
+      "id": 363,
+      "word": "FLAUNT",
+      "bangla_meaning": "জামহর করা, দলাক দদখারনা",
+      "english_meaning": "to show of; to display ostentatously",
+      "section": "351-400"
+    },
+    {
+      "id": 364,
+      "word": "FLOUT",
+      "bangla_meaning": "দকারনা মকছুর মবররামধতা করা, দহয় রান করা, উমডরয় দদওয়া",
+      "english_meaning": "to disregard something out of disrespect",
+      "section": "351-400"
+    },
+    {
+      "id": 365,
+      "word": "FOIBLE",
+      "bangla_meaning": "দুবরলতা (N)",
+      "english_meaning": "a minor character faw",
+      "section": "351-400"
+    },
+    {
+      "id": 366,
+      "word": "FOMENT",
+      "bangla_meaning": "উসরক দদওয়া, মদত দদওয়া",
+      "english_meaning": "to str up; to instgate",
+      "section": "351-400"
+    },
+    {
+      "id": 367,
+      "word": "FORBEAR",
+      "bangla_meaning": "পূবরপুরষ , মবরত থাকা, কধযরশীল হওয়া",
+      "english_meaning": "to refrain from; to abstain",
+      "section": "351-400"
+    },
+    {
+      "id": 368,
+      "word": "FOREGO",
+      "bangla_meaning": "ত্াগ করা, মবরত থাকা",
+      "english_meaning": "to do without; to forbear",
+      "section": "351-400"
+    },
+    {
+      "id": 369,
+      "word": "FORSAKE",
+      "bangla_meaning": "পমরত্াগ করা, দবমররয় আসা, সমক র ত্াগ করা",
+      "english_meaning": "to abandon; to renounce; to relinquish",
+      "section": "351-400"
+    },
+    {
+      "id": 370,
+      "word": "FORTUITOUS",
+      "bangla_meaning": "আকমসক (Adj.)",
+      "english_meaning": "accidental; occurring by chance",
+      "section": "351-400"
+    },
+    {
+      "id": 371,
+      "word": "FOUNDER",
+      "bangla_meaning": "ধরস পডা, দভরঙ পডা, পামন মদরয় পূণর করা, পমতষাতা",
+      "english_meaning": "to fail; to collapse; to sink",
+      "section": "351-400"
+    },
+    {
+      "id": 372,
+      "word": "FRATERNAL",
+      "bangla_meaning": "ভাতৃসুলভ",
+      "english_meaning": "like brothers",
+      "section": "351-400"
+    },
+    {
+      "id": 373,
+      "word": "FRENETIC",
+      "bangla_meaning": "মকপ, উনত",
+      "english_meaning": "frantc; frenzied",
+      "section": "351-400"
+    },
+    {
+      "id": 374,
+      "word": "FRUGAL",
+      "bangla_meaning": "মমতব্য়ী",
+      "english_meaning": "economical; penny-pinching",
+      "section": "351-400"
+    },
+    {
+      "id": 375,
+      "word": "FURTIVE",
+      "bangla_meaning": "চুমপচুমপ , দচাররর মরতা",
+      "english_meaning": "secretve; sly",
+      "section": "351-400"
+    },
+    {
+      "id": 376,
+      "word": "FUTILE",
+      "bangla_meaning": "অকাযরকর , মনরথরক",
+      "english_meaning": "useless; hopeless",
+      "section": "351-400"
+    },
+    {
+      "id": 377,
+      "word": "GARRULOUS",
+      "bangla_meaning": "বাচাল , অকারণ বকবক করর এমন",
+      "english_meaning": "EN: talkatve; chaty",
+      "section": "351-400"
+    },
+    {
+      "id": 378,
+      "word": "GAUCHE",
+      "bangla_meaning": "পমরমসমত বা দলাক বুরঝ কথা বলার বা আচরণ করার কমতাবমজরত, কানরানহীন , আনামড",
+      "english_meaning": "unskillful; awkward; maladroit",
+      "section": "351-400"
+    },
+    {
+      "id": 379,
+      "word": "GENRE",
+      "bangla_meaning": "মবরশষত মশলসামহরত্র পকরণগত রীমত, ধরণ , কশলী , দগাত , ঘরানা",
+      "english_meaning": "a type or category, especially of art or writng",
+      "section": "351-400"
+    },
+    {
+      "id": 380,
+      "word": "GENTEEL",
+      "bangla_meaning": "মবনয়ী , সুশীল",
+      "english_meaning": "reined; polite; aristocratc; afectng reinement",
+      "section": "351-400"
+    },
+    {
+      "id": 381,
+      "word": "GESTICULATE",
+      "bangla_meaning": "অঙভমঙ করর দবাঝান",
+      "english_meaning": "EN: to make gestures, especially when speaking or in place of speaking",
+      "section": "351-400"
+    },
+    {
+      "id": 382,
+      "word": "GLUT",
+      "bangla_meaning": "অত্মধক সরবরাহ, পরয়াজরনর দচরয় দবশী সরবরাহ",
+      "english_meaning": "EN: surplus; an overabundance",
+      "section": "351-400"
+    },
+    {
+      "id": 383,
+      "word": "GRANDILOQUENT",
+      "bangla_meaning": "শবঝংক ৃ ত, বাগাডমরপূণর",
+      "english_meaning": "pompous; using a lot of big, fancy words in an atempt to sound impressive",
+      "section": "351-400"
+    },
+    {
+      "id": 384,
+      "word": "GRANDIOSE",
+      "bangla_meaning": "জমকারলা , সাডমর ,আডমর- পধান , জাঁকারলা , সমাররাহপূণর",
+      "english_meaning": "absurdly exaggerated",
+      "section": "351-400"
+    },
+    {
+      "id": 385,
+      "word": "GRATUITOUS",
+      "bangla_meaning": "অতবতমনক , অযামচত সংবাদ",
+      "english_meaning": "EN: given freely",
+      "section": "351-400"
+    },
+    {
+      "id": 386,
+      "word": "GRAVITY",
+      "bangla_meaning": "গামীযর , গরত , পমরমসমতর গরত, ভার , অমভকষর",
+      "english_meaning": "seriousness",
+      "section": "351-400"
+    },
+    {
+      "id": 387,
+      "word": "GREGARIOUS",
+      "bangla_meaning": "যূথচর , যূথচারী , দলমপয়",
+      "english_meaning": "sociable; enjoying the company of others",
+      "section": "351-400"
+    },
+    {
+      "id": 388,
+      "word": "GUILE",
+      "bangla_meaning": "ছলনা , ছলাকলা",
+      "english_meaning": "cunning; duplicity; artulness",
+      "section": "351-400"
+    },
+    {
+      "id": 389,
+      "word": "HACKNEYED",
+      "bangla_meaning": "বহলব্বহত , গতানুগমতক , বসাপচা",
+      "english_meaning": "overused; trite; stale",
+      "section": "351-400"
+    },
+    {
+      "id": 390,
+      "word": "HAPLESS",
+      "bangla_meaning": "ভাগ্হীন , অসুখী",
+      "english_meaning": "unlucky",
+      "section": "351-400"
+    },
+    {
+      "id": 391,
+      "word": "HARBINGER",
+      "bangla_meaning": "বাত র াবাহী দূত, সংরকত",
+      "english_meaning": "a forerunner; a signal of",
+      "section": "351-400"
+    },
+    {
+      "id": 392,
+      "word": "HEDONISM",
+      "bangla_meaning": "দভাগসুখ বা আননই দশয়ঃ মবধান, আননবাদ",
+      "english_meaning": "the pursuit of pleasure as a way of life",
+      "section": "351-400"
+    },
+    {
+      "id": 393,
+      "word": "HEGEMONY",
+      "bangla_meaning": "কতৃর ত, দনতৃত",
+      "english_meaning": "leadership, especially of one naton over another",
+      "section": "351-400"
+    },
+    {
+      "id": 394,
+      "word": "HERESY",
+      "bangla_meaning": "পচমলত মরতর মবরদ মবশাস",
+      "english_meaning": "EN: any belief that is strongly opposed to established beliefs",
+      "section": "351-400"
+    },
+    {
+      "id": 395,
+      "word": "HERMETIC",
+      "bangla_meaning": "বাতাসও ঢুমকরত পারর না এমনভারব রদ",
+      "english_meaning": "EN: impervious to external infuence; airtght",
+      "section": "351-400"
+    },
+    {
+      "id": 396,
+      "word": "HEYDAY",
+      "bangla_meaning": "পরম বা পূণর মবকাশ",
+      "english_meaning": "EN: golden age; prime",
+      "section": "351-400"
+    },
+    {
+      "id": 397,
+      "word": "HIATUS",
+      "bangla_meaning": "ফাঁক (N),মবরমত, মবরচদ (N)",
+      "english_meaning": "a break or interrupton, ofen from work",
+      "section": "351-400"
+    },
+    {
+      "id": 398,
+      "word": "HIERARCHY",
+      "bangla_meaning": "করমাচ দশণীমবভাগ, যাজকতন",
+      "english_meaning": "an organizaton based on rank or degree; pecking order",
+      "section": "351-400"
+    },
+    {
+      "id": 399,
+      "word": "HISTRIONIC",
+      "bangla_meaning": "রঙমঞামভরনতা সংকান, নাটুরক , ভণামমপূণর",
+      "english_meaning": "overly dramatc; theatrical",
+      "section": "351-400"
+    },
+    {
+      "id": 400,
+      "word": "HOMILY",
+      "bangla_meaning": "সাদামসধ ব্াখ্ামূলক ব্াখ্ামূলক ধরমরাপরদশ",
+      "english_meaning": "EN: a sermon",
+      "section": "401-450"
+    },
+    {
+      "id": 401,
+      "word": "HOMOGENEOUS",
+      "bangla_meaning": "সমসত , সমমাত , সমজামতক",
+      "english_meaning": "uniform; made entrely of one thing",
+      "section": "401-450"
+    },
+    {
+      "id": 402,
+      "word": "HUSBANDRY",
+      "bangla_meaning": "ক ৃ মষকাযর, মমতব্ময়তা , সুপমরচালনা",
+      "english_meaning": "thrify management of resources; livestock farming",
+      "section": "401-450"
+    },
+    {
+      "id": 403,
+      "word": "HYPERBOLE",
+      "bangla_meaning": "অমতশরয়ামক",
+      "english_meaning": "an exaggeraton used as a igure of speech; exaggeraton",
+      "section": "401-450"
+    },
+    {
+      "id": 404,
+      "word": "HYPOTHETICAL",
+      "bangla_meaning": "পকমলত (Adj.)",
+      "english_meaning": "uncertain; unproven",
+      "section": "401-450"
+    },
+    {
+      "id": 405,
+      "word": "ICONOCLAST",
+      "bangla_meaning": "জনমপয় ব্মক বা মবশাস বা মতামতরক আকমণ করর দয",
+      "english_meaning": "EN: one who atacks popular beliefs or insttutons",
+      "section": "401-450"
+    },
+    {
+      "id": 406,
+      "word": "IDEOLOGY",
+      "bangla_meaning": "অমধমবদ্া , রানতত",
+      "english_meaning": "a system of social or politcal ideas",
+      "section": "401-450"
+    },
+    {
+      "id": 407,
+      "word": "IDIOSYNCRASY",
+      "bangla_meaning": "মবরশষ অদুত সভাব",
+      "english_meaning": "EN: a peculiarity; an eccentricity",
+      "section": "401-450"
+    },
+    {
+      "id": 408,
+      "word": "IDYLLIC",
+      "bangla_meaning": "পাক ৃ মতক ভারব সুনর, গাম্ দসৌনযর্",
+      "english_meaning": "charming in a rustc way; naturally peaceful",
+      "section": "401-450"
+    },
+    {
+      "id": 409,
+      "word": "IGNOMINY",
+      "bangla_meaning": "সুনামহামন , কলঙ",
+      "english_meaning": "deep disgrace",
+      "section": "401-450"
+    },
+    {
+      "id": 410,
+      "word": "ILLICIT",
+      "bangla_meaning": "অতবধ , মনমষদ ,দব- আইনী",
+      "english_meaning": "illegal; not permited",
+      "section": "401-450"
+    },
+    {
+      "id": 411,
+      "word": "IMMIGRATE",
+      "bangla_meaning": "বসবারসর জন্ দদশানরর আসা, অমভবাসন করা",
+      "english_meaning": "to move permanently to a new country",
+      "section": "401-450"
+    },
+    {
+      "id": 412,
+      "word": "IMMINENT",
+      "bangla_meaning": "আসন",
+      "english_meaning": "just about to happen",
+      "section": "401-450"
+    },
+    {
+      "id": 413,
+      "word": "IMMUTABLE",
+      "bangla_meaning": "অপমরবত র নীয়",
+      "english_meaning": "EN: unchangeable",
+      "section": "401-450"
+    },
+    {
+      "id": 414,
+      "word": "IMPARTIAL",
+      "bangla_meaning": "পকপাতশূন্",
+      "english_meaning": "fair; not favoring one side or the other; unbiased",
+      "section": "401-450"
+    },
+    {
+      "id": 415,
+      "word": "IMPECCABLE",
+      "bangla_meaning": "মনভুর ল, সমূণর মনষাপ",
+      "english_meaning": "EN: fawless; entrely without sin",
+      "section": "401-450"
+    },
+    {
+      "id": 416,
+      "word": "IMPERIAL",
+      "bangla_meaning": "সমরাজ্- সংকান , সামামজ্ক , মহান",
+      "english_meaning": "like an emperor or an empire",
+      "section": "401-450"
+    },
+    {
+      "id": 417,
+      "word": "IMPERVIOUS",
+      "bangla_meaning": "অরভদ্ , মনঃসাড , বমধর , অসংরবদনশীল , অসংরবদী",
+      "english_meaning": "not allowing anything to pass through; impenetrable",
+      "section": "401-450"
+    },
+    {
+      "id": 418,
+      "word": "IMPETUOUS",
+      "bangla_meaning": "অমসর",
+      "english_meaning": "impulsive; extremely impatent",
+      "section": "401-450"
+    },
+    {
+      "id": 419,
+      "word": "IMPLEMENT",
+      "bangla_meaning": "সমাদন করা",
+      "english_meaning": "to carry out",
+      "section": "401-450"
+    },
+    {
+      "id": 420,
+      "word": "IMPOTENT",
+      "bangla_meaning": "কমতাহীন , অসহায় , জরাগস , পুরষতহীন , ধজভঙ",
+      "english_meaning": "powerless; helpless; unable to perform",
+      "section": "401-450"
+    },
+    {
+      "id": 421,
+      "word": "IMPUGN",
+      "bangla_meaning": "বাক্বরল আকমণ করা, সত্তা অসীকার করা",
+      "english_meaning": "to atack, especially to atack the truth or integrity of something",
+      "section": "401-450"
+    },
+    {
+      "id": 422,
+      "word": "INANE",
+      "bangla_meaning": "অথরহীন , অন: সারশূণ্",
+      "english_meaning": "silly; senseless",
+      "section": "401-450"
+    },
+    {
+      "id": 423,
+      "word": "INAUGURATE",
+      "bangla_meaning": "উরদাধন করা",
+      "english_meaning": "to begin ofcially; to induct formally into ofce",
+      "section": "401-450"
+    },
+    {
+      "id": 424,
+      "word": "INCANDESCENT",
+      "bangla_meaning": "তারপাজল , ভাসর , দু্মতময়",
+      "english_meaning": "brilliant; giving of heat or light",
+      "section": "401-450"
+    },
+    {
+      "id": 425,
+      "word": "INCANTATION",
+      "bangla_meaning": "জাদুমন , জাদুমরনর মরতা বারবার উচারণ",
+      "english_meaning": "EN: a chant; the repetton of statements or phrases in a way reminiscent of a chant",
+      "section": "401-450"
+    },
+    {
+      "id": 426,
+      "word": "INCENSE",
+      "bangla_meaning": "রাগারয় দদওয়া",
+      "english_meaning": "to make very angry",
+      "section": "401-450"
+    },
+    {
+      "id": 427,
+      "word": "INCESSANT",
+      "bangla_meaning": "অমবশান",
+      "english_meaning": "unceasing",
+      "section": "401-450"
+    },
+    {
+      "id": 428,
+      "word": "INCIPIENT",
+      "bangla_meaning": "পারমমক, পাথমমক, পূণর মবকমশত নয়",
+      "english_meaning": "beginning; emerging",
+      "section": "401-450"
+    },
+    {
+      "id": 429,
+      "word": "INCISIVE",
+      "bangla_meaning": "কত র নসমথর, তীক ্ ন ও ধারাল",
+      "english_meaning": "EN: cutting right to the heart of the mater",
+      "section": "401-450"
+    },
+    {
+      "id": 430,
+      "word": "INCONGRUOUS",
+      "bangla_meaning": "দবমানান",
+      "english_meaning": "not harmonious; not consistent; not appropriate; not itting in",
+      "section": "401-450"
+    },
+    {
+      "id": 431,
+      "word": "INCORRIGIBLE",
+      "bangla_meaning": "সংরশাধনাতীত , অসংরশাধনী , সংরশাধরনর অতীত, দশাধরারনা যায় না এমন",
+      "english_meaning": "EN: incapable of being reformed",
+      "section": "401-450"
+    },
+    {
+      "id": 432,
+      "word": "INCREMENT",
+      "bangla_meaning": "দবতনবৃমদ, বৃমদ",
+      "english_meaning": "an increase; one in a series of increases",
+      "section": "401-450"
+    },
+    {
+      "id": 433,
+      "word": "INDIFFERENT",
+      "bangla_meaning": "উদাসীন , মনমবরকার, মাঝামামঝ ধররনর, যতহীন",
+      "english_meaning": "not caring one way or the other; apathetc; mediocre",
+      "section": "401-450"
+    },
+    {
+      "id": 434,
+      "word": "INDIGENOUS",
+      "bangla_meaning": "আমদবাসী",
+      "english_meaning": "natve; originatng in that area",
+      "section": "401-450"
+    },
+    {
+      "id": 435,
+      "word": "INDIGENT",
+      "bangla_meaning": "গমরব , দমরদ",
+      "english_meaning": "poor",
+      "section": "401-450"
+    },
+    {
+      "id": 436,
+      "word": "INDIGNANT",
+      "bangla_meaning": "অপমামনত, রাগমনত( সাধারণত অন্ায় মকছু ঘরট যাওয়ার পরর)",
+      "english_meaning": "angry, especially as a result of something unjust or unworthy; insulted",
+      "section": "401-450"
+    },
+    {
+      "id": 437,
+      "word": "INDOLENT",
+      "bangla_meaning": "অলস",
+      "english_meaning": "lazy",
+      "section": "401-450"
+    },
+    {
+      "id": 438,
+      "word": "INDULGENT",
+      "bangla_meaning": "দকামল, পশয়দানকারী",
+      "english_meaning": "lenient; yielding to desire",
+      "section": "401-450"
+    },
+    {
+      "id": 439,
+      "word": "INEFFABLE",
+      "bangla_meaning": "ভাষাতীত , অবণরনীয়",
+      "english_meaning": "incapable of being expressed or described",
+      "section": "401-450"
+    },
+    {
+      "id": 440,
+      "word": "INEPT",
+      "bangla_meaning": "অপাসমঙক , খাপছাডা",
+      "english_meaning": "clumsy; incompetent; gauche",
+      "section": "401-450"
+    },
+    {
+      "id": 441,
+      "word": "INERT",
+      "bangla_meaning": "জড ,পমতররাধ-কমতাহীন, মনমষয়",
+      "english_meaning": "inactve; sluggish; not reactng chemically",
+      "section": "401-450"
+    },
+    {
+      "id": 442,
+      "word": "INEXORABLE",
+      "bangla_meaning": "অপমতররাধ্ , অনমনীয",
+      "english_meaning": "relentless; inevitable; unavoidable",
+      "section": "451-500"
+    },
+    {
+      "id": 443,
+      "word": "INNOCUOUS",
+      "bangla_meaning": "মনরদরাষ (Adj.), কমত করর না এমন(Adj.), অনপকারী (Adj.)",
+      "english_meaning": "harmless; banal",
+      "section": "451-500"
+    },
+    {
+      "id": 444,
+      "word": "INORDINATE",
+      "bangla_meaning": "সাভামবরকর দচরয় অরনক ও অরযৌমকক পমরমারণ দবশী",
+      "english_meaning": "excessive; unreasonable",
+      "section": "451-500"
+    },
+    {
+      "id": 445,
+      "word": "INSATIABLE",
+      "bangla_meaning": "অমতরলাভী , যারক মকছুরতই তৃপ করা যায় না এমন",
+      "english_meaning": "EN: hard or impossible to satsfy; greedy; avaricious",
+      "section": "451-500"
+    },
+    {
+      "id": 446,
+      "word": "INSIDIOUS",
+      "bangla_meaning": "গপভারব অগসর, ছলনাপূণর , মবশাসঘাতকতাপূণর",
+      "english_meaning": "treacherous; sneaky",
+      "section": "451-500"
+    },
+    {
+      "id": 447,
+      "word": "INSINUATE",
+      "bangla_meaning": "আভারস- ইমঙরত বলা, আঁচ দদওয়া, করম করম সুরকৌশরল দকারনা জায়গায় ঢুরক পডা",
+      "english_meaning": "to hint; to creep in",
+      "section": "451-500"
+    },
+    {
+      "id": 448,
+      "word": "INSIPID",
+      "bangla_meaning": "মনরস , তুচ",
+      "english_meaning": "dull; bland; banal",
+      "section": "451-500"
+    },
+    {
+      "id": 449,
+      "word": "INSOLENT",
+      "bangla_meaning": "অমশষ , উদত",
+      "english_meaning": "arrogant; insultng",
+      "section": "451-500"
+    },
+    {
+      "id": 450,
+      "word": "INSTIGATE",
+      "bangla_meaning": "পররামচত করা",
+      "english_meaning": "to provoke; to str up",
+      "section": "451-500"
+    },
+    {
+      "id": 451,
+      "word": "INSULAR",
+      "bangla_meaning": "মবমচন, দীপসংকান দীরপর",
+      "english_meaning": "EN: like an island; isolated",
+      "section": "451-500"
+    },
+    {
+      "id": 452,
+      "word": "INSURGENT",
+      "bangla_meaning": "মবরদাহী (N), রাজরদাহী (Adj.)",
+      "english_meaning": "a rebel; someone who revolts against a government",
+      "section": "451-500"
+    },
+    {
+      "id": 453,
+      "word": "INTEGRAL",
+      "bangla_meaning": "পরয়াজনীয় , দগাটা",
+      "english_meaning": "essental",
+      "section": "451-500"
+    },
+    {
+      "id": 454,
+      "word": "INTEGRATE",
+      "bangla_meaning": "সমূণর করা, একীভূত করা",
+      "english_meaning": "to combine two or more things into a whole",
+      "section": "451-500"
+    },
+    {
+      "id": 455,
+      "word": "INTRACTABLE",
+      "bangla_meaning": "অবাধ্ , একগ ঁ রয়",
+      "english_meaning": "EN: uncontrollable; stubborn; disobedient",
+      "section": "451-500"
+    },
+    {
+      "id": 456,
+      "word": "INTRANSIGENT",
+      "bangla_meaning": "আপসমবমুখ , একররাখা",
+      "english_meaning": "uncompromising; stubborn",
+      "section": "451-500"
+    },
+    {
+      "id": 457,
+      "word": "INTRINSIC",
+      "bangla_meaning": "সহজাত , অনজরাত",
+      "english_meaning": "part of the essental nature of something; inherent",
+      "section": "451-500"
+    },
+    {
+      "id": 458,
+      "word": "INTROSPECTIVE",
+      "bangla_meaning": "অনমুরখ (Adj.)",
+      "english_meaning": "tending to think about oneself; examining one's feelings",
+      "section": "451-500"
+    },
+    {
+      "id": 459,
+      "word": "INUNDATE",
+      "bangla_meaning": "পামবত করা, মনমমজত করা",
+      "english_meaning": "to food; to cover completely with water; to overwhelm",
+      "section": "451-500"
+    },
+    {
+      "id": 460,
+      "word": "INVECTIVE",
+      "bangla_meaning": "মতরসারপূণর ভাষা, কটুমক , মননাবাক্",
+      "english_meaning": "insultng or abusive speech",
+      "section": "451-500"
+    },
+    {
+      "id": 461,
+      "word": "INVETERATE",
+      "bangla_meaning": "অভ্াসগত , দৃঢমূল , বদমূল",
+      "english_meaning": "habitual; irm in habit; deeply rooted",
+      "section": "451-500"
+    },
+    {
+      "id": 462,
+      "word": "IRASCIBLE",
+      "bangla_meaning": "মখটমখরট , মাথাগরম",
+      "english_meaning": "easily angered or provoked; irritable",
+      "section": "451-500"
+    },
+    {
+      "id": 463,
+      "word": "IRONIC",
+      "bangla_meaning": "মবদপাতক, শরবর এমন ব্বহার যা অন্ভারব ব্বহত হরল ভারলা হত",
+      "english_meaning": "EN: meaning the opposite of what you seem to say; using words to mean something other than what they seem to mean",
+      "section": "451-500"
+    },
+    {
+      "id": 464,
+      "word": "IRREVOCABLE",
+      "bangla_meaning": "অপমরবত র নীয়, পত্াহার/ নাকচ করা যায় না যা; চুডান",
+      "english_meaning": "irreversible",
+      "section": "451-500"
+    },
+    {
+      "id": 465,
+      "word": "ITINERANT",
+      "bangla_meaning": "ভাম্মান",
+      "english_meaning": "moving from place to place",
+      "section": "451-500"
+    },
+    {
+      "id": 466,
+      "word": "JUDICIOUS",
+      "bangla_meaning": "রানী , সুমবর , পমরমাণদশর",
+      "english_meaning": "exercising sound judgment",
+      "section": "451-500"
+    },
+    {
+      "id": 467,
+      "word": "JUXTAPOSE",
+      "bangla_meaning": "পাশাপামশ সাপন করা",
+      "english_meaning": "to place side by side",
+      "section": "451-500"
+    },
+    {
+      "id": 468,
+      "word": "KINETIC",
+      "bangla_meaning": "গমতসমমক র ত(Adj.)",
+      "english_meaning": "having to do with moton; lively; actve",
+      "section": "451-500"
+    },
+    {
+      "id": 469,
+      "word": "LABYRINTH",
+      "bangla_meaning": "দগালকধাঁধা",
+      "english_meaning": "a maze; something like a maze",
+      "section": "451-500"
+    },
+    {
+      "id": 470,
+      "word": "LACONIC",
+      "bangla_meaning": "কথা কম বরল এমন",
+      "english_meaning": "EN: using few words, especially to the point of seeming rude",
+      "section": "451-500"
+    },
+    {
+      "id": 471,
+      "word": "LAMENT",
+      "bangla_meaning": "দশাক করা",
+      "english_meaning": "to mourn",
+      "section": "451-500"
+    },
+    {
+      "id": 472,
+      "word": "LAMPOON",
+      "bangla_meaning": "ব্ঙ করা, উপহাস করা",
+      "english_meaning": "to satrize; to mock; to parody",
+      "section": "451-500"
+    },
+    {
+      "id": 473,
+      "word": "LANGUISH",
+      "bangla_meaning": "অবসাদগস হওয়া, দনমতরয় বা মঝমমরয় পডা",
+      "english_meaning": "to become weak, listless, or depressed",
+      "section": "451-500"
+    },
+    {
+      "id": 474,
+      "word": "LARGESS",
+      "bangla_meaning": "দামকণ্, ঔদাযর, বদান্তা",
+      "english_meaning": "generous giving of gifs,generosity, philanthropy",
+      "section": "451-500"
+    },
+    {
+      "id": 475,
+      "word": "LATENT",
+      "bangla_meaning": "পচন , সুপ",
+      "english_meaning": "present but not visible or apparent; potental",
+      "section": "451-500"
+    },
+    {
+      "id": 476,
+      "word": "LAUD",
+      "bangla_meaning": "গণকীত র ন করা, সমত করা",
+      "english_meaning": "to praise; to applaud; to extol; to celebrate",
+      "section": "451-500"
+    },
+    {
+      "id": 477,
+      "word": "LEGACY",
+      "bangla_meaning": "পূবরপুরষরদর কাছ দথরক পুরষানুকরম পাওয়া, উতরামধকার",
+      "english_meaning": "something handed down from the past; a bequest",
+      "section": "451-500"
+    },
+    {
+      "id": 478,
+      "word": "LETHARGY",
+      "bangla_meaning": "কামন , উদ্মহীনতা",
+      "english_meaning": "sluggishness; laziness; drowsiness; indiference",
+      "section": "451-500"
+    },
+    {
+      "id": 479,
+      "word": "LEVITY",
+      "bangla_meaning": "ছ্াবলামম , দছরলমানুমষ , মযরাদারানহীন আচরণ",
+      "english_meaning": "EN: lightness; frivolity; unseriousness",
+      "section": "451-500"
+    },
+    {
+      "id": 480,
+      "word": "LIBEL",
+      "bangla_meaning": "পরমননা , মবরদষপূণর ক ু ত্সা পচার",
+      "english_meaning": "EN: a writen or published falsehood that injures the reputaton of, or defames, someone",
+      "section": "451-500"
+    },
+    {
+      "id": 481,
+      "word": "LITIGATE",
+      "bangla_meaning": "মামলা করা(V), মকদমা করা(V)",
+      "english_meaning": "to try in court; to engage in legal proceedings",
+      "section": "451-500"
+    },
+    {
+      "id": 482,
+      "word": "LOQUACIOUS",
+      "bangla_meaning": "বাচাল",
+      "english_meaning": "talking a lot or too much",
+      "section": "451-500"
+    },
+    {
+      "id": 483,
+      "word": "LUCID",
+      "bangla_meaning": "সচ , সহজরবাধ্",
+      "english_meaning": "clear; easy to understand",
+      "section": "451-500"
+    },
+    {
+      "id": 484,
+      "word": "LUGUBRIOUS",
+      "bangla_meaning": "মবষণ , দশাকাত র",
+      "english_meaning": "EN: exaggeratedly mournful",
+      "section": "451-500"
+    },
+    {
+      "id": 485,
+      "word": "LUMINOUS",
+      "bangla_meaning": "ভাসর, উজল",
+      "english_meaning": "giving of light; glowing; bright",
+      "section": "451-500"
+    },
+    {
+      "id": 486,
+      "word": "MACHINATION",
+      "bangla_meaning": "চকান , ক ু অমভসমন",
+      "english_meaning": "EN: scheming actvity for an evil purpose",
+      "section": "451-500"
+    },
+    {
+      "id": 487,
+      "word": "MAGNANIMOUS",
+      "bangla_meaning": "মহানুভব , উদার",
+      "english_meaning": "forgiving; unresentul; noble in spirit; generous",
+      "section": "451-500"
+    },
+    {
+      "id": 488,
+      "word": "MAGNATE",
+      "bangla_meaning": "অথররগৌররব বা পদরগৌররব পভাবশালী ব্মক",
+      "english_meaning": "EN: a rich, powerful, or very successful businessperson",
+      "section": "451-500"
+    },
+    {
+      "id": 489,
+      "word": "MALAISE",
+      "bangla_meaning": "অসমস",
+      "english_meaning": "a feeling of depression, uneasiness, or queasiness",
+      "section": "451-500"
+    },
+    {
+      "id": 490,
+      "word": "MALFEASANCE",
+      "bangla_meaning": "অতবধ কাজ, ক ু কমর",
+      "english_meaning": "EN: an illegal act, especially by a public ofcial",
+      "section": "451-500"
+    },
+    {
+      "id": 491,
+      "word": "MALIGNANT",
+      "bangla_meaning": "কমতকর, কমতর কারণ",
+      "english_meaning": "EN: causing harm",
+      "section": "451-500"
+    },
+    {
+      "id": 492,
+      "word": "MALINGER",
+      "bangla_meaning": "পীডার ভান করা",
+      "english_meaning": "to pretend to be sick to avoid doing work",
+      "section": "501-550"
+    },
+    {
+      "id": 493,
+      "word": "MALLEABLE",
+      "bangla_meaning": "ঘাতসহ , নমনীয়",
+      "english_meaning": "easy to shape or bend",
+      "section": "501-550"
+    },
+    {
+      "id": 494,
+      "word": "MANDATE",
+      "bangla_meaning": "দভারটর আরগ জনগরণর কারছ দকান দল বা ব্মকর পমতরাপত",
+      "english_meaning": "EN: a command or authorizaton to do something; the will of the voters as expressed by the results of an electon",
+      "section": "501-550"
+    },
+    {
+      "id": 495,
+      "word": "MANIFEST",
+      "bangla_meaning": "সুসষ , সুপষভারব পকাশ করা",
+      "english_meaning": "visible; evident",
+      "section": "501-550"
+    },
+    {
+      "id": 496,
+      "word": "MANIFESTO",
+      "bangla_meaning": "ইসাহার (N), ম্ামনরফরসা (N), দঘাষণা - পত (N)",
+      "english_meaning": "a public declaraton of beliefs or principles, usually politcal ones",
+      "section": "501-550"
+    },
+    {
+      "id": 497,
+      "word": "MARSHAL",
+      "bangla_meaning": "একমতত করা, সাজারনা, পমরচামলত করা, দসনাপমত",
+      "english_meaning": "to arrange in order; to gather together for the purpose of doing something",
+      "section": "501-550"
+    },
+    {
+      "id": 498,
+      "word": "MARTIAL",
+      "bangla_meaning": "যুদ মবষয়ক, যুদমপয় , সামমরক",
+      "english_meaning": "warlike; having to do with combat",
+      "section": "501-550"
+    },
+    {
+      "id": 499,
+      "word": "MARTYR",
+      "bangla_meaning": "শহীদ , শহীদররপ হত্া করা",
+      "english_meaning": "someone who gives up his or her life in pursuit of a cause, especially a religious one; one who sufers for a cause; one who makes a show of sufering in order to arouse sympathy",
+      "section": "501-550"
+    },
+    {
+      "id": 500,
+      "word": "MATRICULATE",
+      "bangla_meaning": "ছাতররপ মবশমবদ্ালরয় ভরমত করারনা বা ভরমত হওয়া",
+      "english_meaning": "to enroll, especially at a college",
+      "section": "501-550"
+    },
+    {
+      "id": 501,
+      "word": "MAUDLIN",
+      "bangla_meaning": "মছঁ ঁ চকাঁদুরন, অধর মাতাল, মনরবরাধ , মূখর , ভাবপবণ",
+      "english_meaning": "silly and overly sentmental",
+      "section": "501-550"
+    },
+    {
+      "id": 502,
+      "word": "MAVERICK",
+      "bangla_meaning": "ভবঘুরর , যাযাবর",
+      "english_meaning": "a nonconformist; a rebel",
+      "section": "501-550"
+    },
+    {
+      "id": 503,
+      "word": "MAXIM",
+      "bangla_meaning": "নীমতবচন , পবাদবাক্",
+      "english_meaning": "a fundamental principle; an old saying",
+      "section": "501-550"
+    },
+    {
+      "id": 504,
+      "word": "MEDIATE",
+      "bangla_meaning": "মধ্সতা করা",
+      "english_meaning": "to help setle diferences",
+      "section": "501-550"
+    },
+    {
+      "id": 505,
+      "word": "MELLIFLUOUS",
+      "bangla_meaning": "মধুপদ",
+      "english_meaning": "sweetly fowing",
+      "section": "501-550"
+    },
+    {
+      "id": 506,
+      "word": "MENDACIOUS",
+      "bangla_meaning": "অসত্ , মমথ্াবাদী",
+      "english_meaning": "lying; dishonest",
+      "section": "501-550"
+    },
+    {
+      "id": 507,
+      "word": "MENDICANT",
+      "bangla_meaning": "মভকাজীবী , মভকাজীবী সন্াসী",
+      "english_meaning": "a beggar",
+      "section": "501-550"
+    },
+    {
+      "id": 508,
+      "word": "MENTOR",
+      "bangla_meaning": "মবর ও মবশস পরামশরদাতা",
+      "english_meaning": "a teacher, tutor, counselor, or coach; especially in business, an experienced person who shows an inexperienced person the ropes",
+      "section": "501-550"
+    },
+    {
+      "id": 509,
+      "word": "MERCENARY",
+      "bangla_meaning": "অথর বা পুরসাররর জন্ কাজ কমররতরছ এমন, দবতনরভাগী , মবরদশী কসন্দরল কমররত দবতনরভাগী কসমনক",
+      "english_meaning": "EN: a hired soldier; someone who will do anything for money",
+      "section": "501-550"
+    },
+    {
+      "id": 510,
+      "word": "MERCURIAL",
+      "bangla_meaning": "চপল (",
+      "english_meaning": "Adj.), পমরবত র নশীলEN: emotonally unpredictable; rapidly changing in mood",
+      "section": "501-550"
+    },
+    {
+      "id": 511,
+      "word": "METAMORPHOSIS",
+      "bangla_meaning": "জাদুকরী রপানর, আকমসক পমরবত র ন",
+      "english_meaning": "EN: a magical change in form; a striking or sudden change",
+      "section": "501-550"
+    },
+    {
+      "id": 512,
+      "word": "MICROCOSM",
+      "bangla_meaning": "ক ু দ জগৎ, ক ু দ পৃমথবী, মনুষ্",
+      "english_meaning": "the world in miniature",
+      "section": "501-550"
+    },
+    {
+      "id": 513,
+      "word": "MILIEU",
+      "bangla_meaning": "পমররবশ",
+      "english_meaning": "environment; surroundings",
+      "section": "501-550"
+    },
+    {
+      "id": 514,
+      "word": "MINUSCULE",
+      "bangla_meaning": "অণুমাত",
+      "english_meaning": "very tny",
+      "section": "501-550"
+    },
+    {
+      "id": 515,
+      "word": "MISANTHROPIC",
+      "bangla_meaning": "মানুষ্রদষী",
+      "english_meaning": "hatng mankind",
+      "section": "501-550"
+    },
+    {
+      "id": 516,
+      "word": "MITIGATE",
+      "bangla_meaning": "তীবতা হাস করা, সহনীয় করর দতালা",
+      "english_meaning": "to moderate the efect of something",
+      "section": "501-550"
+    },
+    {
+      "id": 517,
+      "word": "MOLLIFY",
+      "bangla_meaning": "দকামল করা, পশমমত কারা, শান করা",
+      "english_meaning": "to sofen; to soothe; to pacify",
+      "section": "501-550"
+    },
+    {
+      "id": 518,
+      "word": "MONOLITHIC",
+      "bangla_meaning": "শধু মাত একমট পাথর খরন পসত, (Adj.)",
+      "english_meaning": "massive, solid, uniform, and unyielding",
+      "section": "501-550"
+    },
+    {
+      "id": 519,
+      "word": "MORIBUND",
+      "bangla_meaning": "মৃতপায় , ধংরসানুখ",
+      "english_meaning": "dying",
+      "section": "501-550"
+    },
+    {
+      "id": 520,
+      "word": "MOROSE",
+      "bangla_meaning": "মবষণ , রক , দগামডা মুখ",
+      "english_meaning": "EN: gloomy; sullen",
+      "section": "501-550"
+    },
+    {
+      "id": 521,
+      "word": "MORTIFY",
+      "bangla_meaning": "অপমামনত করা",
+      "english_meaning": "to humiliate",
+      "section": "501-550"
+    },
+    {
+      "id": 522,
+      "word": "MUNDANE",
+      "bangla_meaning": "পামথরব , জাগমতক",
+      "english_meaning": "ordinary; prety boring; not heavenly and eternal",
+      "section": "501-550"
+    },
+    {
+      "id": 523,
+      "word": "MUNIFICENT",
+      "bangla_meaning": "উদার , বদান্তা",
+      "english_meaning": "very generous; lavish",
+      "section": "501-550"
+    },
+    {
+      "id": 524,
+      "word": "MYOPIA",
+      "bangla_meaning": "দৃমষকীণতা",
+      "english_meaning": "nearsightedness; lack of foresight",
+      "section": "501-550"
+    },
+    {
+      "id": 525,
+      "word": "MYRIAD",
+      "bangla_meaning": "অগণ্ , অগমণত সংখ্া",
+      "english_meaning": "a huge number",
+      "section": "501-550"
+    },
+    {
+      "id": 526,
+      "word": "NARCISSISM",
+      "bangla_meaning": "আতমুগতা , আতমগতা , আতরমত",
+      "english_meaning": "excessive love of one's body or oneself",
+      "section": "501-550"
+    },
+    {
+      "id": 527,
+      "word": "NEBULOUS",
+      "bangla_meaning": "ক ু য়াশাচন, অসষ",
+      "english_meaning": "vague; hazy; indistnct",
+      "section": "501-550"
+    },
+    {
+      "id": 528,
+      "word": "NEFARIOUS",
+      "bangla_meaning": "শয়তারনর মত, অসাধু, কপশামচক, অমতমন",
+      "english_meaning": "evil; fagrantly wicked",
+      "section": "501-550"
+    },
+    {
+      "id": 529,
+      "word": "NEOLOGISM",
+      "bangla_meaning": "নতুন নতুন শরবর মনমরাণ ও পরয়াগ",
+      "english_meaning": "EN: a new word or phrase; a new usage of a word",
+      "section": "501-550"
+    },
+    {
+      "id": 530,
+      "word": "NEPOTISM",
+      "bangla_meaning": "সজনরপাষণ",
+      "english_meaning": "showing favoritsm to friends or family in business or politcs",
+      "section": "501-550"
+    },
+    {
+      "id": 531,
+      "word": "NIHILISM",
+      "bangla_meaning": "এটা একধররণর মবশাস, দয মবশাস অনুযায়ী মরন করা হয় পৃমথবীরত দকান কনমতক মূল্রবাধ বরল মকছু দনই",
+      "english_meaning": "EN: the belief that there are no values or morals in the universe",
+      "section": "501-550"
+    },
+    {
+      "id": 532,
+      "word": "NOMINAL",
+      "bangla_meaning": "নামত , নারমমাত , তথাকমথত",
+      "english_meaning": "in name only; insigniicant;",
+      "section": "501-550"
+    },
+    {
+      "id": 533,
+      "word": "NOSTALGIA",
+      "bangla_meaning": "সৃমতকাতরতা",
+      "english_meaning": "sentmental longing for the past; homesickness",
+      "section": "501-550"
+    },
+    {
+      "id": 534,
+      "word": "NOTORIOUS",
+      "bangla_meaning": "ক ু খ্াত",
+      "english_meaning": "EN: famous for something bad",
+      "section": "501-550"
+    },
+    {
+      "id": 535,
+      "word": "NOVEL",
+      "bangla_meaning": "নতুন, উপন্াস , নরভল",
+      "english_meaning": "new; original",
+      "section": "501-550"
+    },
+    {
+      "id": 536,
+      "word": "NOXIOUS",
+      "bangla_meaning": "কমতকর , হামনকর",
+      "english_meaning": "harmful; ofensive",
+      "section": "501-550"
+    },
+    {
+      "id": 537,
+      "word": "NUANCE",
+      "bangla_meaning": "অমত সূক তারতম্(N), সামান্ পাথরক্(N)",
+      "english_meaning": "a subtle diference or distncton",
+      "section": "501-550"
+    },
+    {
+      "id": 538,
+      "word": "OBDURATE",
+      "bangla_meaning": "অনমনীয় , একগ ঁ রয়",
+      "english_meaning": "EN: stubborn and insensitve",
+      "section": "501-550"
+    },
+    {
+      "id": 539,
+      "word": "OBFUSCATE",
+      "bangla_meaning": "মবভান করা, ঘাবরড দদওয়া",
+      "english_meaning": "to darken; to confuse; to make confusing",
+      "section": "501-550"
+    },
+    {
+      "id": 540,
+      "word": "OBLIQUE",
+      "bangla_meaning": "বক , মতযরক ্(Adj.)",
+      "english_meaning": "indirect; at an angle",
+      "section": "501-550"
+    },
+    {
+      "id": 541,
+      "word": "OBLIVION",
+      "bangla_meaning": "ভুরল যাওয়া, মবসরণ , মবসৃমত",
+      "english_meaning": "total forgetulness; the state of being forgoten",
+      "section": "501-550"
+    },
+    {
+      "id": 542,
+      "word": "OBSCURE",
+      "bangla_meaning": "অনকার , আবছা , ম্াডরমরড , অমনমদরষ",
+      "english_meaning": "unknown; hard to understand; dark",
+      "section": "551-600"
+    },
+    {
+      "id": 543,
+      "word": "OBSEQUIOUS",
+      "bangla_meaning": "পা চাঁটা, দখাশামুরদ , কীতদাসতুল্",
+      "english_meaning": "fawning; subservient; sucking up to",
+      "section": "551-600"
+    },
+    {
+      "id": 544,
+      "word": "OBTUSE",
+      "bangla_meaning": "দভাঁতা, মনরবরাধ",
+      "english_meaning": "insensitve; blockheaded",
+      "section": "551-600"
+    },
+    {
+      "id": 545,
+      "word": "OFFICIOUS",
+      "bangla_meaning": "গাঁরয় পরড সাহায্ কররত আগহী",
+      "english_meaning": "annoyingly eager to help or advise",
+      "section": "551-600"
+    },
+    {
+      "id": 546,
+      "word": "ONEROUS",
+      "bangla_meaning": "গরভার , দকশকর",
+      "english_meaning": "burdensome; oppressive",
+      "section": "551-600"
+    },
+    {
+      "id": 547,
+      "word": "OPAQUE",
+      "bangla_meaning": "অসচ, দুরবরাধ্, অসষ",
+      "english_meaning": "impossible to see through; impossible to understand",
+      "section": "551-600"
+    },
+    {
+      "id": 548,
+      "word": "OPULENT",
+      "bangla_meaning": "ঐশযরশালী",
+      "english_meaning": "luxurious",
+      "section": "551-600"
+    },
+    {
+      "id": 549,
+      "word": "ORTHODOX",
+      "bangla_meaning": "পথাসমত , সনাতন , দগাঁডা",
+      "english_meaning": "conventonal; adhering to established principles or doctrines, especially in religion; by the book",
+      "section": "551-600"
+    },
+    {
+      "id": 550,
+      "word": "OSTENSIBLE",
+      "bangla_meaning": "নারমমাত",
+      "english_meaning": "apparent(but misleading); professed",
+      "section": "551-600"
+    },
+    {
+      "id": 551,
+      "word": "OSTENTATIOUS",
+      "bangla_meaning": "দৃমষ আকষররনর জন্ মনমমরত",
+      "english_meaning": "excessively conspicuous; showing of",
+      "section": "551-600"
+    },
+    {
+      "id": 552,
+      "word": "PACIFY",
+      "bangla_meaning": "শান করা",
+      "english_meaning": "to calm someone down; to placate",
+      "section": "551-600"
+    },
+    {
+      "id": 553,
+      "word": "PAINSTAKING",
+      "bangla_meaning": "একান যতশীল, কষসমহষ ু",
+      "english_meaning": "extremely careful; taking pains",
+      "section": "551-600"
+    },
+    {
+      "id": 554,
+      "word": "PALLIATE",
+      "bangla_meaning": "আংমশক লাঘব করা",
+      "english_meaning": "to relieve or alleviate something without getting rid of the problem; to assuage; to mitgate",
+      "section": "551-600"
+    },
+    {
+      "id": 555,
+      "word": "PALPABLE",
+      "bangla_meaning": "সষর করা যায় এমন, অনুভব করা যায় এমন",
+      "english_meaning": "EN: capable of being touched; obvious; tangible",
+      "section": "551-600"
+    },
+    {
+      "id": 556,
+      "word": "PALTRY",
+      "bangla_meaning": "নগণ্, মূল্হীন",
+      "english_meaning": "insigniicant; worthless",
+      "section": "551-600"
+    },
+    {
+      "id": 557,
+      "word": "PANACEA",
+      "bangla_meaning": "সবরররাগহর ঔষধ",
+      "english_meaning": "EN: something that cures everything",
+      "section": "551-600"
+    },
+    {
+      "id": 558,
+      "word": "PARADIGM",
+      "bangla_meaning": "উদাহরণ , দৃষান",
+      "english_meaning": "a model or example",
+      "section": "551-600"
+    },
+    {
+      "id": 559,
+      "word": "PARADOX",
+      "bangla_meaning": "যা মনরজই মনরজর মবররাধী",
+      "english_meaning": "a true statement or phenomenon that nonetheless seems to contradict itself; an untrue statement or phenomenon that nonetheless seems logical",
+      "section": "551-600"
+    },
+    {
+      "id": 560,
+      "word": "PAROCHIAL",
+      "bangla_meaning": "সংকীণর মরনাভাব",
+      "english_meaning": "EN: narrow or conined in point of view; provincial",
+      "section": "551-600"
+    },
+    {
+      "id": 561,
+      "word": "PARODY",
+      "bangla_meaning": "লামলকা , প্ারমড",
+      "english_meaning": "a satrical imitaton",
+      "section": "551-600"
+    },
+    {
+      "id": 562,
+      "word": "PARSIMONIOUS",
+      "bangla_meaning": "মহসামব , ক ৃ পণসভাবী",
+      "english_meaning": "stngy",
+      "section": "551-600"
+    },
+    {
+      "id": 563,
+      "word": "PARTISAN",
+      "bangla_meaning": "পক অবলমন করা",
+      "english_meaning": "one who supports a partcular person, cause, or idea",
+      "section": "551-600"
+    },
+    {
+      "id": 564,
+      "word": "PATENT",
+      "bangla_meaning": "সষ, অমধকারপাপ",
+      "english_meaning": "obvious",
+      "section": "551-600"
+    },
+    {
+      "id": 565,
+      "word": "PATERNAL",
+      "bangla_meaning": "মপতৃ সংকান, মপতার মত",
+      "english_meaning": "EN: fatherly; fatherlike",
+      "section": "551-600"
+    },
+    {
+      "id": 566,
+      "word": "PATHOLOGY",
+      "bangla_meaning": "দরাগমবদ্া , মবকারতত",
+      "english_meaning": "the science of diseases",
+      "section": "551-600"
+    },
+    {
+      "id": 567,
+      "word": "PATRIARCH",
+      "bangla_meaning": "পমরবাররর পধান পুরষ, দগাষপমত",
+      "english_meaning": "the male head of a family or tribe",
+      "section": "551-600"
+    },
+    {
+      "id": 568,
+      "word": "PATRICIAN",
+      "bangla_meaning": "সমান ব্মক, অমভজাত বা সমান সমদায়গত",
+      "english_meaning": "EN: a person of noble birth; an aristocrat",
+      "section": "551-600"
+    },
+    {
+      "id": 569,
+      "word": "PATRONIZE",
+      "bangla_meaning": "সমথরন করা, পৃষরপাষকতা করা(V)",
+      "english_meaning": "to treat as an inferior; to condescend to",
+      "section": "551-600"
+    },
+    {
+      "id": 570,
+      "word": "PAUCITY",
+      "bangla_meaning": "সংখ্ার বা পমরমারণ সলতা",
+      "english_meaning": "scarcity",
+      "section": "551-600"
+    },
+    {
+      "id": 571,
+      "word": "PECCADILLO",
+      "bangla_meaning": "তুচ দদাষ",
+      "english_meaning": "EN: a minor ofense",
+      "section": "551-600"
+    },
+    {
+      "id": 572,
+      "word": "PEDANTIC",
+      "bangla_meaning": "মবরমককর ভারব পামনত্পূণর; পমণতসুলভ মকন ভানপূণর",
+      "english_meaning": "boringly scholarly or academic",
+      "section": "551-600"
+    },
+    {
+      "id": 573,
+      "word": "PEDESTRIAN",
+      "bangla_meaning": "পদযাতী , দমধাশন্",
+      "english_meaning": "unimaginatve; banal",
+      "section": "551-600"
+    },
+    {
+      "id": 574,
+      "word": "PEJORATIVE",
+      "bangla_meaning": "ঋণাতক শব, মযরদাহামনকর",
+      "english_meaning": "negatve; disparaging",
+      "section": "551-600"
+    },
+    {
+      "id": 575,
+      "word": "PENCHANT",
+      "bangla_meaning": "দঝাঁক , পছন , রমচ",
+      "english_meaning": "a strong taste or liking for something; a predilecton",
+      "section": "551-600"
+    },
+    {
+      "id": 576,
+      "word": "PENITENT",
+      "bangla_meaning": "অনুতপ",
+      "english_meaning": "sorry; repentant; contrite",
+      "section": "551-600"
+    },
+    {
+      "id": 577,
+      "word": "PENSIVE",
+      "bangla_meaning": "মচনামনমগ , মচনাশীল , মবষণ",
+      "english_meaning": "thoughtul and sad",
+      "section": "551-600"
+    },
+    {
+      "id": 578,
+      "word": "PEREMPTORY",
+      "bangla_meaning": "অবশ্ পালনীয়; চুডান আরদশ পূণর",
+      "english_meaning": "inal; categorical; dictatorial",
+      "section": "551-600"
+    },
+    {
+      "id": 579,
+      "word": "PERENNIAL",
+      "bangla_meaning": "বষরজীবী",
+      "english_meaning": "contnual; happening again and again or year afer year",
+      "section": "551-600"
+    },
+    {
+      "id": 580,
+      "word": "PERFIDY",
+      "bangla_meaning": "মবশাসঘাতকতা",
+      "english_meaning": "treachery",
+      "section": "551-600"
+    },
+    {
+      "id": 581,
+      "word": "PERFUNCTORY",
+      "bangla_meaning": "দযমন- দতমনভারব ক ৃ ত; আনমরকতাশূন্",
+      "english_meaning": "unenthusiastc; careless",
+      "section": "551-600"
+    },
+    {
+      "id": 582,
+      "word": "PERIPATETIC",
+      "bangla_meaning": "এরকর পর এক ভমণরত, পযরটক",
+      "english_meaning": "wandering; traveling contnually; itnerant",
+      "section": "551-600"
+    },
+    {
+      "id": 583,
+      "word": "PERIPHERY",
+      "bangla_meaning": "দচৌহমদ , পমরমধ",
+      "english_meaning": "the outside edge of something",
+      "section": "551-600"
+    },
+    {
+      "id": 584,
+      "word": "PERJURY",
+      "bangla_meaning": "মমথ্া হলফ, শপথভঙ",
+      "english_meaning": "lying under oath",
+      "section": "551-600"
+    },
+    {
+      "id": 585,
+      "word": "PERMEATE",
+      "bangla_meaning": "মছদসমূরহর মভতর মদয়া পমবষ করান, পমরব্াপ করা, ছডাইয়া পডা",
+      "english_meaning": "to spread or seep through; to penetrate",
+      "section": "551-600"
+    },
+    {
+      "id": 586,
+      "word": "PERNICIOUS",
+      "bangla_meaning": "সবরনাশা , মারাতক",
+      "english_meaning": "deadly; extremely evil",
+      "section": "551-600"
+    },
+    {
+      "id": 587,
+      "word": "PERQUISITE",
+      "bangla_meaning": "উপমর",
+      "english_meaning": "a privilege that goes along with a job; a \"perk\"",
+      "section": "551-600"
+    },
+    {
+      "id": 588,
+      "word": "PERTINENT",
+      "bangla_meaning": "পাসমঙক, যথাযথ",
+      "english_meaning": "relevant; dealing with the mater at hand",
+      "section": "551-600"
+    },
+    {
+      "id": 589,
+      "word": "PERTURB",
+      "bangla_meaning": "ভদভারব জালাতন করা",
+      "english_meaning": "to disturb greatly",
+      "section": "551-600"
+    },
+    {
+      "id": 590,
+      "word": "PERUSE",
+      "bangla_meaning": "গভীর মনরযারগর সারথ পডা, পুঙানুপুঙররপ পরীকা করা",
+      "english_meaning": "to read carefully",
+      "section": "551-600"
+    },
+    {
+      "id": 591,
+      "word": "PERVADE",
+      "bangla_meaning": "পমরব্াপ করা",
+      "english_meaning": "to spread throughout",
+      "section": "551-600"
+    },
+    {
+      "id": 592,
+      "word": "PETULANT",
+      "bangla_meaning": "মখটমখরট, কধযর্হীন",
+      "english_meaning": "rude; cranky; ill-tempered",
+      "section": "601-650"
+    },
+    {
+      "id": 593,
+      "word": "PHILANTHROPY",
+      "bangla_meaning": "নরমহততষণা; মবশরপম; মানবপীমত",
+      "english_meaning": "love of mankind, especially by doing good deeds; altruism; magnanimity, muniicence",
+      "section": "601-650"
+    },
+    {
+      "id": 594,
+      "word": "PHILISTINE",
+      "bangla_meaning": "সঙীণরমনা ব্মক, সুমশকামবহীন ব্ামক",
+      "english_meaning": "EN: a smugly ignorant person with no appreciaton of intellectual or artstc maters",
+      "section": "601-650"
+    },
+    {
+      "id": 595,
+      "word": "PIOUS",
+      "bangla_meaning": "ধামমরক (Adj.)",
+      "english_meaning": "reverent or devout; outwardly (and sometmes falsely) reverent or devout; hypocritcal",
+      "section": "601-650"
+    },
+    {
+      "id": 596,
+      "word": "PIVOTAL",
+      "bangla_meaning": "অত্ন গরতপূণর",
+      "english_meaning": "crucial",
+      "section": "601-650"
+    },
+    {
+      "id": 597,
+      "word": "PLACATE",
+      "bangla_meaning": "শান করা(V)",
+      "english_meaning": "to pacify; to appease; to soothe",
+      "section": "601-650"
+    },
+    {
+      "id": 598,
+      "word": "PLAINTIVE",
+      "bangla_meaning": "দু: খপূণর",
+      "english_meaning": "expressing sadness or sorrow",
+      "section": "601-650"
+    },
+    {
+      "id": 599,
+      "word": "PLATITUDE",
+      "bangla_meaning": "গতানুগমতক মামুমল মনব্; মশকনীয় মকন মবরমককর মনব্",
+      "english_meaning": "a dull or trite remark; a cliche",
+      "section": "601-650"
+    },
+    {
+      "id": 600,
+      "word": "PLEBEIAN",
+      "bangla_meaning": "সাধারণ, ইতর",
+      "english_meaning": "common; vulgar; low-class",
+      "section": "601-650"
+    },
+    {
+      "id": 601,
+      "word": "PLETHORA",
+      "bangla_meaning": "আমধক্",
+      "english_meaning": "an excess",
+      "section": "601-650"
+    },
+    {
+      "id": 602,
+      "word": "POIGNANT",
+      "bangla_meaning": "মমররভদী, শামণত, মবচকণ, সূক",
+      "english_meaning": "painfully emotonal; extremely moving; sharp or astute",
+      "section": "601-650"
+    },
+    {
+      "id": 603,
+      "word": "POLARIZE",
+      "bangla_meaning": "দুই মবপরীত দমরর বা পারনর পমত আক ৃ ষ করান অথবা হওয়া",
+      "english_meaning": "to break up into opposing factons or groupings",
+      "section": "601-650"
+    },
+    {
+      "id": 604,
+      "word": "POLEMIC",
+      "bangla_meaning": "দকান মকছু আকমরণ বা খনন কররত শমকশালী যুমক",
+      "english_meaning": "EN: a powerful argument ofen made to atack or refute a controversial issue",
+      "section": "601-650"
+    },
+    {
+      "id": 605,
+      "word": "PONDEROUS",
+      "bangla_meaning": "ভারী , পকাণ , দুবরহ",
+      "english_meaning": "so large as to be clumsy; massive; dull",
+      "section": "601-650"
+    },
+    {
+      "id": 606,
+      "word": "PORTENT",
+      "bangla_meaning": "ভমবষ্রতর পূবরলকণ, অশভ পূবরলকণ",
+      "english_meaning": "EN: an omen; a sign of something coming in the future",
+      "section": "601-650"
+    },
+    {
+      "id": 607,
+      "word": "POSTULATE",
+      "bangla_meaning": "সীকাযর, দামব করা",
+      "english_meaning": "something accepted as true without proof; an axiom",
+      "section": "601-650"
+    },
+    {
+      "id": 608,
+      "word": "PRAGMATIC",
+      "bangla_meaning": "পারয়ামগক",
+      "english_meaning": "practcal; down-to-earth; based on experience rather than theory",
+      "section": "601-650"
+    },
+    {
+      "id": 609,
+      "word": "PRECEDENT",
+      "bangla_meaning": "অতীরতর উদাহরণ বা নমজর",
+      "english_meaning": "EN: an earlier example or model of something",
+      "section": "601-650"
+    },
+    {
+      "id": 610,
+      "word": "PRECEPT",
+      "bangla_meaning": "কমরমবমধ, নীমত",
+      "english_meaning": "a rule to live by; a principle establishing a certain kind of acton or behavior; a maxim",
+      "section": "601-650"
+    },
+    {
+      "id": 611,
+      "word": "PRECIPITATE",
+      "bangla_meaning": "তরামনত করা(পশাতমদরক), হঠাত করর ঘটারনা",
+      "english_meaning": "to cause to happen abruptly",
+      "section": "601-650"
+    },
+    {
+      "id": 612,
+      "word": "PRECIPITOUS",
+      "bangla_meaning": "অত্ন খাঁডা",
+      "english_meaning": "steep",
+      "section": "601-650"
+    },
+    {
+      "id": 613,
+      "word": "PRECLUDE",
+      "bangla_meaning": "পমতররাধ করা(V), মনবারণ করা(V)",
+      "english_meaning": "to prevent something from ever happening",
+      "section": "601-650"
+    },
+    {
+      "id": 614,
+      "word": "PRECURSOR",
+      "bangla_meaning": "অগদূত , পূবরগামী বা পূবরবতর ব্মক, ঘটনামদর পূবরাভাস",
+      "english_meaning": "EN: forerunner; something that goes before and antcipates or paves the way for whatever it is that follows",
+      "section": "601-650"
+    },
+    {
+      "id": 615,
+      "word": "PREDILECTION",
+      "bangla_meaning": "আরগ দথরকই মনমসর করা, পকপাত",
+      "english_meaning": "a natural preference for something",
+      "section": "601-650"
+    },
+    {
+      "id": 616,
+      "word": "PREEMINENT",
+      "bangla_meaning": "পধান, সবররশষ",
+      "english_meaning": "beter than anyone else; outstanding; supreme",
+      "section": "601-650"
+    },
+    {
+      "id": 617,
+      "word": "PREEMPT",
+      "bangla_meaning": "অগামধকার বরল দখল করা",
+      "english_meaning": "to seize something by prior right",
+      "section": "601-650"
+    },
+    {
+      "id": 618,
+      "word": "PREMISE",
+      "bangla_meaning": "পমতরা, মসদারন আসার মূলমভমত, ধারণা, (V)",
+      "english_meaning": "an assumpton; the basis for a conclusion",
+      "section": "601-650"
+    },
+    {
+      "id": 619,
+      "word": "PREPOSSESS",
+      "bangla_meaning": "পূবর দথরকই আচন",
+      "english_meaning": "to preoccupy; to infuence beforehand or prejudice; to make a good impression on beforehand",
+      "section": "601-650"
+    },
+    {
+      "id": 620,
+      "word": "PREROGATIVE",
+      "bangla_meaning": "মবরশষ অমধকার(N), মবরশষ কমতা(N), পদগবর (N)",
+      "english_meaning": "a right or privilege connected exclusively with a positon, a person, a class, a naton, or some other group or classiicaton",
+      "section": "601-650"
+    },
+    {
+      "id": 621,
+      "word": "PREVAIL",
+      "bangla_meaning": "মবজয়লাভ করা, পবল হওয়া, চালু হওয়া",
+      "english_meaning": "to triumph; to overcome rivals; (with on, upon, or with) to persuade",
+      "section": "601-650"
+    },
+    {
+      "id": 622,
+      "word": "PRISTINE",
+      "bangla_meaning": "মবশদ; আসল; আমদ",
+      "english_meaning": "original; unspoiled; pure",
+      "section": "601-650"
+    },
+    {
+      "id": 623,
+      "word": "PRODIGAL",
+      "bangla_meaning": "পচন উডনচণী",
+      "english_meaning": "wastefully extravagant",
+      "section": "601-650"
+    },
+    {
+      "id": 624,
+      "word": "PRODIGIOUS",
+      "bangla_meaning": "মবসয়কর , অসাভামবক রকমর মবশালকায়, মস বড, কদত্াকার",
+      "english_meaning": "extraordinary; enormous",
+      "section": "601-650"
+    },
+    {
+      "id": 625,
+      "word": "PRODIGY",
+      "bangla_meaning": "পরম মবষয়কর ব্মক বা বস, অসাধারণ দকান অজরন বা ঘটনা",
+      "english_meaning": "an extremely talented child; an extraordinary accomplishment or occurrence",
+      "section": "601-650"
+    },
+    {
+      "id": 626,
+      "word": "PROFANE",
+      "bangla_meaning": "অপমবত , অবরাশীল",
+      "english_meaning": "not having to do with religion; irreverent; blasphemous",
+      "section": "601-650"
+    },
+    {
+      "id": 627,
+      "word": "PROFESS",
+      "bangla_meaning": "পকারশ্ বা দৃঢ়ভারব দঘাষণা করা, দকতার দামব করা, অধ্াপক হওয়া",
+      "english_meaning": "to declare; to declare falsely or pretend",
+      "section": "601-650"
+    },
+    {
+      "id": 628,
+      "word": "PROFICIENT",
+      "bangla_meaning": "দক বা ক ু শলী, দক ব্মক",
+      "english_meaning": "EN: thoroughly competent; skillful; good",
+      "section": "601-650"
+    },
+    {
+      "id": 629,
+      "word": "PROFLIGATE",
+      "bangla_meaning": "অসচমরত বা লমট বা লকীছাডা ব্মক, উচনচরণ ব্মক",
+      "english_meaning": "EN: extravagantly wasteful and, usually, wildly immoral",
+      "section": "601-650"
+    },
+    {
+      "id": 630,
+      "word": "PROFOUND",
+      "bangla_meaning": "গভীর",
+      "english_meaning": "deep",
+      "section": "601-650"
+    },
+    {
+      "id": 631,
+      "word": "PROFUSE",
+      "bangla_meaning": "দসারতর মত পাচুযরপূণর বা অরঢল",
+      "english_meaning": "EN: fowing; extravagant",
+      "section": "601-650"
+    },
+    {
+      "id": 632,
+      "word": "PROLETARIAT",
+      "bangla_meaning": "পরলতামররয়ত, শমজীবী দশণী(N)",
+      "english_meaning": "the industrial working class",
+      "section": "601-650"
+    },
+    {
+      "id": 633,
+      "word": "PROLIFERATE",
+      "bangla_meaning": "পচুর সংখ্ায় সীয় বৃমদ",
+      "english_meaning": "EN: to spread or grow rapidly",
+      "section": "601-650"
+    },
+    {
+      "id": 634,
+      "word": "PROLIFIC",
+      "bangla_meaning": "উবরর, পচুরপমরমারণ, উত্পাদনশীল",
+      "english_meaning": "abundantly productve; fruitul or fertle",
+      "section": "601-650"
+    },
+    {
+      "id": 635,
+      "word": "PROMULGATE",
+      "bangla_meaning": "জনসাধাররণর সামরন দঘাষণা দদওয়া, জামহর করা, ব্াপকভারব পচার করা",
+      "english_meaning": "to proclaim; to publicly or formally declare something",
+      "section": "601-650"
+    },
+    {
+      "id": 636,
+      "word": "PROPENSITY",
+      "bangla_meaning": "দঝাঁক , পবণতা",
+      "english_meaning": "a natural inclinaton or tendency; a predilecton",
+      "section": "601-650"
+    },
+    {
+      "id": 637,
+      "word": "PROPITIOUS",
+      "bangla_meaning": "পসন শভলকপূণর",
+      "english_meaning": "EN: marked by favorable signs or conditons",
+      "section": "601-650"
+    },
+    {
+      "id": 638,
+      "word": "PROPONENT",
+      "bangla_meaning": "সমথরক",
+      "english_meaning": "an advocate; a supporter of a positon",
+      "section": "601-650"
+    },
+    {
+      "id": 639,
+      "word": "PROPRIETARY",
+      "bangla_meaning": "",
+      "english_meaning": "characteristc of an owner of property; consttutng property মামলকানা",
+      "section": "601-650"
+    },
+    {
+      "id": 640,
+      "word": "PROPRIETY",
+      "bangla_meaning": "সঙমত , দশাভনতা",
+      "english_meaning": "properness; good manners",
+      "section": "601-650"
+    },
+    {
+      "id": 641,
+      "word": "PROSAIC",
+      "bangla_meaning": "গতানুগমতক, নীরস",
+      "english_meaning": "dull; unimaginatve; like prose",
+      "section": "601-650"
+    },
+    {
+      "id": 642,
+      "word": "PROSCRIBE",
+      "bangla_meaning": "মনরষধ করা, মনবরামসত করা",
+      "english_meaning": "to outlaw; to prohibit",
+      "section": "651-700"
+    },
+    {
+      "id": 643,
+      "word": "PROSELYTIZE",
+      "bangla_meaning": "ধমরানমরত করা",
+      "english_meaning": "to convert (someone) from one religion or doctrine to another; to recruit converts to a religion or doctrine",
+      "section": "651-700"
+    },
+    {
+      "id": 644,
+      "word": "PROTAGONIST",
+      "bangla_meaning": "পধান অমভরনতা বা চমরত বা দযাদা, নায়ক , অমধবকা বা সমথরক",
+      "english_meaning": "EN: the leading character in a",
+      "section": "651-700"
+    },
+    {
+      "id": 645,
+      "word": "PROTRACT",
+      "bangla_meaning": "দীঘরকাল সায়ী করা, দীঘরসুততা করা",
+      "english_meaning": "to prolong",
+      "section": "651-700"
+    },
+    {
+      "id": 646,
+      "word": "PROVIDENT",
+      "bangla_meaning": "ভমবষ্রতর জন্ পসত থাকার গণ, মমতব্য়ী, দূরদশর",
+      "english_meaning": "preparing for the future; providing for the future; frugal",
+      "section": "651-700"
+    },
+    {
+      "id": 647,
+      "word": "PROVINCIAL",
+      "bangla_meaning": "সংকীণর",
+      "english_meaning": "limited in outlook to one's own small corner of the world; narrow",
+      "section": "651-700"
+    },
+    {
+      "id": 648,
+      "word": "PROVISIONAL",
+      "bangla_meaning": "শত র াধীন,সামময়ক, পরীকামূলক",
+      "english_meaning": "conditonal; temporary; tentatve",
+      "section": "651-700"
+    },
+    {
+      "id": 649,
+      "word": "PROXIMITY",
+      "bangla_meaning": "কনকট্",
+      "english_meaning": "nearness",
+      "section": "651-700"
+    },
+    {
+      "id": 650,
+      "word": "PRUDENT",
+      "bangla_meaning": "মবচকণ , দূরদমশর",
+      "english_meaning": "careful; having foresight",
+      "section": "651-700"
+    },
+    {
+      "id": 651,
+      "word": "PURPORTED",
+      "bangla_meaning": "গজবক ৃ ত, দাবীক ৃ ত",
+      "english_meaning": "EN: rumored; claimed",
+      "section": "651-700"
+    },
+    {
+      "id": 652,
+      "word": "PUTATIVE",
+      "bangla_meaning": "সীক ৃ ত, ধরর দনওয়া হরয় জনগণ কতৃর ক অনুরমামদত, অনুমমত",
+      "english_meaning": "commonly accepted; supposed; reputed",
+      "section": "651-700"
+    },
+    {
+      "id": 653,
+      "word": "QUALIFY",
+      "bangla_meaning": "গণগত পমরবত র ন করা",
+      "english_meaning": "to modify or restrict",
+      "section": "651-700"
+    },
+    {
+      "id": 654,
+      "word": "QUALITATIVE",
+      "bangla_meaning": "গণগত , গনাতক",
+      "english_meaning": "having to do with the",
+      "section": "651-700"
+    },
+    {
+      "id": 655,
+      "word": "QUERULOUS",
+      "bangla_meaning": "ঝগডারট",
+      "english_meaning": "complaining; grumbling; whining",
+      "section": "651-700"
+    },
+    {
+      "id": 656,
+      "word": "QUIXOTIC",
+      "bangla_meaning": "বাসবরানহীন, ভাবমবলাসী",
+      "english_meaning": "romantc or idealistc to a foolish or impractcal degree",
+      "section": "651-700"
+    },
+    {
+      "id": 657,
+      "word": "RAMIFICATION",
+      "bangla_meaning": "পশাখা, ফলাফল",
+      "english_meaning": "a consequence; a branching out",
+      "section": "651-700"
+    },
+    {
+      "id": 658,
+      "word": "RANCOR",
+      "bangla_meaning": "মতকতা, শততা",
+      "english_meaning": "biter, long-lastng ill will or resentment",
+      "section": "651-700"
+    },
+    {
+      "id": 659,
+      "word": "RAPACIOUS",
+      "bangla_meaning": "পচন দলাভী, অথররলালুপ",
+      "english_meaning": "greedy; plundering; avaricious",
+      "section": "651-700"
+    },
+    {
+      "id": 660,
+      "word": "REBUKE",
+      "bangla_meaning": "তীব মতরসার করা, গালাগামল দদতয়া",
+      "english_meaning": "to critcize sharply",
+      "section": "651-700"
+    },
+    {
+      "id": 661,
+      "word": "REBUT",
+      "bangla_meaning": "মমথ্া পমাণ করা, মবপরক যুমক দদওয়া, পমতহত করা",
+      "english_meaning": "to contradict; to argue in oppositon to; to prove to be false",
+      "section": "651-700"
+    },
+    {
+      "id": 662,
+      "word": "RECALCITRANT",
+      "bangla_meaning": "কতৃর ত, মনয়মশৃঙলা ইঃ মানরত চায় না এমন, অবাধ্ , দুবরশ্",
+      "english_meaning": "stubbornly deiant of authority or control; disobedient",
+      "section": "651-700"
+    },
+    {
+      "id": 663,
+      "word": "RECANT",
+      "bangla_meaning": "পূরবরর বলা কথা তুরল দনওয়া, সবার সামরন ভুল সীকার করা",
+      "english_meaning": "to publicly take back and deny (something previously said or believed); to openly confess error",
+      "section": "651-700"
+    },
+    {
+      "id": 664,
+      "word": "RECIPROCAL",
+      "bangla_meaning": "পারসমরক, মবপরীত",
+      "english_meaning": "mutual; shared; interchangeable",
+      "section": "651-700"
+    },
+    {
+      "id": 665,
+      "word": "RECLUSIVE",
+      "bangla_meaning": "মনভৃতচারী",
+      "english_meaning": "hermitlike; withdrawn from society",
+      "section": "651-700"
+    },
+    {
+      "id": 666,
+      "word": "RECONDITE",
+      "bangla_meaning": "দুরবরাধ্ , মাথার উপর মদরয় যায় এমন",
+      "english_meaning": "EN: hard to understand; over one's head",
+      "section": "651-700"
+    },
+    {
+      "id": 667,
+      "word": "RECRIMINATION",
+      "bangla_meaning": "পালা অমভরযাগ",
+      "english_meaning": "EN: a biter counteraccusaton, or the act of making a biter counteraccusaton",
+      "section": "651-700"
+    },
+    {
+      "id": 668,
+      "word": "REDOLENT",
+      "bangla_meaning": "সুরমভত (Adj.), সুগন (Adj.)",
+      "english_meaning": "fragrant",
+      "section": "651-700"
+    },
+    {
+      "id": 669,
+      "word": "REDUNDANT",
+      "bangla_meaning": "অমতমরক , পরয়াজনামতমরক , বাডমত , অপরয়াজনীয়",
+      "english_meaning": "unnecessarily repettve; excessive; excessively wordy",
+      "section": "651-700"
+    },
+    {
+      "id": 670,
+      "word": "REFUTE",
+      "bangla_meaning": "খণন করা, মমথ্া পমাণ করা",
+      "english_meaning": "to prove to be false; to disprove",
+      "section": "651-700"
+    },
+    {
+      "id": 671,
+      "word": "REITERATE",
+      "bangla_meaning": "পুনরাবৃমত করা, বার বার বলা",
+      "english_meaning": "to say again; to repeat",
+      "section": "651-700"
+    },
+    {
+      "id": 672,
+      "word": "RELEGATE",
+      "bangla_meaning": "ন্স করা(V), মনবরামসত করা(V), মনমপরদ সরান(V)",
+      "english_meaning": "to banish; to send away",
+      "section": "651-700"
+    },
+    {
+      "id": 673,
+      "word": "RELENTLESS",
+      "bangla_meaning": "অমবরাম",
+      "english_meaning": "contnuous; unstoppable",
+      "section": "651-700"
+    },
+    {
+      "id": 674,
+      "word": "RELINQUISH",
+      "bangla_meaning": "দছরড দদওয়া, পমরত্াগ করা, বজরন করা, পমরহার করা",
+      "english_meaning": "to release or let go of; to surrender; to stop doing",
+      "section": "651-700"
+    },
+    {
+      "id": 675,
+      "word": "REMONSTRATE",
+      "bangla_meaning": "আপমত দতালা, পমতবাদ করা",
+      "english_meaning": "to argue against; to protest; to raise objectons",
+      "section": "651-700"
+    },
+    {
+      "id": 676,
+      "word": "RENAISSANCE",
+      "bangla_meaning": "দররনসাঁস",
+      "english_meaning": "a rebirth or revival",
+      "section": "651-700"
+    },
+    {
+      "id": 677,
+      "word": "RENOUNCE",
+      "bangla_meaning": "বজরন করা, পমরহার করা, পমরত্াগ করা, ত্াগ করা",
+      "english_meaning": "to give up formally or resign; to disown; to have nothing to do with anymore",
+      "section": "651-700"
+    },
+    {
+      "id": 678,
+      "word": "REPARATION",
+      "bangla_meaning": "কমতপূরণ , দমরামত",
+      "english_meaning": "paying back; making amends; compensaton",
+      "section": "651-700"
+    },
+    {
+      "id": 679,
+      "word": "REPERCUSSION",
+      "bangla_meaning": "পমতমকয়া, পররাক ফলাফল",
+      "english_meaning": "EN: a consequence; an indirect efect",
+      "section": "651-700"
+    },
+    {
+      "id": 680,
+      "word": "REPLENISH",
+      "bangla_meaning": "আবার ভরর দনওয়া, ভমত র করা, পূণর করা",
+      "english_meaning": "to ill again; to resupply; to restore",
+      "section": "651-700"
+    },
+    {
+      "id": 681,
+      "word": "REPLETE",
+      "bangla_meaning": "পমরপূণর",
+      "english_meaning": "completely illed; abounding",
+      "section": "651-700"
+    },
+    {
+      "id": 682,
+      "word": "REPREHENSIBLE",
+      "bangla_meaning": "মনননীয় , দুষণীয়",
+      "english_meaning": "worthy of severe blame or censure",
+      "section": "651-700"
+    },
+    {
+      "id": 683,
+      "word": "REPRISAL",
+      "bangla_meaning": "পমতরশাধমূলক কমর, বদলা",
+      "english_meaning": "a military acton undertaken in revenge for another; an act of taking \"an eye for an eye\"",
+      "section": "651-700"
+    },
+    {
+      "id": 684,
+      "word": "REPROACH",
+      "bangla_meaning": "ভত্র সনা করা, মতরসার করা, গঞনা দদওয়া, অসরনাষ পকাশ করা",
+      "english_meaning": "to scold, usually in disappointment; to blame; to disgrace",
+      "section": "651-700"
+    },
+    {
+      "id": 685,
+      "word": "REPROVE",
+      "bangla_meaning": "হালকা বক ু মন দদওয়া, দদাষাররাপ করা",
+      "english_meaning": "to critcize mildly",
+      "section": "651-700"
+    },
+    {
+      "id": 686,
+      "word": "REPUDIATE",
+      "bangla_meaning": "মবমচন করা, অসীকার করা, পত্াখ্ান করা",
+      "english_meaning": "to reject; to renounce; to disown; to have nothing to do with",
+      "section": "651-700"
+    },
+    {
+      "id": 687,
+      "word": "REQUISITE",
+      "bangla_meaning": "আবশ্ক , দরকারী , পরয়াজনীয় , অত্াবশ্ক , অপমরহাযর",
+      "english_meaning": "required; necessary",
+      "section": "651-700"
+    },
+    {
+      "id": 688,
+      "word": "RESOLUTE",
+      "bangla_meaning": "দৃঢ়পমতর , অটল",
+      "english_meaning": "determined; irm; unwavering",
+      "section": "651-700"
+    },
+    {
+      "id": 689,
+      "word": "RESPITE",
+      "bangla_meaning": "সামময়ক মবরাম",
+      "english_meaning": "EN: a period of rest or relief",
+      "section": "651-700"
+    },
+    {
+      "id": 690,
+      "word": "RETICENT",
+      "bangla_meaning": "কম কথা বরল এমন, চাপা",
+      "english_meaning": "quiet; restrained; reluctant to speak, especially about oneself",
+      "section": "651-700"
+    },
+    {
+      "id": 691,
+      "word": "REVERE",
+      "bangla_meaning": "গভীর শদা করা, পমবত রান করা",
+      "english_meaning": "to respect highly; to honor",
+      "section": "651-700"
+    },
+    {
+      "id": 692,
+      "word": "RHETORIC",
+      "bangla_meaning": "অলংক ৃ ত আরলাচনা, আডমরপূণর ভাষা",
+      "english_meaning": "the art of formal speaking or writng; infated discourse",
+      "section": "701-750"
+    },
+    {
+      "id": 693,
+      "word": "RIGOROUS",
+      "bangla_meaning": "করঠার, একচুল এমদক ওমদক হওয়ার দজা দনই এমন",
+      "english_meaning": "EN: strict; harsh; severe",
+      "section": "701-750"
+    },
+    {
+      "id": 694,
+      "word": "ROBUST",
+      "bangla_meaning": "শকসমথর , বলবান",
+      "english_meaning": "strong and healthy; vigorous",
+      "section": "701-750"
+    },
+    {
+      "id": 695,
+      "word": "ROGUE",
+      "bangla_meaning": "বদমাশ দলাক, অসৎ",
+      "english_meaning": "a criminally dishonest person; a scoundrel",
+      "section": "701-750"
+    },
+    {
+      "id": 696,
+      "word": "RUDIMENTARY",
+      "bangla_meaning": "পাথমমক, অরশামধত, অপূণরাঙ, অপমরণত",
+      "english_meaning": "basic; crude; unformed or undeveloped",
+      "section": "701-750"
+    },
+    {
+      "id": 697,
+      "word": "RUMINATE",
+      "bangla_meaning": "দরামনন করা, জাবর কাটা; গভীরভারব মচনা করা",
+      "english_meaning": "to contemplate; to ponder; to mull over",
+      "section": "701-750"
+    },
+    {
+      "id": 698,
+      "word": "RUSTIC",
+      "bangla_meaning": "গাম্ , গামীণ , সহজসরল",
+      "english_meaning": "rural; lacking urban comforts or sophistcaton; primitve",
+      "section": "701-750"
+    },
+    {
+      "id": 699,
+      "word": "SACCHARINE",
+      "bangla_meaning": "অমত মমষ",
+      "english_meaning": "EN: sweet; excessively or disgustngly sweet",
+      "section": "701-750"
+    },
+    {
+      "id": 700,
+      "word": "SACRILEGE",
+      "bangla_meaning": "অশমচ বা অপমবতকরণ",
+      "english_meaning": "EN: a violaton of something sacred; blasphemy",
+      "section": "701-750"
+    },
+    {
+      "id": 701,
+      "word": "SACROSANCT",
+      "bangla_meaning": "অলঙনীয়; পূতঃপমবত",
+      "english_meaning": "sacred; held to be inviolable; hallowed;",
+      "section": "701-750"
+    },
+    {
+      "id": 702,
+      "word": "SAGACIOUS",
+      "bangla_meaning": "তীক- বুমদ , ধীমান",
+      "english_meaning": "discerning; shrewd; keen in judgment; wise",
+      "section": "701-750"
+    },
+    {
+      "id": 703,
+      "word": "SALIENT",
+      "bangla_meaning": "লকণীয় , লাফারন , পধান (Adj.)",
+      "english_meaning": "stcking out; conspicuous; leaping",
+      "section": "701-750"
+    },
+    {
+      "id": 704,
+      "word": "SALUTARY",
+      "bangla_meaning": "সাস্বধরক, শভপদ",
+      "english_meaning": "healthful; remedial; curatve",
+      "section": "701-750"
+    },
+    {
+      "id": 705,
+      "word": "SANCTIMONIOUS",
+      "bangla_meaning": "বকধামমরক",
+      "english_meaning": "pretending to be devout; afectng religious feeling",
+      "section": "701-750"
+    },
+    {
+      "id": 706,
+      "word": "SANGUINE",
+      "bangla_meaning": "আশাবাদী, পত্য়পূণর",
+      "english_meaning": "cheerful; optmistc; hopeful",
+      "section": "701-750"
+    },
+    {
+      "id": 707,
+      "word": "SARDONIC",
+      "bangla_meaning": "মবদপাতক , অবরাসূচক",
+      "english_meaning": "mocking; scornful",
+      "section": "701-750"
+    },
+    {
+      "id": 708,
+      "word": "SCINTILLATE",
+      "bangla_meaning": "মঝমলক দদওয়া, মঝকমমক করা",
+      "english_meaning": "to sparkle, either literally or iguratvely",
+      "section": "701-750"
+    },
+    {
+      "id": 709,
+      "word": "SCRUPULOUS",
+      "bangla_meaning": "করঠারভারব যতশীল ও খুঁতখুঁরত; অন্ায় না করার ব্াপারর সতক র; মবরবকবান",
+      "english_meaning": "strict; careful; hesitant for ethical reasons",
+      "section": "701-750"
+    },
+    {
+      "id": 710,
+      "word": "SCRUTINIZE",
+      "bangla_meaning": "খুঁরট খুঁরট দদখা, সূক মবরশষণ করা",
+      "english_meaning": "to examine very carefully",
+      "section": "701-750"
+    },
+    {
+      "id": 711,
+      "word": "SECULAR",
+      "bangla_meaning": "ধমরমনররপক",
+      "english_meaning": "having nothing to do with religion or spiritual concerns",
+      "section": "701-750"
+    },
+    {
+      "id": 712,
+      "word": "SEDITION",
+      "bangla_meaning": "রাজরদাহ , রাষরদাহ",
+      "english_meaning": "treason; the incitement of public disorder or rebellion",
+      "section": "701-750"
+    },
+    {
+      "id": 713,
+      "word": "SEGREGATE",
+      "bangla_meaning": "আলাদা করর দদওয়া, সমররয় রাখা",
+      "english_meaning": "to separate",
+      "section": "701-750"
+    },
+    {
+      "id": 714,
+      "word": "SENSORY",
+      "bangla_meaning": "সংরবদন বা ইমনয় সংকান",
+      "english_meaning": "EN: having to do with the senses or sensaton",
+      "section": "701-750"
+    },
+    {
+      "id": 715,
+      "word": "SENTIENT",
+      "bangla_meaning": "ইমনরয়র মাধ্রম অবধারণকম, সরান",
+      "english_meaning": "able to perceive by the senses; conscious",
+      "section": "701-750"
+    },
+    {
+      "id": 716,
+      "word": "SEQUESTER",
+      "bangla_meaning": "দলাকচক ু র অনরারল রাখা; সতন বা মনজরন করা; বারজয়াপ করা",
+      "english_meaning": "to set or keep apart, to take (property) untl a debt has been paid",
+      "section": "701-750"
+    },
+    {
+      "id": 717,
+      "word": "SERENDIPITY",
+      "bangla_meaning": "কদবকরম লাভজনক",
+      "english_meaning": "EN: accidental good fortune; discovering good things without looking for them",
+      "section": "701-750"
+    },
+    {
+      "id": 718,
+      "word": "SERVILE",
+      "bangla_meaning": "দারসামচত দমরদণহীন; সাধীনতার দচতনাবমজরত; আতমবশাসহীন",
+      "english_meaning": "submissive and subservient; like a servant",
+      "section": "701-750"
+    },
+    {
+      "id": 719,
+      "word": "SINGULAR",
+      "bangla_meaning": "অনন্সাধারণ",
+      "english_meaning": "unique; superior; exceptonal; strange",
+      "section": "701-750"
+    },
+    {
+      "id": 720,
+      "word": "SINISTER",
+      "bangla_meaning": "অশভ , অমঙরলর লকণপূণর, কমতকর , অপকারী",
+      "english_meaning": "evil, wicked; foreshadowing evil, trouble, or wickedness",
+      "section": "701-750"
+    },
+    {
+      "id": 721,
+      "word": "SLANDER",
+      "bangla_meaning": "অপবাদ দদতয়া, পরমননা করা",
+      "english_meaning": "to speak badly about someone publicly; to defame; to spread malicious rumor",
+      "section": "701-750"
+    },
+    {
+      "id": 722,
+      "word": "SLOTH",
+      "bangla_meaning": "আলস্, ক ুঁ রডমম(N)",
+      "english_meaning": "laziness; sluggishness",
+      "section": "701-750"
+    },
+    {
+      "id": 723,
+      "word": "SOBRIETY",
+      "bangla_meaning": "",
+      "english_meaning": "the state of being sober; seriousness মাতাল নয় এমন",
+      "section": "701-750"
+    },
+    {
+      "id": 724,
+      "word": "SOLICITOUS",
+      "bangla_meaning": "সমনবরন মমনমতপূণর, একানভারব কামনাকারী, ব্গ",
+      "english_meaning": "eager and atentve, ofen to the point of hovering; anxiously caring or atentve",
+      "section": "701-750"
+    },
+    {
+      "id": 725,
+      "word": "SOLVENT",
+      "bangla_meaning": "মূল্ বা ঋণ পমররশারধ সকম",
+      "english_meaning": "EN: not broke or bankrupt; able to pay one's bills",
+      "section": "701-750"
+    },
+    {
+      "id": 726,
+      "word": "SOPORIFIC",
+      "bangla_meaning": "ঘুমপাডামন , মনদা - উরদককর",
+      "english_meaning": "sleep inducing; boring; sleepy",
+      "section": "701-750"
+    },
+    {
+      "id": 727,
+      "word": "SORDID",
+      "bangla_meaning": "ইতর (Adj.), দনাংরা (Adj.)",
+      "english_meaning": "vile; ilthy; squalid",
+      "section": "701-750"
+    },
+    {
+      "id": 728,
+      "word": "SPAWN",
+      "bangla_meaning": "মডম ছাডা, উত্পাদন করা(V)",
+      "english_meaning": "to bring forth; to produce a large number",
+      "section": "701-750"
+    },
+    {
+      "id": 729,
+      "word": "SPECIOUS",
+      "bangla_meaning": "দদখরত আকষরনীয় মকন কারজ নয়",
+      "english_meaning": "EN: deceptvely plausible or atractve",
+      "section": "701-750"
+    },
+    {
+      "id": 730,
+      "word": "SPORADIC",
+      "bangla_meaning": "মবমকপ; অসংহত",
+      "english_meaning": "stopping and startng; scatered; occurring in bursts every once in a while",
+      "section": "701-750"
+    },
+    {
+      "id": 731,
+      "word": "SPURIOUS",
+      "bangla_meaning": "ক ৃ মতম, মমথ্া",
+      "english_meaning": "false; fake",
+      "section": "701-750"
+    },
+    {
+      "id": 732,
+      "word": "SQUALOR",
+      "bangla_meaning": "দনাংরা, মঘনমঘরন বা বারজ জীবনযাপন",
+      "english_meaning": "EN: ilth; wretched, degraded, or repulsive living conditons",
+      "section": "701-750"
+    },
+    {
+      "id": 733,
+      "word": "SQUANDER",
+      "bangla_meaning": "নষ করা, উডারনা",
+      "english_meaning": "to waste",
+      "section": "701-750"
+    },
+    {
+      "id": 734,
+      "word": "STAGNATION",
+      "bangla_meaning": "সমবরতা",
+      "english_meaning": "motonlessness; inactvity",
+      "section": "701-750"
+    },
+    {
+      "id": 735,
+      "word": "STATIC",
+      "bangla_meaning": "মসর , মনশল",
+      "english_meaning": "statonary; not changing or moving",
+      "section": "701-750"
+    },
+    {
+      "id": 736,
+      "word": "STAUNCH",
+      "bangla_meaning": "দৃঢ়ভারব সমথরন, অটল",
+      "english_meaning": "irmly commited; irmly in favor of; steadfast",
+      "section": "701-750"
+    },
+    {
+      "id": 737,
+      "word": "STEADFAST",
+      "bangla_meaning": "মবশস, মনবদ",
+      "english_meaning": "loyal; faithful",
+      "section": "701-750"
+    },
+    {
+      "id": 738,
+      "word": "STIGMATIZE",
+      "bangla_meaning": "কলঙপূণর করা(V)",
+      "english_meaning": "to brand with disgrace; to set a mark of disgrace upon",
+      "section": "701-750"
+    },
+    {
+      "id": 739,
+      "word": "STIPULATE",
+      "bangla_meaning": "পরয়াজনীয় শত র মহরসরব দকান মকছু উরলখ করা; চুমকর শত র মঠক করা",
+      "english_meaning": "to require something as part of an agreement",
+      "section": "701-750"
+    },
+    {
+      "id": 740,
+      "word": "STOIC",
+      "bangla_meaning": "উদাসীন, আনন-দবদনা-ভাগ্- দুভ র াগ্ মবষরয় উদাসীন( অনত বাইরর দথরক)",
+      "english_meaning": "indiferent (at least outwardly) to pleasure or pain, to joy or grief, to fortune or misfortune",
+      "section": "701-750"
+    },
+    {
+      "id": 741,
+      "word": "STRATUM",
+      "bangla_meaning": "সর",
+      "english_meaning": "a layer; a level",
+      "section": "701-750"
+    },
+    {
+      "id": 742,
+      "word": "STRICTURE",
+      "bangla_meaning": "সীমাবদতা; করঠার সমারলাচনা; করঠার মনয়মানুবমত র তা",
+      "english_meaning": "a restricton; a limitaton; a negatve critcism",
+      "section": "751-800"
+    },
+    {
+      "id": 743,
+      "word": "STRIFE",
+      "bangla_meaning": "মববাদ , খণযুদ",
+      "english_meaning": "biter confict; discord; a struggle or clash",
+      "section": "751-800"
+    },
+    {
+      "id": 744,
+      "word": "STRINGENT",
+      "bangla_meaning": "করঠার, আঁরটা",
+      "english_meaning": "strict; restrictve",
+      "section": "751-800"
+    },
+    {
+      "id": 745,
+      "word": "STYMIE",
+      "bangla_meaning": "দকাণঠাসা করা, বাঁধা দদওয়া, গলফ দখলায় অন্ দখরলায়ারডর বল ও কারপর মাঝামামঝ বল রাখা",
+      "english_meaning": "to thwart; to get in the way of; to hinder",
+      "section": "751-800"
+    },
+    {
+      "id": 746,
+      "word": "SUBJUGATE",
+      "bangla_meaning": "কীতদাস করা, আয়রত আনা, শাসনামধকারর আনা",
+      "english_meaning": "to subdue and dominate; to enslave",
+      "section": "751-800"
+    },
+    {
+      "id": 747,
+      "word": "SUBLIME",
+      "bangla_meaning": "মমহমামনত , সরবরাচ, পচন হদয়গাহী",
+      "english_meaning": "awesome; extremely exalted; lofy; majestc",
+      "section": "751-800"
+    },
+    {
+      "id": 748,
+      "word": "SUBORDINATE",
+      "bangla_meaning": "অধসন",
+      "english_meaning": "lower in importance, positon, or rank; secondary",
+      "section": "751-800"
+    },
+    {
+      "id": 749,
+      "word": "SUBSTANTIVE",
+      "bangla_meaning": "বাসব , অমসত আরছ এমন",
+      "english_meaning": "EN: having substance; real; essental; solid; substantal",
+      "section": "751-800"
+    },
+    {
+      "id": 750,
+      "word": "SUBTLE",
+      "bangla_meaning": "সূক , চতুর , অসষ",
+      "english_meaning": "not obvious; able to make ine distnctons; ingenious; crafy",
+      "section": "751-800"
+    },
+    {
+      "id": 751,
+      "word": "SUBVERSIVE",
+      "bangla_meaning": "মবধংসী (Adj.)",
+      "english_meaning": "corruptng; overthrowing; undermining; insurgent",
+      "section": "751-800"
+    },
+    {
+      "id": 752,
+      "word": "SUCCINCT",
+      "bangla_meaning": "সংমকপ এবং যথাযথ",
+      "english_meaning": "EN: brief and to the point; concise",
+      "section": "751-800"
+    },
+    {
+      "id": 753,
+      "word": "SUCCUMB",
+      "bangla_meaning": "মারা যাতয়া, সংবরণ কররত না পারা, আতসমপরণ করা",
+      "english_meaning": "to yield or submit; to die",
+      "section": "751-800"
+    },
+    {
+      "id": 754,
+      "word": "SUPERCILIOUS",
+      "bangla_meaning": "উনামসক , উদত",
+      "english_meaning": "haughty; patronizing",
+      "section": "751-800"
+    },
+    {
+      "id": 755,
+      "word": "SUPERFICIAL",
+      "bangla_meaning": "অগভীর , ভাসা - ভাসা",
+      "english_meaning": "on the surface only; shallow; not thorough",
+      "section": "751-800"
+    },
+    {
+      "id": 756,
+      "word": "SUPERFLUOUS",
+      "bangla_meaning": "অমতমরক , বাহল্পূণর , অনাবশ্ক",
+      "english_meaning": "extra; unnecessary; redundant",
+      "section": "751-800"
+    },
+    {
+      "id": 757,
+      "word": "SURFEIT",
+      "bangla_meaning": "আমতশয্, অপমরমমত দভাজন",
+      "english_meaning": "EN: excess; an excessive amount; excess or overindulgence in eatng or drinking",
+      "section": "751-800"
+    },
+    {
+      "id": 758,
+      "word": "SURREPTITIOUS",
+      "bangla_meaning": "গপভারব ক ৃ ত; দচারারগাপা; চুমপসারর ক ৃ ত",
+      "english_meaning": "sneaky; secret",
+      "section": "751-800"
+    },
+    {
+      "id": 759,
+      "word": "SURROGATE",
+      "bangla_meaning": "মবকল",
+      "english_meaning": "substtute",
+      "section": "751-800"
+    },
+    {
+      "id": 760,
+      "word": "SYCOPHANT",
+      "bangla_meaning": "চাটুকার , চামচা , দমাসারয়র",
+      "english_meaning": "one who sucks up to others",
+      "section": "751-800"
+    },
+    {
+      "id": 761,
+      "word": "SYNTHESIS",
+      "bangla_meaning": "সংরশষণ (N), সংরশষ (N), সমনয় (N)",
+      "english_meaning": "the combining of parts to form a whole",
+      "section": "751-800"
+    },
+    {
+      "id": 762,
+      "word": "TACIT",
+      "bangla_meaning": "অকমথত , নীরব",
+      "english_meaning": "implied; not spoken",
+      "section": "751-800"
+    },
+    {
+      "id": 763,
+      "word": "TACITURN",
+      "bangla_meaning": "অলভাষী , কথা বমলরত অমনচুক, মমতভাষী",
+      "english_meaning": "untalkatve by nature",
+      "section": "751-800"
+    },
+    {
+      "id": 764,
+      "word": "TANGENTIAL",
+      "bangla_meaning": "ভাসা ভাসা সমমক র ত",
+      "english_meaning": "EN: only supericially related to the mater at hand; not especially relevant; peripheral",
+      "section": "751-800"
+    },
+    {
+      "id": 765,
+      "word": "TANGIBLE",
+      "bangla_meaning": "সশরনদারা দবাধগম্, ধরা - দছাঁয়ার মরধ্",
+      "english_meaning": "touchable; palpable",
+      "section": "751-800"
+    },
+    {
+      "id": 766,
+      "word": "TANTAMOUNT",
+      "bangla_meaning": "একইরকম",
+      "english_meaning": "equivalent to",
+      "section": "751-800"
+    },
+    {
+      "id": 767,
+      "word": "TAUTOLOGICAL",
+      "bangla_meaning": "মদরক; অকাররণ একই কথার পুনরাবৃমত করা",
+      "english_meaning": "redundant; circular",
+      "section": "751-800"
+    },
+    {
+      "id": 768,
+      "word": "TEMERITY",
+      "bangla_meaning": "সষবামদতা, উনামসকতা",
+      "english_meaning": "boldness; recklessness; audacity",
+      "section": "751-800"
+    },
+    {
+      "id": 769,
+      "word": "TEMPERATE",
+      "bangla_meaning": "নামতশীরতাষ , আতসংযমী , অলসল",
+      "english_meaning": "mild; moderate; restrained",
+      "section": "751-800"
+    },
+    {
+      "id": 770,
+      "word": "TENABLE",
+      "bangla_meaning": "যুমকযুক, যুমক দদওয়া যায় এমন",
+      "english_meaning": "EN: defensible, as in one's positon in an argument; capable of being argued successfully; valid",
+      "section": "751-800"
+    },
+    {
+      "id": 771,
+      "word": "TENACIOUS",
+      "bangla_meaning": "নারছাডবানা, দজদী , অনমনীয়",
+      "english_meaning": "persistent; stubborn; not letting go",
+      "section": "751-800"
+    },
+    {
+      "id": 772,
+      "word": "TENET",
+      "bangla_meaning": "মতবাদ (N)",
+      "english_meaning": "a shared principle or belief",
+      "section": "751-800"
+    },
+    {
+      "id": 773,
+      "word": "TENTATIVE",
+      "bangla_meaning": "পরীকামূলক, সামময়ক",
+      "english_meaning": "experimental; temporary; uncertain",
+      "section": "751-800"
+    },
+    {
+      "id": 774,
+      "word": "TENUOUS",
+      "bangla_meaning": "পাতলা , অমত সূক, ক ৃ শ",
+      "english_meaning": "EN: fimsy; extremely thin",
+      "section": "751-800"
+    },
+    {
+      "id": 775,
+      "word": "TERSE",
+      "bangla_meaning": "বাহল্বমজরত , সংমকপ",
+      "english_meaning": "using no unnecessary words; succinct",
+      "section": "751-800"
+    },
+    {
+      "id": 776,
+      "word": "THEOLOGY",
+      "bangla_meaning": "ধমরতত",
+      "english_meaning": "the study of God or religion",
+      "section": "751-800"
+    },
+    {
+      "id": 777,
+      "word": "TIRADE",
+      "bangla_meaning": "অপবাদপূণর বা মতরসারপূণর দীঘর দজারারলা বক ৃ তা",
+      "english_meaning": "a prolonged, biter speech",
+      "section": "751-800"
+    },
+    {
+      "id": 778,
+      "word": "TORPOR",
+      "bangla_meaning": "অসাডতা , জডত, অলসতা",
+      "english_meaning": "sluggishness; inactvity; apathy",
+      "section": "751-800"
+    },
+    {
+      "id": 779,
+      "word": "TOUCHSTONE",
+      "bangla_meaning": "কমসপাথর, গণ মনবরাচরনর মভমত",
+      "english_meaning": "EN: a standard; a test of authentcity or quality",
+      "section": "751-800"
+    },
+    {
+      "id": 780,
+      "word": "TOUT",
+      "bangla_meaning": "জনসমুরখ পসংশা করা, দালামল করা",
+      "english_meaning": "to praise highly; to brag publicly about",
+      "section": "751-800"
+    },
+    {
+      "id": 781,
+      "word": "TRANSCEND",
+      "bangla_meaning": "অমতকম করা; সীমা ছামডরয় যাওয়া; ছামপরয় যাওয়া",
+      "english_meaning": "to go beyond or above; to surpass",
+      "section": "751-800"
+    },
+    {
+      "id": 782,
+      "word": "TRANSGRESS",
+      "bangla_meaning": "লঙন করা, পাপকরা",
+      "english_meaning": "to violate (a law); to sin",
+      "section": "751-800"
+    },
+    {
+      "id": 783,
+      "word": "TRANSIENT",
+      "bangla_meaning": "অসায়ী , কণকালীন",
+      "english_meaning": "not staying for a long tme; temporary",
+      "section": "751-800"
+    },
+    {
+      "id": 784,
+      "word": "TREPIDATION",
+      "bangla_meaning": "উরতমজত ও সচমকত মরনাভাব; আতমঙত মরনাভাব",
+      "english_meaning": "fear; apprehension; nervous trembling",
+      "section": "751-800"
+    },
+    {
+      "id": 785,
+      "word": "TURPITUDE",
+      "bangla_meaning": "অসচমরততা, লজাজনক পাপাচারর মলপ",
+      "english_meaning": "EN: shameful wickedness; depravity",
+      "section": "751-800"
+    },
+    {
+      "id": 786,
+      "word": "UBIQUITOUS",
+      "bangla_meaning": "সবরব্াপী; সবরত মবদ্মান",
+      "english_meaning": "being everywhere at the same tme, omnipresent, far-reaching",
+      "section": "751-800"
+    },
+    {
+      "id": 787,
+      "word": "UNCONSCIONABLE",
+      "bangla_meaning": "এরকবারর অরযৌমকক(Adj.)",
+      "english_meaning": "not controlled by conscience; unscrupulous",
+      "section": "751-800"
+    },
+    {
+      "id": 788,
+      "word": "UNCTUOUS",
+      "bangla_meaning": "দতাষারমাদপূণর; দতলপূণর; মপমচল; আনমরক নয়",
+      "english_meaning": "oily, both literally and iguratvely; insincere",
+      "section": "751-800"
+    },
+    {
+      "id": 789,
+      "word": "UNIFORM",
+      "bangla_meaning": "একরপ, ইউমনফমর",
+      "english_meaning": "consistent; unchanging; the same for everyone",
+      "section": "751-800"
+    },
+    {
+      "id": 790,
+      "word": "UNREMITTING",
+      "bangla_meaning": "অমবরাম , মনরবমচন",
+      "english_meaning": "unceasing; unabated; relentless",
+      "section": "751-800"
+    },
+    {
+      "id": 791,
+      "word": "UNWITTING",
+      "bangla_meaning": "অমনচাক ৃ ত, অসতক র",
+      "english_meaning": "EN: unintentonal; ignorant; not aware",
+      "section": "751-800"
+    },
+    {
+      "id": 792,
+      "word": "URBANE",
+      "bangla_meaning": "পমরশীমলত, শহরর",
+      "english_meaning": "poised; sophistcated",
+      "section": "801-833"
+    },
+    {
+      "id": 793,
+      "word": "USURP",
+      "bangla_meaning": "অন্ায়ভারব দখল করা; জবরদখল করা",
+      "english_meaning": "to seize wrongfully",
+      "section": "801-833"
+    },
+    {
+      "id": 794,
+      "word": "UTILITARIAN",
+      "bangla_meaning": "উপরযাগবাদী, পরয়াগবাদী",
+      "english_meaning": "stressing usefulness or utlity above all other qualites; pragmatc",
+      "section": "801-833"
+    },
+    {
+      "id": 795,
+      "word": "UTOPIA",
+      "bangla_meaning": "কলনারাজ্ , সপরাষ",
+      "english_meaning": "an ideal society",
+      "section": "801-833"
+    },
+    {
+      "id": 796,
+      "word": "VACILLATE",
+      "bangla_meaning": "মদধাগস হতয়া, এমদরক - ওমদরক হতয়া",
+      "english_meaning": "to be indecisive; to waver",
+      "section": "801-833"
+    },
+    {
+      "id": 797,
+      "word": "VAPID",
+      "bangla_meaning": "মনরসজ , নীরস",
+      "english_meaning": "without liveliness; dull; spiritless",
+      "section": "801-833"
+    },
+    {
+      "id": 798,
+      "word": "VEHEMENT",
+      "bangla_meaning": "পচণ উৎসাহ, তীব",
+      "english_meaning": "intense; forceful; passionate",
+      "section": "801-833"
+    },
+    {
+      "id": 799,
+      "word": "VENAL",
+      "bangla_meaning": "দুনরমতপরায়ণ, ঘুষ মদরয় বশ করা সমব যারক",
+      "english_meaning": "EN: capable of being bribed; willing to do anything for money; corrupt",
+      "section": "801-833"
+    },
+    {
+      "id": 800,
+      "word": "VENERATE",
+      "bangla_meaning": "শদা করা(V)",
+      "english_meaning": "to revere; to treat as something holy, especially because of great age",
+      "section": "801-833"
+    },
+    {
+      "id": 801,
+      "word": "VERACITY",
+      "bangla_meaning": "সত্বামদতা",
+      "english_meaning": "truthfulness",
+      "section": "801-833"
+    },
+    {
+      "id": 802,
+      "word": "VERBOSE",
+      "bangla_meaning": "বাগাডমরপূণর, মাতামধক শরবর ব্বহার",
+      "english_meaning": "EN: using too many words; not succinct; circumlocutory",
+      "section": "801-833"
+    },
+    {
+      "id": 803,
+      "word": "VERISIMILITUDE",
+      "bangla_meaning": "সত্ বমলয়া পতীয়মানতা(N)",
+      "english_meaning": "similarity to reality; the appearance of truth; looking like the real thing",
+      "section": "801-833"
+    },
+    {
+      "id": 804,
+      "word": "VERNACULAR",
+      "bangla_meaning": "আঞমলক ভাষা বা টান",
+      "english_meaning": "EN: everyday speech; slang; idiom",
+      "section": "801-833"
+    },
+    {
+      "id": 805,
+      "word": "VESTIGE",
+      "bangla_meaning": "পদমচহ , দশষ সামান্ মচহ",
+      "english_meaning": "EN: a remaining bit of something; a last trace",
+      "section": "801-833"
+    },
+    {
+      "id": 806,
+      "word": "VEX",
+      "bangla_meaning": "মবরক করা, হতবুমদ করা",
+      "english_meaning": "to annoy; to pester; to confuse",
+      "section": "801-833"
+    },
+    {
+      "id": 807,
+      "word": "VIABLE",
+      "bangla_meaning": "দটকসই; মটরক থাকরত সমথর",
+      "english_meaning": "capable of living; workable",
+      "section": "801-833"
+    },
+    {
+      "id": 808,
+      "word": "VICARIOUS",
+      "bangla_meaning": "অন্কাররা লব অমভরতা মনরজর মরন করর অনুভব করা",
+      "english_meaning": "experienced, performed, or sufered through someone else; living through the experiences of another as though they were one's own experiences",
+      "section": "801-833"
+    },
+    {
+      "id": 809,
+      "word": "VICISSITUDE",
+      "bangla_meaning": "সীমত, পমরবত র ন, ভাগ্পমরবত র ন",
+      "english_meaning": "EN: upheaval; natural change; change in fortune",
+      "section": "801-833"
+    },
+    {
+      "id": 810,
+      "word": "VILIFY",
+      "bangla_meaning": "মননা করা, মানহামন করা",
+      "english_meaning": "to say vile things about; to defame",
+      "section": "801-833"
+    },
+    {
+      "id": 811,
+      "word": "VINDICATE",
+      "bangla_meaning": "সরনহ ও অপবাদ দথরক মুমক দদওয়া, ন্ায্তা পমাণ করা",
+      "english_meaning": "to clear from all blame or suspicion; to justfy",
+      "section": "801-833"
+    },
+    {
+      "id": 812,
+      "word": "VINDICTIVE",
+      "bangla_meaning": "পমতমহংসাপরায়ণ",
+      "english_meaning": "seeking revenge",
+      "section": "801-833"
+    },
+    {
+      "id": 813,
+      "word": "VIRTUOSO",
+      "bangla_meaning": "মশলামদরকৌশরল দক ব্মক, মশলমবশারদ পমণত",
+      "english_meaning": "EN: a masterful musician; a masterful practtoner in some other ield",
+      "section": "801-833"
+    },
+    {
+      "id": 814,
+      "word": "VIRULENT",
+      "bangla_meaning": "অত্ন মবষাক,কমতকর, ঘৃণাপূণর",
+      "english_meaning": "extremely poisonous; malignant; full of hate",
+      "section": "801-833"
+    },
+    {
+      "id": 815,
+      "word": "VISIONARY",
+      "bangla_meaning": "একজন সপদষা, বাসরব বাসবায়ন করা যায় না এমন লক্ ও আদশর মঠক করর দয",
+      "english_meaning": "EN: a dreamer; someone with impractcal goals or ideas about the future",
+      "section": "801-833"
+    },
+    {
+      "id": 816,
+      "word": "VITIATE",
+      "bangla_meaning": "দূমষত করা",
+      "english_meaning": "to make impure; to pollute",
+      "section": "801-833"
+    },
+    {
+      "id": 817,
+      "word": "VITRIOLIC",
+      "bangla_meaning": "মবধংসী, গারয় জালা- ধরারনা",
+      "english_meaning": "caustc; full of biterness",
+      "section": "801-833"
+    },
+    {
+      "id": 818,
+      "word": "VOCATION",
+      "bangla_meaning": "দপশা, কারবার",
+      "english_meaning": "an occupaton; a job",
+      "section": "801-833"
+    },
+    {
+      "id": 819,
+      "word": "VOCIFEROUS",
+      "bangla_meaning": "মচৎকারপূণর , দগালমালপূণর",
+      "english_meaning": "loud; noisy",
+      "section": "801-833"
+    },
+    {
+      "id": 820,
+      "word": "VOLATILE",
+      "bangla_meaning": "উদায়ী, পচন পমরবত র নশীল",
+      "english_meaning": "quick to evaporate; highly unstable; explosive",
+      "section": "801-833"
+    },
+    {
+      "id": 821,
+      "word": "VOLITION",
+      "bangla_meaning": "ইচা , সরচতনভারব পছন",
+      "english_meaning": "EN: will; conscious choice",
+      "section": "801-833"
+    },
+    {
+      "id": 822,
+      "word": "WANTON",
+      "bangla_meaning": "লুচা; মবরদষপরায়ণ; দাময়তরানহীন; দখয়ালী(~Breeze, ~mood)",
+      "english_meaning": "malicious; unjustiable; unprovoked; egregious",
+      "section": "801-833"
+    },
+    {
+      "id": 823,
+      "word": "WILLFUL",
+      "bangla_meaning": "দজমদ, ইচাক ৃ ত",
+      "english_meaning": "EN: deliberate; obstnate; insistent on having one's way",
+      "section": "801-833"
+    },
+    {
+      "id": 824,
+      "word": "WISTFUL",
+      "bangla_meaning": "ব্াক ু ল ও সতৃষ- না পাওয়ার দবদনায় দলাভাতুর",
+      "english_meaning": "yearning; sadly longing",
+      "section": "801-833"
+    },
+    {
+      "id": 825,
+      "word": "ZEALOUS",
+      "bangla_meaning": "পবল উদীপনাপূণর",
+      "english_meaning": "EN: enthusiastcally devoted to something; fervent",
+      "section": "801-833"
+    }
+  ]
+}

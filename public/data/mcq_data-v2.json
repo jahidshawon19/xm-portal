@@ -1,0 +1,1088 @@
+{
+  "source_title": "Majortest Sentence Collection for IBA",
+  "total_tests": 7,
+  "total_questions": 86,
+  "tests": [
+    {
+      "test_id": "sat_sc_01",
+      "test_title": "SAT sentence completion practice test 01",
+      "category": "Sentence Completion",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Today Wegener's theory is _______; however, he died an outsider treated with _______ by the scientific establishment.",
+          "options": {
+            "A": "unsupported - approval",
+            "B": "dismissed - contempt",
+            "C": "accepted - approbation",
+            "D": "unchallenged - disdain",
+            "E": "unrivalled - reverence"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 2,
+          "question": "The revolution in art has not lost its steam; it _______ on as fiercely as ever.",
+          "options": {
+            "A": "trudges",
+            "B": "meanders",
+            "C": "edges",
+            "D": "ambles",
+            "E": "rages"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 3,
+          "question": "Each occupation has its own _______; bankers, lawyers and computer professionals, for example, all use among themselves language which outsiders have difficulty following.",
+          "options": {
+            "A": "merits",
+            "B": "disadvantages",
+            "C": "rewards",
+            "D": "jargon",
+            "E": "problems"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 4,
+          "question": "_______ by nature, Jones spoke very little even to his own family members.",
+          "options": {
+            "A": "garrulous",
+            "B": "equivocal",
+            "C": "taciturn",
+            "D": "arrogant",
+            "E": "gregarious"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 5,
+          "question": "Biological clocks are of such _______ adaptive value to living organisms, that we would expect most organisms to _______ them.",
+          "options": {
+            "A": "clear - avoid",
+            "B": "meager - evolve",
+            "C": "significant - eschew",
+            "D": "obvious - possess",
+            "E": "ambivalent - develop"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 6,
+          "question": "The peasants were the least _______ of all people, bound by tradition and _______ by superstitions.",
+          "options": {
+            "A": "free - fettered",
+            "B": "enfranchised - rejected",
+            "C": "enthralled - tied",
+            "D": "pinioned - limited",
+            "E": "conventional - encumbered"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 7,
+          "question": "Many people at that time believed that spices help preserve food; however, Hall found that many marketed spices were _______ bacteria, moulds and yeasts.",
+          "options": {
+            "A": "devoid of",
+            "B": "teeming with",
+            "C": "improved by",
+            "D": "destroyed by",
+            "E": "active against"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 8,
+          "question": "If there is nothing to absorb the energy of sound waves, they travel on _______, but their intensity _______ as they travel further from their source.",
+          "options": {
+            "A": "erratically - mitigates",
+            "B": "eternally - alleviates",
+            "C": "forever - increases",
+            "D": "steadily - stabilizes",
+            "E": "indefinitely - diminishes"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 9,
+          "question": "The two artists differed markedly in their temperaments; Palmer was reserved and courteous, Frazer _______ and boastful.",
+          "options": {
+            "A": "phlegmatic",
+            "B": "choleric",
+            "C": "constrained",
+            "D": "tractable",
+            "E": "stoic"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 10,
+          "question": "The intellectual flexibility inherent in a multicultural nation has been _______ in classrooms where emphasis on British-American literature has not reflected the cultural _______ of our country.",
+          "options": {
+            "A": "eradicated - unanimity",
+            "B": "encouraged - aspirations",
+            "C": "stifled - diversity",
+            "D": "thwarted - uniformity",
+            "E": "inculcated - divide"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 11,
+          "question": "The conclusion of his argument, while _______, is far from _______.",
+          "options": {
+            "A": "stimulating - interesting",
+            "B": "worthwhile - valueless",
+            "C": "esoteric - obscure",
+            "D": "germane - relevant",
+            "E": "abstruse - incomprehensible"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 12,
+          "question": "In the Middle Ages, the _______ of the great cathedrals did not enter into the architects' plans; almost invariably a cathedral was positioned haphazardly in _______ surroundings.",
+          "options": {
+            "A": "situation - incongruous",
+            "B": "location - apt",
+            "C": "ambience - salubrious",
+            "D": "durability - convenient",
+            "E": "majesty - grandiose"
+          },
+          "correct_answer": "A"
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_02",
+      "test_title": "SAT sentence completion practice test 02",
+      "category": "Sentence Completion",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Unwilling to admit that they had been in error, the researchers tried to _______ their case with more data obtained from dubious sources.",
+          "options": {
+            "A": "ascertain",
+            "B": "buttress",
+            "C": "refute",
+            "D": "absolve",
+            "E": "attraction"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 2,
+          "question": "Archaeology is a poor profession; only _______ sums are available for excavating sites and even more _______ amounts for preserving the excavations.",
+          "options": {
+            "A": "paltry - meager",
+            "B": "miniscule - substantial",
+            "C": "average - augmented",
+            "D": "judicious - penurious",
+            "E": "modest - generous"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 3,
+          "question": "The student was extremely foolhardy; he had the _______ to question the senior professor's judgment.",
+          "options": {
+            "A": "wisdom",
+            "B": "temerity",
+            "C": "interest",
+            "D": "trepidation",
+            "E": "condescension"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 4,
+          "question": "The formerly _______ waters of the lake have been polluted so that the fish are no longer visible from the surface.",
+          "options": {
+            "A": "muddy",
+            "B": "tranquil",
+            "C": "stagnant",
+            "D": "pellucid",
+            "E": "rancid"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 5,
+          "question": "After the accident, the nerves to her arm were damaged and so the muscles _______ through disuse.",
+          "options": {
+            "A": "atrophied",
+            "B": "contracted",
+            "C": "elongated",
+            "D": "invigorated",
+            "E": "dwindled"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 6,
+          "question": "Some critics maintain that Tennyson's poetry is uneven, ranging from the _______ to the _______.",
+          "options": {
+            "A": "sublime - elevated",
+            "B": "trite - inspired",
+            "C": "vacuous - inane",
+            "D": "succinct - laconic",
+            "E": "sonorous - voluble"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 7,
+          "question": "After grafting there is a _______ of lymphocytes in the lymph glands; the newly produced lymphocytes then move in to attack the foreign tissue.",
+          "options": {
+            "A": "diminution",
+            "B": "proliferation",
+            "C": "obliteration",
+            "D": "paucity",
+            "E": "dispute"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 8,
+          "question": "One _______ the new scheme is that it might actually _______ just those applicants that it was intended to encourage.",
+          "options": {
+            "A": "highlight of - stimulate",
+            "B": "feature of - attract",
+            "C": "problem with - induce",
+            "D": "attraction of - intimidate",
+            "E": "drawback of - daunt"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 9,
+          "question": "Corruption is _______ in our society; the integrity of even senior officials is _______.",
+          "options": {
+            "A": "growing - unquestioned",
+            "B": "endangered - disputed",
+            "C": "pervasive - intact",
+            "D": "rare - corrupted",
+            "E": "rife - suspect"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 10,
+          "question": "In their day to day decision making, many senior managers do not follow the rational model favored by orthodox management experts, but rather rely on intuitive processes that often appear _______ and _______.",
+          "options": {
+            "A": "cerebral - considered",
+            "B": "heretical - judgmental",
+            "C": "conscientious - logical",
+            "D": "irrational - iconoclastic",
+            "E": "capricious - deliberate"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 11,
+          "question": "His characteristically _______ views on examination methods at university level have aroused _______ in those who want to introduce innovative and flexible patterns of assessment.",
+          "options": {
+            "A": "hidebound - antagonism",
+            "B": "moderate - anger",
+            "C": "reactionary - admiration",
+            "D": "rigid - support",
+            "E": "accommodating - annoyance"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 12,
+          "question": "Our grandfather was an entertaining _______; he used to _______ us with marvelous anecdotes that we, in our childlike simplicity, accepted unquestioningly.",
+          "options": {
+            "A": "rascal - bore",
+            "B": "orator - intimidate",
+            "C": "raconteur - regale",
+            "D": "curmudgeon - surprise",
+            "E": "tyrant - stupefy"
+          },
+          "correct_answer": "C"
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sc_03",
+      "test_title": "SAT sentence completion practice test 03",
+      "category": "Sentence Completion",
+      "questions": [
+        {
+          "id": 1,
+          "question": "He was treated like a _______ and cast out from his community.",
+          "options": {
+            "A": "ascetic",
+            "B": "prodigy",
+            "C": "prodigal",
+            "D": "pariah",
+            "E": "tyro"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 2,
+          "question": "The teacher accused me of _______ because my essay was so similar to that of another student.",
+          "options": {
+            "A": "procrastination",
+            "B": "plagiarism",
+            "C": "celerity",
+            "D": "confusion",
+            "E": "decorum"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 3,
+          "question": "We live in a _______ age; everyone thinks that maximizing pleasure is the point of life.",
+          "options": {
+            "A": "ubiquitous",
+            "B": "propitious",
+            "C": "sporadic",
+            "D": "corrupt",
+            "E": "hedonistic"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 4,
+          "question": "Thankfully the disease has gone into _______; it may not recur for many years.",
+          "options": {
+            "A": "treatment",
+            "B": "sequestration",
+            "C": "quarantine",
+            "D": "remission",
+            "E": "oblivion"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 5,
+          "question": "People from all over the world are sent by their doctors to breathe the pure, _______ air in this mountain region.",
+          "options": {
+            "A": "invigorating",
+            "B": "soporific",
+            "C": "debilitating",
+            "D": "insalubrious",
+            "E": "aromatic"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 6,
+          "question": "As were many colonial administrators, Gregory was _______ in his knowledge of the grammar of the local language, though his accent was _______.",
+          "options": {
+            "A": "deficient - poor",
+            "B": "competent - adequate",
+            "C": "faultless - awful",
+            "D": "well-versed - effective",
+            "E": "erratic - eccentric"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 7,
+          "question": "Though Adam Bede is presented to us by the author as _______ fiction, there are none of the life-like meanderings of the story of Amos Barton.",
+          "options": {
+            "A": "realistic",
+            "B": "romantic",
+            "C": "imaginative",
+            "D": "educational",
+            "E": "entertaining"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 8,
+          "question": "There is a general _______ in the United States that our ethics are declining and that our moral standards are _______.",
+          "options": {
+            "A": "feeling - normalizing",
+            "B": "idea - futile",
+            "C": "optimism - improving",
+            "D": "complaint - deteriorating",
+            "E": "outlook - escalating"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 9,
+          "question": "Homo sapiens, the proud splitter of the atom, inventor of the electronic computer, _______ of the genetic code may be humbled by a lowly _______ of the sewers and soils - the microbe.",
+          "options": {
+            "A": "designer - inhabitant",
+            "B": "discoverer - rodent",
+            "C": "writer - organism",
+            "D": "decipherer - denizen",
+            "E": "author - purifier"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 10,
+          "question": "After centuries of obscurity, this philosopher's thesis is enjoying a surprising _______.",
+          "options": {
+            "A": "dismissal",
+            "B": "remission",
+            "C": "decimation",
+            "D": "longevity",
+            "E": "renaissance"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 11,
+          "question": "The threat of war, far from _______, lay heavily in the air, and the villagers, while _______ going about their normal activities, were unable to shake off the feeling of impending catastrophe.",
+          "options": {
+            "A": "receding - ostensibly",
+            "B": "diminishing - contentedly",
+            "C": "increasing - apparently",
+            "D": "escalating - joyfully",
+            "E": "subsiding - felicitously"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 12,
+          "question": "Although alarmed by the _______, Professor Symes had no reason to doubt the _______ of his student's results, for this student was nothing if not reliable.",
+          "options": {
+            "A": "conclusions - folly",
+            "B": "deductions - impudence",
+            "C": "implications - veracity",
+            "D": "errors - truth",
+            "E": "inferences - invalidity"
+          },
+          "correct_answer": "C"
+        }
+      ]
+    },
+    {
+      "test_id": "sat_ise_01",
+      "test_title": "SAT identification of sentence errors practice test 01",
+      "category": "Identification of Sentence Errors",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Illiteracy is an enormous problem, [it affects](A) millions of people worldwide, [and is](B) an impediment [to](C) social progress. [No error](E).",
+          "options": {
+            "A": "it affects",
+            "B": "and is",
+            "C": "to",
+            "D": "social progress (impediment to)",
+            "E": "No error"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 2,
+          "question": "The company president has [taken](A) steps to ensure that [she](B) can handle the pressure and anxiety associated with the job, [including](D) joining a yoga class and enlisting the support of a network of friends. [No error](E).",
+          "options": {
+            "A": "taken",
+            "B": "she",
+            "C": "associated with",
+            "D": "including",
+            "E": "No error"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 3,
+          "question": "If you are sure that you [are](A) in the right, [you](B) would not mind an independent examination [of](D) the case. [No error](E).",
+          "options": {
+            "A": "are",
+            "B": "you",
+            "C": "would not mind",
+            "D": "of",
+            "E": "No error"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 4,
+          "question": "The union [insisted](A) on an increase in [their](B) [members'](C) starting pay, and threatened to call a strike if the company refused [to meet](D) the demand. [No error](E).",
+          "options": {
+            "A": "insisted",
+            "B": "their",
+            "C": "members'",
+            "D": "to meet",
+            "E": "No error"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 5,
+          "question": "Television viewers claim [that](A) the number of scenes [depicting](B) alcohol consumption [have](C) increased dramatically [over](D) the last decade. [No error](E).",
+          "options": {
+            "A": "that",
+            "B": "depicting",
+            "C": "have",
+            "D": "over",
+            "E": "No error"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 6,
+          "question": "Employees with [less](A) personal problems [are](B) [likely](C) to be [more](D) productive. [No error](E).",
+          "options": {
+            "A": "less",
+            "B": "are",
+            "C": "likely",
+            "D": "more",
+            "E": "No error"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 7,
+          "question": "The three richest men in America [have](A) assets worth [more than](B) the combined [assets](C) of the sixty poorest countries [of](D) the world. [No error](E).",
+          "options": {
+            "A": "have",
+            "B": "more than",
+            "C": "assets",
+            "D": "of",
+            "E": "No error"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 8,
+          "question": "[Shipwrecked](A) on a desert island, coconuts and [other](B) fruits [formed](C) the basis of the sailor's [diet](D). [No error](E).",
+          "options": {
+            "A": "Shipwrecked",
+            "B": "other",
+            "C": "formed",
+            "D": "diet",
+            "E": "No error"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 9,
+          "question": "Fifty percent of the people alive today [have](A) never made a phone call, [but](B) thirty percent still have no electricity connections to [their](D) homes. [No error](E).",
+          "options": {
+            "A": "have",
+            "B": "but",
+            "C": "connections",
+            "D": "their",
+            "E": "No error"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 10,
+          "question": "The rhododendron, [which](A) ornaments so [many](B) English gardens, is not native [to](D) Europe. [No error](E).",
+          "options": {
+            "A": "which",
+            "B": "many",
+            "C": "gardens",
+            "D": "to",
+            "E": "No error"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 11,
+          "question": "The farmer should not have [been](A) so careless [as](B) to leave the door of the house unbolted when he had [gone](D) to bed. [No error](E).",
+          "options": {
+            "A": "been",
+            "B": "as",
+            "C": "unbolted",
+            "D": "gone (had gone)",
+            "E": "No error"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 12,
+          "question": "A [census](A) of the island [revealed](B) a population of [only](C) 10,000 [people](D). [No error](E).",
+          "options": {
+            "A": "census",
+            "B": "revealed",
+            "C": "only",
+            "D": "people",
+            "E": "No error"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 13,
+          "question": "The engineer, who is renowned for his [ingenuity](A), has [designed](B) a [very unique](C) cooling system for our new plant [in](D) Spain. [No error](E).",
+          "options": {
+            "A": "ingenuity",
+            "B": "designed",
+            "C": "very unique",
+            "D": "in",
+            "E": "No error"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 14,
+          "question": "Shoes of [those](A) kind [are](B) bad for [the feet](C) low heels [are](D) better. [No error](E).",
+          "options": {
+            "A": "those",
+            "B": "are",
+            "C": "the feet",
+            "D": "are",
+            "E": "No error"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 15,
+          "question": "My father saw how [much](A) Uncle Tom was [enjoying](B) his early retirement, and so he decided to do [the same](D). [No error](E).",
+          "options": {
+            "A": "much",
+            "B": "enjoying",
+            "C": "decided",
+            "D": "the same",
+            "E": "No error"
+          },
+          "correct_answer": "D"
+        }
+      ]
+    },
+    {
+      "test_id": "sat_ise_02",
+      "test_title": "SAT identification of sentence errors practice test 02",
+      "category": "Identification of Sentence Errors",
+      "questions": [
+        {
+          "id": 1,
+          "question": "We have no choice [but](A) to appoint [Mary:](B) she is the [best](C) of the two candidates, and there is no prospect of finding more applicants. [No error](E).",
+          "options": {
+            "A": "but",
+            "B": "Mary:",
+            "C": "best",
+            "D": "prospect of",
+            "E": "No error"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 2,
+          "question": "The reason I [will](A) not be [going](B) to Mexico this year is [because](C) I will use up all my travel money [attending](D) an important meeting in Singapore. [No error](E).",
+          "options": {
+            "A": "will",
+            "B": "going",
+            "C": "because",
+            "D": "attending",
+            "E": "No error"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 3,
+          "question": "If you [were](A) to work at least four hours a day on the project, we [would](B) complete it in a shorter time, and with [less](D) problems. [No error](E).",
+          "options": {
+            "A": "were",
+            "B": "would",
+            "C": "complete it",
+            "D": "less",
+            "E": "No error"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 4,
+          "question": "The manager tried hard to [effect](A) a change in company policy, but the owner, who steadfastly refused to [compromise](C), [overruled](D) him on every point. [No error](E).",
+          "options": {
+            "A": "effect",
+            "B": "policy",
+            "C": "compromise",
+            "D": "overruled",
+            "E": "No error"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 5,
+          "question": "The new library is [undoubtedly](A) well stocked and functional, [but](B) no one can say that [its](C) atmosphere is anything like [the old one](D). [No error](E).",
+          "options": {
+            "A": "undoubtedly",
+            "B": "but",
+            "C": "its",
+            "D": "the old one",
+            "E": "No error"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 6,
+          "question": "My uncle, [who was](B) on vacation, along with my two cousins and [I](C), [went](D) fishing down by the river. [No error](E).",
+          "options": {
+            "A": "uncle",
+            "B": "who was",
+            "C": "I",
+            "D": "went",
+            "E": "No error"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 7,
+          "question": "[Hopefully](A), we [will be](B) able to complete the building [before](C) the rainy season sets [in](D). [No error](E).",
+          "options": {
+            "A": "Hopefully",
+            "B": "will be",
+            "C": "before",
+            "D": "in",
+            "E": "No error"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 8,
+          "question": "[You would have](A) to choose [her](B), if you are looking for the best athlete to [represent](D) the school. [No error](E).",
+          "options": {
+            "A": "You would have",
+            "B": "her",
+            "C": "looking for",
+            "D": "represent",
+            "E": "No error"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 9,
+          "question": "All the trapped miners [began](A) [to lose](B) hope, [it](C) had been twenty four hours [since](D) the tunnel collapsed. [No error](E).",
+          "options": {
+            "A": "began",
+            "B": "to lose",
+            "C": "it",
+            "D": "since",
+            "E": "No error"
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 10,
+          "question": "Because they [played by](B) the rules, the members of the team were given a standing ovation even though [it](D) did not win the match. [No error](E).",
+          "options": {
+            "A": "Because",
+            "B": "played by",
+            "C": "given",
+            "D": "it",
+            "E": "No error"
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 11,
+          "question": "Her [avaricious](A) relatives assembled at the [lawyer's](B) office to hear the reading [of](C) Jemima's [will](D). [No error](E).",
+          "options": {
+            "A": "avaricious",
+            "B": "lawyer's",
+            "C": "of",
+            "D": "will",
+            "E": "No error"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 12,
+          "question": "He was [not merely](A) expected to contribute funds to the project, [but](B) to work as hard as the [other](D) patrons. [No error](E).",
+          "options": {
+            "A": "not merely",
+            "B": "but",
+            "C": "work",
+            "D": "other",
+            "E": "No error"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 13,
+          "question": "None of [us knows](B) what the outcome of the battle between the coordinator and [us](D) will be. [No error](E).",
+          "options": {
+            "A": "None",
+            "B": "us knows",
+            "C": "battle between",
+            "D": "us",
+            "E": "No error"
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 14,
+          "question": "Neither of my brothers [do](A) anything to make life better for [our](B) parents who are both [suffering from](D) arthritis. [No error](E).",
+          "options": {
+            "A": "do",
+            "B": "our",
+            "C": "parents",
+            "D": "suffering from",
+            "E": "No error"
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 15,
+          "question": "The teacher [sat](A) down [besides](B) the frightened child and tried to [reassure](C) him that the monster was [merely](D) imaginary. [No error](E).",
+          "options": {
+            "A": "sat",
+            "B": "besides",
+            "C": "reassure",
+            "D": "merely",
+            "E": "No error"
+          },
+          "correct_answer": "B"
+        }
+      ]
+    },
+    {
+      "test_id": "sat_sentence_correction_01",
+      "test_title": "SAT sentence correction practice test 01",
+      "category": "Sentence Correction",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Trying to keep her balance on the icy surface, the last competitor's ski-tip caught the pole and somersaulted into the soft snow.",
+          "options": {
+            "A": "the last competitor's ski-tip caught the pole and somersaulted into the soft snow.",
+            "B": "the ski-tip of the last competitor caught the pole and somersaulted in the soft snow.",
+            "C": "the last competitor caught the pole with the tip of her ski, and somersaulted into the soft snow.",
+            "D": "the last competitor caught the pole with her ski-tip, which made her somersault into the soft snow.",
+            "E": "the last competitor somersaulted into the soft snow when the tip of her ski was caught by the pole."
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 2,
+          "question": "The temperature dropped suddenly last night, which will mean that the shoots emerging from the soil will be killed by the frost.",
+          "options": {
+            "A": "which will mean that the shoots emerging from the soil will be killed by the frost.",
+            "B": "which will mean that the frost will kill the shoots emerging from the soil.",
+            "C": "and this will mean that the shoots emerging from the soil will be killed by the frost.",
+            "D": "and the resulting frost will kill the shoots that are emerging from the soil.",
+            "E": "and as a result, the shoots will be killed by the frost, emerging from the soil."
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 3,
+          "question": "The impostor eluded detection for so long because she conducted herself as though she were a licensed practitioner.",
+          "options": {
+            "A": "as though she were a licensed practitioner.",
+            "B": "as though she was a licensed practitioner.",
+            "C": "like she was a licensed practitioner.",
+            "D": "like as if she was a licensed practitioner.",
+            "E": "as if she was a practitioner with a license."
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 4,
+          "question": "Being abandoned by our friends is the cause of great sorrow for us.",
+          "options": {
+            "A": "Being abandoned by our friends is the cause of great sorrow for us.",
+            "B": "Our being abandoned by our friends is the cause of great sorrow.",
+            "C": "Being abandoned by our friends, we feel great sorrow.",
+            "D": "Abandoned by our friends, sorrow is the result.",
+            "E": "We feel great sorrow when our friends abandon us."
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 5,
+          "question": "Among the many reasons for his defeat in the election was his arrogant assumption that his constituents were incapable of understanding economic conditions, and his unwarranted attack on his chief opponent.",
+          "options": {
+            "A": "was his arrogant assumption that his constituents were incapable of understanding economic conditions",
+            "B": "were his arrogant assumption that his constituents were incapable of understanding economic conditions",
+            "C": "were his arrogant assumptions that his constituents were incapable of understanding economical conditions",
+            "D": "were his arrogant assumption that his constituents would be incapable of understanding economics",
+            "E": "was the arrogant assumption that his constituents was incapable of understanding economic conditions"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 6,
+          "question": "More and more holidaymakers are choosing to fly to remote islands in search of the perfect beach; seeking sand, sun and palm trees, rather than centers of entertainment.",
+          "options": {
+            "A": "; seeking sand, sun and palm trees, rather than centers of entertainment.",
+            "B": "; seeking sad, sun, palm trees and not entertainment.",
+            "C": ", with sand, sun, palm trees and no entertainment.",
+            "D": ", they seek sand, sun and palm trees, rather than entertainment centers.",
+            "E": "; they seek sand, sun and palm trees, rather than centers of entertainment."
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 7,
+          "question": "The government requires that these forms should be submitted before the end of the financial year.",
+          "options": {
+            "A": "that these forms should be submitted",
+            "B": "that these forms be submitted",
+            "C": "for these forms to be submitted",
+            "D": "these forms submission",
+            "E": "these forms should be submitted"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 8,
+          "question": "After arduous months of fighting, the sight of the white flag being raised generated as much relief on the victor's side than it did on the vanquished.",
+          "options": {
+            "A": "as much relief on the victor's side than it did on the vanquished.",
+            "B": "as much relief among the victors as among the vanquished.",
+            "C": "as much relief on the victor's side as it did on the vanquished's.",
+            "D": "relief both on the victor's side as well as on the vanquished's.",
+            "E": "relief both for the victor and the vanquished side."
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 9,
+          "question": "The best way to encourage innovative thinking is not to promise financial rewards for ideas, but to ensure that the person making the suggestion receives recognition for his contribution.",
+          "options": {
+            "A": "but to ensure that the person making the suggestion receives recognition for his contribution.",
+            "B": "but to ensure that the person who makes the suggestion will be receiving recognition for his contribution.",
+            "C": "but rather by ensuring that the person making the suggestion receives recognition for his contribution.",
+            "D": "but rather ensure that suggestion-maker receives recognition for his contribution.",
+            "E": "but instead make sure that the suggestion-maker will receive recognition."
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 10,
+          "question": "It ought to be her with whom you share your secrets, not me.",
+          "options": {
+            "A": "her with whom you share your secrets, not me",
+            "B": "her with whom you share your secrets, not I.",
+            "C": "she with whom you share your secrets, not me.",
+            "D": "she with whom you share your secrets, not I.",
+            "E": "her with who you share your secrets, not me."
+          },
+          "correct_answer": "A"
+        }
+      ]
+    },
+    {
+      "test_id": "gmat_sentence_correction_01",
+      "test_title": "GMAT Sentence Correction Practice Test 01",
+      "category": "Sentence Correction",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Trying to keep her balance on the icy surface, the last competitor's ski-tip caught the pole and somersaulted into the soft snow.",
+          "options": {
+            "A": "the last competitor's ski-tip caught the pole and somersaulted into the soft snow.",
+            "B": "the ski-tip of the last competitor caught the pole and somersaulted in the soft snow.",
+            "C": "the last competitor caught the pole with the tip of her ski, and somersaulted into the soft snow.",
+            "D": "the last competitor caught the pole with her ski-tip, which made her somersault into the soft snow.",
+            "E": "the last competitor somersaulted into the soft snow when the tip of her ski was caught by the pole."
+          },
+          "correct_answer": "C"
+        },
+        {
+          "id": 2,
+          "question": "The temperature dropped suddenly last night, which will mean that the shoots emerging from the soil will be killed by the frost.",
+          "options": {
+            "A": "which will mean that the shoots emerging from the soil will be killed by the frost.",
+            "B": "which will mean that the frost will kill the shoots emerging from the soil.",
+            "C": "and this will mean that the shoots emerging from the soil will be killed by the frost.",
+            "D": "and the resulting frost will kill the shoots that are emerging from the soil.",
+            "E": "and as a result, the shoots will be killed by the frost, emerging from the soil."
+          },
+          "correct_answer": "D"
+        },
+        {
+          "id": 3,
+          "question": "The impostor eluded detection for so long because she conducted herself as though she were a licensed practitioner.",
+          "options": {
+            "A": "as though she were a licensed practitioner.",
+            "B": "as though she was a licensed practitioner.",
+            "C": "like she was a licensed practitioner.",
+            "D": "like as if she was a licensed practitioner.",
+            "E": "as if she was a practitioner with a license."
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 4,
+          "question": "Being abandoned by our friends is the cause of great sorrow for us.",
+          "options": {
+            "A": "Being abandoned by our friends is the cause of great sorrow for us.",
+            "B": "Our being abandoned by our friends is the cause of great sorrow.",
+            "C": "Being abandoned by our friends, we feel great sorrow.",
+            "D": "Abandoned by our friends, sorrow is the result.",
+            "E": "We feel great sorrow when our friends abandon us."
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 5,
+          "question": "Among the many reasons for his defeat in the election was his arrogant assumption that his constituents were incapable of understanding economic conditions, and his unwarranted attack on his chief opponent.",
+          "options": {
+            "A": "was his arrogant assumption that his constituents were incapable of understanding economic conditions",
+            "B": "were his arrogant assumption that his constituents were incapable of understanding economic conditions",
+            "C": "were his arrogant assumptions that his constituents were incapable of understanding economical conditions",
+            "D": "were his arrogant assumption that his constituents would be incapable of understanding economics",
+            "E": "was the arrogant assumption that his constituents was incapable of understanding economic conditions"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 6,
+          "question": "More and more holidaymakers are choosing to fly to remote islands in search of the perfect beach; seeking sand, sun and palm trees, rather than centers of entertainment.",
+          "options": {
+            "A": "; seeking sand, sun and palm trees, rather than centers of entertainment.",
+            "B": "; seeking sad, sun, palm trees and not entertainment.",
+            "C": ", with sand, sun, palm trees and no entertainment.",
+            "D": ", they seek sand, sun and palm trees, rather than entertainment centers.",
+            "E": "; they seek sand, sun and palm trees, rather than centers of entertainment."
+          },
+          "correct_answer": "E"
+        },
+        {
+          "id": 7,
+          "question": "The government requires that these forms should be submitted before the end of the financial year.",
+          "options": {
+            "A": "that these forms should be submitted",
+            "B": "that these forms be submitted",
+            "C": "for these forms to be submitted",
+            "D": "these forms submission",
+            "E": "these forms should be submitted"
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 8,
+          "question": "After arduous months of fighting, the sight of the white flag being raised generated as much relief on the victor's side than it did on the vanquished.",
+          "options": {
+            "A": "as much relief on the victor's side than it did on the vanquished.",
+            "B": "as much relief among the victors as among the vanquished.",
+            "C": "as much relief on the victor's side as it did on the vanquished's.",
+            "D": "relief both on the victor's side as well as on the vanquished's.",
+            "E": "relief both for the victor and the vanquished side."
+          },
+          "correct_answer": "B"
+        },
+        {
+          "id": 9,
+          "question": "The best way to encourage innovative thinking is not to promise financial rewards for ideas, but to ensure that the person making the suggestion receives recognition for his contribution.",
+          "options": {
+            "A": "but to ensure that the person making the suggestion receives recognition for his contribution.",
+            "B": "but to ensure that the person who makes the suggestion will be receiving recognition for his contribution.",
+            "C": "but rather by ensuring that the person making the suggestion receives recognition for his contribution.",
+            "D": "but rather ensure that suggestion-maker receives recognition for his contribution.",
+            "E": "but instead make sure that the suggestion-maker will receive recognition."
+          },
+          "correct_answer": "A"
+        },
+        {
+          "id": 10,
+          "question": "It ought to be her with whom you share your secrets, not me.",
+          "options": {
+            "A": "her with whom you share your secrets, not me",
+            "B": "her with whom you share your secrets, not I.",
+            "C": "she with whom you share your secrets, not me.",
+            "D": "she with whom you share your secrets, not I.",
+            "E": "her with who you share your secrets, not me."
+          },
+          "correct_answer": "A"
+        }
+      ]
+    }
+  ]
+}
