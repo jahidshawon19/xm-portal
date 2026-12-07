@@ -6,6 +6,7 @@ import ResultScreen from './components/ResultScreen.jsx'
 import RepeatedQuestions from './components/RepeatedQuestions.jsx'
 import ConstitutionScreen from './components/ConstitutionScreen.jsx'
 import VocabularyScreen from './components/VocabularyScreen.jsx'
+import VideoClassesScreen from './components/VideoClassesScreen.jsx'
 import './App.css'
 
 export default function App() {
@@ -188,6 +189,11 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
+  const handleVideoClasses = () => {
+    setScreen('videos')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
   const handleFlashcards = () => {
     setScreen('flashcards')
     window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -216,7 +222,17 @@ export default function App() {
   if (loading) {
     return (
       <div className="app">
-        <AppHeader data={null} onLogoClick={() => {}} onFlashcards={() => {}} onRepeated={() => {}} onConstitution={() => {}} onVocabulary={() => {}} onWordsmart={() => {}} currentScreen="home" />
+        <AppHeader
+          data={null}
+          onLogoClick={() => {}}
+          onVideoClasses={() => {}}
+          onFlashcards={() => {}}
+          onRepeated={() => {}}
+          onConstitution={() => {}}
+          onVocabulary={() => {}}
+          onWordsmart={() => {}}
+          currentScreen="home"
+        />
         <main className="app-main">
           <div className="loading-screen">
             <div className="loader" />
@@ -230,7 +246,17 @@ export default function App() {
   if (error) {
     return (
       <div className="app">
-        <AppHeader data={null} onLogoClick={() => {}} onFlashcards={() => {}} onRepeated={() => {}} onConstitution={() => {}} onVocabulary={() => {}} onWordsmart={() => {}} currentScreen="home" />
+        <AppHeader
+          data={null}
+          onLogoClick={() => {}}
+          onVideoClasses={() => {}}
+          onFlashcards={() => {}}
+          onRepeated={() => {}}
+          onConstitution={() => {}}
+          onVocabulary={() => {}}
+          onWordsmart={() => {}}
+          currentScreen="home"
+        />
         <main className="app-main">
           <div className="error-screen">
             <h2>⚠️ লোড করা যায়নি</h2>
@@ -244,7 +270,17 @@ export default function App() {
 
   return (
     <div className="app">
-      <AppHeader data={data} onLogoClick={handleRestart} onFlashcards={handleFlashcards} onRepeated={handleRepeatedQuestions} onConstitution={handleConstitution} onVocabulary={handleVocabulary} onWordsmart={handleWordsmart} currentScreen={screen} />
+      <AppHeader
+        data={data}
+        onLogoClick={handleRestart}
+        onVideoClasses={handleVideoClasses}
+        onFlashcards={handleFlashcards}
+        onRepeated={handleRepeatedQuestions}
+        onConstitution={handleConstitution}
+        onVocabulary={handleVocabulary}
+        onWordsmart={handleWordsmart}
+        currentScreen={screen}
+      />
       <main className={`app-main${(screen === 'flashcards' || screen === 'wordsmart') ? ' app-main--fullscreen' : ''}`}>
         {screen === 'home' && (
           <HomePage
@@ -281,6 +317,9 @@ export default function App() {
             onRetake={() => handleStartExam(examConfig)}
           />
         )}
+        {screen === 'videos' && (
+          <VideoClassesScreen onBack={handleRestart} />
+        )}
         {screen === 'flashcards' && <FlashcardScreen />}
         {screen === 'wordsmart' && <WordsmartScreen />}
         {screen === 'repeated' && (
@@ -293,7 +332,7 @@ export default function App() {
           <VocabularyScreen data={data} onBack={handleRestart} />
         )}
       </main>
-      {!['flashcards', 'wordsmart', 'repeated', 'constitution', 'vocabulary'].includes(screen) && <AppFooter />}
+      {!['flashcards', 'wordsmart', 'repeated', 'constitution', 'vocabulary', 'videos'].includes(screen) && <AppFooter />}
     </div>
   )
 }
@@ -339,6 +378,7 @@ function AppFooter() {
 function AppHeader({
   data,
   onLogoClick,
+  onVideoClasses,
   onFlashcards,
   onRepeated,
   onConstitution,
@@ -349,6 +389,12 @@ function AppHeader({
   const [menuOpen, setMenuOpen] = useState(false)
 
   const navItems = [
+    {
+      id: 'videos',
+      label: ' Video Classes',
+      icon: '🎬',
+      onClick: onVideoClasses,
+    },
     {
       id: 'vocabulary',
       label: ' Vocabulary',
@@ -473,7 +519,7 @@ function AppHeader({
         id="mobile-navigation"
         className={`mobile-nav-panel${menuOpen ? ' is-open' : ''}`}
         aria-hidden={!menuOpen}
-        inert={!menuOpen}
+        inert={!menuOpen ? '' : undefined}
       >
         <nav className="mobile-nav-links" aria-label="Mobile navigation">
           {renderNavItems()}

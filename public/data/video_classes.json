@@ -1,0 +1,49 @@
+[
+  {
+    "subject_key": "GRE-BIG-BOOK-PUZZLE",
+    "category": "English",
+    "subject": "English → GRE Big Book Puzzle",
+    "instructor": "GRE Analytical & Verbal Series",
+    "description": "Complete walkthrough of GRE Big Book analytical puzzles, logical deduction strategies, and step-by-step problem solving.",
+    "icon": "🧩",
+    "color": "#15803d",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PLd_nGToUQkIxzVAp6R7trFWEOfyUR9iX7",
+    "videos": []
+  },
+  {
+    "subject_key": "MATH-PROBABILITY",
+    "category": "Math",
+    "subject": "Math → Probability",
+    "instructor": "Quantitative Reasoning Series",
+    "description": "Core probability rules, conditional probability, independent events, and BCS / IBA / GRE exam-standard practice problems.",
+    "icon": "🎲",
+    "color": "#5b21b6",
+    "playlistUrl": "https://www.youtube.com/watch?v=vd3-bPXP-FY",
+    "videos": [
+      {
+        "id": "prob-1",
+        "title": "Probability — Complete Foundation & Exam Shortcuts",
+        "youtubeId": "vd3-bPXP-FY",
+        "summary": "Covers sample spaces, favorable outcomes, coin/dice/card problems, and shortcut formulas for competitive exams."
+      }
+    ]
+  },
+  {
+    "subject_key": "MATH-PERMUTATION-COMBINATION",
+    "category": "Math",
+    "subject": "Math → Permutation & Combination",
+    "instructor": "Quantitative Reasoning Series",
+    "description": "Fundamental counting principle, arrangement vs. selection, repetition rules, and high-frequency BCS & IBA math questions.",
+    "icon": "🔢",
+    "color": "#1d4ed8",
+    "playlistUrl": "https://www.youtube.com/watch?v=VQq_KQVGBVY",
+    "videos": [
+      {
+        "id": "perm-1",
+        "title": "Permutation & Combination — Complete Masterclass",
+        "youtubeId": "VQq_KQVGBVY",
+        "summary": "Step-by-step breakdown of nPr, nCr, word arrangement restrictions, and committee selection problems."
+      }
+    ]
+  }
+]

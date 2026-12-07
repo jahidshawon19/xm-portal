@@ -1,0 +1,839 @@
+.vc-page {
+  width: 100%;
+  max-width: 1060px;
+  margin: 0 auto;
+}
+
+.vc-classroom {
+  max-width: 1180px;
+}
+
+/* ── Loading & Error ── */
+.vc-loading,
+.vc-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 55vh;
+  gap: 1rem;
+  text-align: center;
+  color: var(--neutral-600);
+}
+
+.vc-btn-primary {
+  padding: 0.7rem 1.5rem;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+}
+
+/* =========================================================
+   DIRECTORY HERO
+========================================================= */
+.vc-hero {
+  background: linear-gradient(145deg, #0b1025 0%, #17143b 55%, #231b56 100%);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  color: white;
+  margin-bottom: 1.25rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.vc-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 20px 20px;
+  pointer-events: none;
+}
+
+.vc-hero-back {
+  position: relative;
+  z-index: 1;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 1rem;
+  display: inline-flex;
+  transition: background 0.18s;
+}
+
+.vc-hero-back:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.vc-hero-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.vc-hero-icon {
+  font-size: 2.3rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.vc-hero-title {
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.25;
+  background: linear-gradient(130deg, #ffffff 20%, #c7d2fe 80%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.vc-hero-sub {
+  font-size: 0.86rem;
+  opacity: 0.75;
+  margin-top: 3px;
+}
+
+.vc-hero-stats {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.vc-stat-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.5rem;
+  text-align: center;
+}
+
+.vc-stat-box strong {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #fcd34d;
+  line-height: 1.15;
+}
+
+.vc-stat-box span {
+  display: block;
+  font-size: 0.72rem;
+  opacity: 0.72;
+  margin-top: 2px;
+}
+
+/* ── Filter & Search Bar ── */
+.vc-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.15rem;
+}
+
+.vc-cat-pills {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.vc-cat-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.vc-cat-pill {
+  padding: 0.48rem 1rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: white;
+  border: 1.5px solid var(--neutral-200);
+  color: var(--neutral-600);
+  white-space: nowrap;
+  transition: all 0.16s;
+}
+
+.vc-cat-pill:hover {
+  border-color: var(--primary-light);
+  color: var(--primary);
+}
+
+.vc-cat-pill.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.28);
+}
+
+.vc-search-box {
+  position: relative;
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  align-items: center;
+}
+
+.vc-search-ico {
+  position: absolute;
+  left: 0.875rem;
+  font-size: 0.88rem;
+  pointer-events: none;
+}
+
+.vc-search-input {
+  width: 100%;
+  padding: 0.62rem 2.2rem 0.62rem 2.45rem;
+  border: 1.5px solid var(--neutral-200);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  background: white;
+  color: var(--neutral-800);
+  outline: none;
+  transition: border-color 0.18s, box-shadow 0.18s;
+}
+
+.vc-search-input:focus {
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 3px var(--primary-glow);
+}
+
+.vc-search-clear {
+  position: absolute;
+  right: 0.7rem;
+  background: none;
+  color: var(--neutral-400);
+  font-size: 0.82rem;
+  padding: 4px;
+}
+
+/* ── Subject Cards Grid ── */
+.vc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+  gap: 0.95rem;
+}
+
+.vc-card {
+  background: white;
+  border: 1.5px solid var(--neutral-200);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.15rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  text-align: left;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.18s ease;
+}
+
+.vc-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--accent, var(--primary));
+}
+
+.vc-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.vc-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.vc-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  background: color-mix(in srgb, var(--accent) 10%, white);
+  border: 1.5px solid color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
+.vc-card-cat {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  color: var(--accent, var(--primary));
+  background: color-mix(in srgb, var(--accent) 10%, white);
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.vc-card-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--neutral-900);
+  line-height: 1.35;
+}
+
+.vc-card-desc {
+  font-size: 0.82rem;
+  color: var(--neutral-500);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.vc-card-footer {
+  margin-top: auto;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--neutral-100);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.vc-card-badge {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--neutral-600);
+}
+
+.vc-card-cta {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent, var(--primary));
+}
+
+.vc-empty {
+  background: white;
+  border: 2px dashed var(--neutral-200);
+  border-radius: var(--radius);
+  padding: 3.5rem 1.5rem;
+  text-align: center;
+  color: var(--neutral-500);
+}
+
+.vc-empty span {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* =========================================================
+   CLASSROOM PLAYER & PLAYLIST VIEW
+========================================================= */
+.vc-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.vc-back-btn {
+  padding: 0.48rem 1rem;
+  border-radius: 20px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  background: white;
+  border: 1.5px solid var(--neutral-200);
+  color: var(--neutral-700);
+  transition: all 0.16s;
+}
+
+.vc-back-btn:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+.vc-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.vc-cat-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #eef2ff;
+  color: var(--primary);
+  border: 1px solid #c7d2fe;
+  padding: 2px 9px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.vc-subj-heading {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--neutral-800);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vc-yt-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 0.42rem 0.9rem;
+  border-radius: 20px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+.vc-yt-link:hover {
+  background: #fee2e2;
+}
+
+/* ── 2-Column Theater Workspace ── */
+.vc-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(300px, 1fr);
+  gap: 1.15rem;
+  align-items: start;
+}
+
+.vc-primary-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.vc-player-shell {
+  background: #090d16;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(15, 23, 42, 0.15);
+}
+
+.vc-aspect-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.vc-aspect-box iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.vc-player-placeholder {
+  aspect-ratio: 16 / 9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: #94a3b8;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.vc-player-placeholder span {
+  font-size: 2.2rem;
+}
+
+/* ── Controls Bar ── */
+.vc-controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  background: white;
+  border: 1.5px solid var(--neutral-200);
+  border-radius: var(--radius);
+  padding: 0.65rem 0.85rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.vc-nav-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.vc-ctrl-btn {
+  padding: 0.48rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: var(--neutral-100);
+  color: var(--neutral-700);
+  border: 1px solid var(--neutral-200);
+  transition: all 0.15s;
+}
+
+.vc-ctrl-btn:hover:not(:disabled) {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+  color: var(--primary);
+}
+
+.vc-complete-btn {
+  padding: 0.48rem 0.95rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: white;
+  color: var(--neutral-700);
+  border: 1.5px solid var(--neutral-300);
+  transition: all 0.16s;
+}
+
+.vc-complete-btn:hover {
+  border-color: var(--success);
+  color: #065f46;
+}
+
+.vc-complete-btn.is-done {
+  background: var(--success-light);
+  border-color: #6ee7b7;
+  color: #065f46;
+}
+
+/* ── Current Lesson & Playlist Details ── */
+.vc-details-card {
+  background: white;
+  border: 1.5px solid var(--neutral-200);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.vc-details-top {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.6rem;
+}
+
+.vc-live-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #eef2ff;
+  color: var(--primary);
+  border: 1px solid #c7d2fe;
+  padding: 2px 10px;
+  border-radius: 20px;
+}
+
+.vc-meta-chip {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--neutral-500);
+  background: var(--neutral-100);
+  padding: 2px 9px;
+  border-radius: 20px;
+}
+
+.vc-lesson-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--neutral-900);
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+.vc-lesson-summary {
+  font-size: 0.88rem;
+  color: var(--neutral-600);
+  line-height: 1.65;
+  margin-bottom: 0.85rem;
+}
+
+.vc-playlist-about {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--neutral-100);
+}
+
+.vc-about-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--neutral-400);
+  margin-bottom: 0.25rem;
+}
+
+.vc-playlist-about p {
+  font-size: 0.84rem;
+  color: var(--neutral-600);
+  line-height: 1.6;
+}
+
+/* ── Right Sidebar: Playlist Queue ── */
+.vc-sidebar-col {
+  position: sticky;
+  top: 1rem;
+}
+
+.vc-sidebar-card {
+  background: white;
+  border: 1.5px solid var(--neutral-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.vc-sidebar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.95rem 1.1rem;
+  background: var(--neutral-50);
+  border-bottom: 1px solid var(--neutral-200);
+}
+
+.vc-sidebar-head h3 {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--neutral-900);
+}
+
+.vc-sidebar-sub {
+  font-size: 0.75rem;
+  color: var(--neutral-500);
+  margin-top: 1px;
+}
+
+.vc-count-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #eef2ff;
+  color: var(--primary);
+  padding: 3px 9px;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+
+.vc-playlist-guide {
+  padding: 1.35rem 1.15rem;
+  text-align: center;
+  color: var(--neutral-600);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.vc-guide-icon {
+  font-size: 1.75rem;
+  margin-bottom: 0.4rem;
+}
+
+.vc-guide-tip {
+  margin-top: 0.6rem;
+  padding: 0.65rem 0.75rem;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: var(--radius-sm);
+  color: #78350f;
+  font-size: 0.8rem;
+}
+
+.vc-lesson-list {
+  display: flex;
+  flex-direction: column;
+  max-height: 480px;
+  overflow-y: auto;
+}
+
+.vc-lesson-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  background: white;
+  border-bottom: 1px solid var(--neutral-100);
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.vc-lesson-row:last-child {
+  border-bottom: none;
+}
+
+.vc-lesson-row:hover {
+  background: var(--neutral-50);
+}
+
+.vc-lesson-row.is-active {
+  background: #eef2ff;
+}
+
+.vc-lesson-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--neutral-100);
+  color: var(--neutral-600);
+  font-size: 0.74rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.vc-lesson-row.is-active .vc-lesson-num {
+  background: var(--primary);
+  color: white;
+}
+
+.vc-lesson-row.is-done:not(.is-active) .vc-lesson-num {
+  background: var(--success-light);
+  color: #065f46;
+}
+
+.vc-lesson-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.vc-lesson-name {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--neutral-800);
+  line-height: 1.4;
+}
+
+.vc-lesson-row.is-active .vc-lesson-name {
+  color: var(--primary);
+}
+
+.vc-lesson-tags {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  font-size: 0.72rem;
+  color: var(--neutral-400);
+}
+
+.vc-done-label {
+  color: #059669;
+  font-weight: 600;
+}
+
+/* =========================================================
+   RESPONSIVE BREAKPOINTS (MOBILE & TABLET)
+========================================================= */
+@media (max-width: 900px) {
+  .vc-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .vc-sidebar-col {
+    position: static;
+  }
+
+  .vc-lesson-list {
+    max-height: 360px;
+  }
+}
+
+@media (max-width: 640px) {
+  .vc-hero {
+    padding: 1.25rem 1rem;
+  }
+
+  .vc-hero-title {
+    font-size: 1.25rem;
+  }
+
+  .vc-hero-icon {
+    font-size: 1.85rem;
+  }
+
+  .vc-stat-box strong {
+    font-size: 1.15rem;
+  }
+
+  .vc-filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .vc-search-box {
+    min-width: 0;
+  }
+
+  .vc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vc-topbar {
+    gap: 0.5rem;
+  }
+
+  .vc-breadcrumb {
+    order: 3;
+    flex-basis: 100%;
+    padding-top: 0.25rem;
+  }
+
+  .vc-controls-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .vc-nav-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .vc-ctrl-btn,
+  .vc-complete-btn {
+    width: 100%;
+    justify-content: center;
+    min-height: 40px;
+  }
+
+  .vc-details-card {
+    padding: 1rem;
+  }
+
+  .vc-lesson-title {
+    font-size: 1.02rem;
+  }
+}
