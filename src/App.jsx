@@ -336,54 +336,150 @@ function AppFooter() {
   )
 }
 
-function AppHeader({ data, onLogoClick, onFlashcards, onRepeated, onConstitution, onVocabulary, onWordsmart, currentScreen }) {
+function AppHeader({
+  data,
+  onLogoClick,
+  onFlashcards,
+  onRepeated,
+  onConstitution,
+  onVocabulary,
+  onWordsmart,
+  currentScreen,
+}) {
+  const [menuOpen, setMenuOpen] = useState(false)
+
+  const navItems = [
+    {
+      id: 'vocabulary',
+      label: ' Vocabulary',
+      icon: '📖',
+      onClick: onVocabulary,
+    },
+    {
+      id: 'constitution',
+      label: ' সংবিধান',
+      icon: '⚖️',
+      onClick: onConstitution,
+    },
+    {
+      id: 'repeated',
+      label: ' বারবার আসা প্রশ্ন',
+      icon: '🔁',
+      onClick: onRepeated,
+    },
+    {
+      id: 'flashcards',
+      label: ' GRE 333',
+      icon: '🃏',
+      onClick: onFlashcards,
+    },
+    {
+      id: 'wordsmart',
+      label: ' Wordsmart',
+      icon: '📚',
+      onClick: onWordsmart,
+    },
+  ]
+
+  // Close the mobile menu whenever the active screen changes.
+  useEffect(() => {
+    setMenuOpen(false)
+  }, [currentScreen])
+
+  // Allow keyboard users to close the mobile menu with Escape.
+  useEffect(() => {
+    if (!menuOpen) return undefined
+
+    const handleEscape = (event) => {
+      if (event.key === 'Escape') {
+        setMenuOpen(false)
+      }
+    }
+
+    document.addEventListener('keydown', handleEscape)
+    return () => document.removeEventListener('keydown', handleEscape)
+  }, [menuOpen])
+
+  const handleNavigation = (callback) => {
+    setMenuOpen(false)
+    callback()
+  }
+
+  const renderNavItems = () =>
+    navItems.map((item) => (
+      <button
+        key={item.id}
+        type="button"
+        className={`header-nav-btn${
+          currentScreen === item.id ? ' header-nav-btn--active' : ''
+        }`}
+        onClick={() => handleNavigation(item.onClick)}
+        aria-current={currentScreen === item.id ? 'page' : undefined}
+      >
+        <span aria-hidden="true">{item.icon}</span>
+        <span className="header-nav-label">{item.label}</span>
+      </button>
+    ))
+
+  const renderStats = () => (
+    <div className="header-badges">
+      <span className="header-badge">
+        {data.total_questions.toLocaleString()} প্রশ্ন
+      </span>
+      <span className="header-badge">{data.total_exams} পরীক্ষা</span>
+      <span className="header-badge">{data.total_topics} বিষয়</span>
+    </div>
+  )
+
   return (
     <header className="app-header">
       <div className="header-content">
-        <div className="logo" onClick={onLogoClick} role="button" tabIndex={0}
-          onKeyDown={e => e.key === 'Enter' && onLogoClick()}>
-          <img src="/avatar.png" alt="বাকের ভাই" className="logo-avatar" />
+        {/* Brand / Home button */}
+        <button
+          type="button"
+          className="logo"
+          onClick={onLogoClick}
+          aria-label="বাকের ভাই - হোম"
+        >
+          <img src="/avatar.png" alt="" className="logo-avatar" />
           <span className="logo-text">বাকের ভাই</span>
-        </div>
-        <nav className="header-nav">
-          <button
-            className={`header-nav-btn${currentScreen === 'vocabulary' ? ' header-nav-btn--active' : ''}`}
-            onClick={onVocabulary}
-          >
-            📖 <span className="header-nav-label">Vocabulary</span>
-          </button>
-          <button
-            className={`header-nav-btn${currentScreen === 'constitution' ? ' header-nav-btn--active' : ''}`}
-            onClick={onConstitution}
-          >
-            ⚖️ <span className="header-nav-label">সংবিধান</span>
-          </button>
-          <button
-            className={`header-nav-btn${currentScreen === 'repeated' ? ' header-nav-btn--active' : ''}`}
-            onClick={onRepeated}
-          >
-            🔁 <span className="header-nav-label">বারবার আসা প্রশ্ন</span>
-          </button>
-          <button
-            className={`header-nav-btn${currentScreen === 'flashcards' ? ' header-nav-btn--active' : ''}`}
-            onClick={onFlashcards}
-          >
-            🃏 <span className="header-nav-label">GRE 333</span>
-          </button>
-          <button
-            className={`header-nav-btn${currentScreen === 'wordsmart' ? ' header-nav-btn--active' : ''}`}
-            onClick={onWordsmart}
-          >
-            📚 <span className="header-nav-label">Wordsmart</span>
-          </button>
+        </button>
+
+        {/* Desktop navigation */}
+        <nav className="header-nav" aria-label="Main navigation">
+          {renderNavItems()}
         </nav>
-        {data && (
-          <div className="header-badges">
-            <span className="header-badge">{data.total_questions.toLocaleString()} প্রশ্ন</span>
-            <span className="header-badge">{data.total_exams} পরীক্ষা</span>
-            <span className="header-badge">{data.total_topics} বিষয়</span>
-          </div>
-        )}
+
+        {/* Statistics */}
+        {data && renderStats()}
+
+        {/* Mobile hamburger button */}
+        <button
+          type="button"
+          className={`mobile-menu-toggle${menuOpen ? ' is-open' : ''}`}
+          onClick={() => setMenuOpen((previous) => !previous)}
+          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={menuOpen}
+          aria-controls="mobile-navigation"
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+      </div>
+
+      {/* Mobile navigation dropdown */}
+      <div
+        id="mobile-navigation"
+        className={`mobile-nav-panel${menuOpen ? ' is-open' : ''}`}
+        aria-hidden={!menuOpen}
+        inert={!menuOpen}
+      >
+        <nav className="mobile-nav-links" aria-label="Mobile navigation">
+          {renderNavItems()}
+        </nav>
+
+        {data && renderStats()}
       </div>
     </header>
   )
